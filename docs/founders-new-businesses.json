@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-11-28T07:42:59.310Z",
+  "updated_at": "2026-11-28T19:58:05.756Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Founders Are Building an Audience Before They Build a Product. Here's Why That Works",
+          "summary": "New LinkedIn research shows founders are using AI to launch faster, then putting the time it saves into their network and their personal brand.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/nicole-ramirez/founders-building-audience-before-product-ai-linkedin-data/91439195",
+          "published_at": "2026-11-28T14:00:00.000Z"
+        },
+        {
+          "headline": "An AI startup killed its job interview test because 'everybody was cheating'",
+          "summary": "Warp recently scrapped take-home tests. Now the startup requires candidates to use AI in live technical interviews.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/warp-ai-job-interview-stopped-take-home-assessment-2026-11",
+          "published_at": "2026-11-28T10:53:01.000Z"
+        },
+        {
           "headline": "How to Set Up AI Agents That Work Toward a Million-Dollar Business Goal Instead of Following Prompts",
           "summary": "A new breed of AI-powered one-person business is emerging, one that can detect problems, mobilize its own AI team and keep ambitious revenue goals on track.",
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/building-a-business/the-ai-setup-so-powerful-you-give-it-a-million-dollar-goal-instead-of-a-prompt",
           "published_at": "2026-11-27T20:49:43.000Z"
-        },
-        {
-          "headline": "Stop Building AI Into Your Product. Let Your Customers Bring Their Own.",
-          "summary": "Your B2B customers already pay for an AI assistant. \"Bring your own agent\" lets you plug into it instead of competing with it.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/tech/stop-building-ai-into-your-product-let-your-customers-bring-their-own",
-          "published_at": "2026-11-27T19:00:00.000Z"
-        },
-        {
-          "headline": "The Simple AI Framework I Use to Cut Administrative Waste",
-          "summary": "AI delivers the greatest business impact when it's implemented strategically to eliminate repetitive administrative work, reduce burnout and free employees to focus on high-value, relationship-driven tasks.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/leadership/the-ai-adoption-framework-i-use-to-cut-administrative-waste/505132",
-          "published_at": "2026-11-27T01:00:00.000Z"
         }
       ]
     }
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Business News Daily",
