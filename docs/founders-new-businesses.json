@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-11-28T19:58:05.756Z",
+  "updated_at": "2026-11-29T07:20:42.976Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "The 5 wildest AI predictions from Leopold Aschenbrenner's leaked investor letter",
+          "summary": "Leopold Aschenbrenner, the former OpenAI researcher turned hedge fund founder, is back in the public eye with some startling predictions about AI.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11",
+          "published_at": "2026-11-28T21:11:15.000Z"
+        },
+        {
           "headline": "Founders Are Building an Audience Before They Build a Product. Here's Why That Works",
           "summary": "New LinkedIn research shows founders are using AI to launch faster, then putting the time it saves into their network and their personal brand.",
           "source_name": "Inc.",
@@ -45,13 +52,6 @@
           "source_name": "Business Insider",
           "source_url": "https://www.businessinsider.com/warp-ai-job-interview-stopped-take-home-assessment-2026-11",
           "published_at": "2026-11-28T10:53:01.000Z"
-        },
-        {
-          "headline": "How to Set Up AI Agents That Work Toward a Million-Dollar Business Goal Instead of Following Prompts",
-          "summary": "A new breed of AI-powered one-person business is emerging, one that can detect problems, mobilize its own AI team and keep ambitious revenue goals on track.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/the-ai-setup-so-powerful-you-give-it-a-million-dollar-goal-instead-of-a-prompt",
-          "published_at": "2026-11-27T20:49:43.000Z"
         }
       ]
     }
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Business News Daily",
@@ -189,8 +189,8 @@
     },
     {
       "source": "MarketWatch",
-      "ok": true,
-      "kept": 0
+      "ok": false,
+      "error": "HTTP 400"
     },
     {
       "source": "Yahoo Finance",
