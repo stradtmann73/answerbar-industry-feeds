@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-11-29T07:20:42.976Z",
+  "updated_at": "2026-11-29T20:28:05.188Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "'I Am Not a Doomer': Mark Cuban on Health Care, A.I. and Texas Politics",
+          "summary": "The Dallas-based billionaire's latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+          "source_name": "The New York Times Small Business",
+          "source_url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+          "published_at": "2026-11-29T10:01:55.000Z"
+        },
+        {
           "headline": "The 5 wildest AI predictions from Leopold Aschenbrenner's leaked investor letter",
           "summary": "Leopold Aschenbrenner, the former OpenAI researcher turned hedge fund founder, is back in the public eye with some startling predictions about AI.",
           "source_name": "Business Insider",
@@ -45,13 +52,6 @@
           "source_name": "Inc.",
           "source_url": "https://www.inc.com/nicole-ramirez/founders-building-audience-before-product-ai-linkedin-data/91439195",
           "published_at": "2026-11-28T14:00:00.000Z"
-        },
-        {
-          "headline": "An AI startup killed its job interview test because 'everybody was cheating'",
-          "summary": "Warp recently scrapped take-home tests. Now the startup requires candidates to use AI in live technical interviews.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/warp-ai-job-interview-stopped-take-home-assessment-2026-11",
-          "published_at": "2026-11-28T10:53:01.000Z"
         }
       ]
     }
@@ -115,7 +115,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "Fast Company",
@@ -135,7 +135,7 @@
     {
       "source": "The New York Times Small Business",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "The New York Times Business",
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "Business News Daily",
