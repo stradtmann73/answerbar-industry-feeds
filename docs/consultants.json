@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-11-25T08:26:56.400Z",
+  "updated_at": "2026-11-30T08:12:12.716Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -55,6 +55,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+          "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+          "source_name": "BBC News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-30T06:07:45.000Z"
+        },
+        {
           "headline": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
           "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
           "source_name": "BBC News",
@@ -67,13 +74,6 @@
           "source_name": "NPR Technology",
           "source_url": "https://www.npr.org/2026/11/21/nx-s1-6048599/google-employees-protest-ai-in-schools-policy",
           "published_at": "2026-11-21T22:01:40.000Z"
-        },
-        {
-          "headline": "'The doom of humanity': will the quest to make robotic hands render us obsolete?",
-          "summary": "The one thing stopping AI taking over the world, or at least everyone's jobs? Dexterity. Human hands are anatomical marvels that engineers have struggled for years to replicate. Experts are racing to change that",
-          "source_name": "The Guardian",
-          "source_url": "https://www.theguardian.com/technology/2026/nov/21/robot-hands-future-of-humanity-ai",
-          "published_at": "2026-11-21T06:00:52.000Z"
         }
       ]
     }
@@ -132,7 +132,7 @@
     {
       "source": "BBC News",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "NPR Technology",
