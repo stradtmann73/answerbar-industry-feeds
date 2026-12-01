@@ -1,0 +1,18 @@
+{
+  "key": "financial-advisors-insurance",
+  "title": "AI for Financial Advisors & Insurance",
+  "columns": [
+    { "key": "professional_bodies", "label": "Professional bodies" },
+    { "key": "research", "label": "Research" },
+    { "key": "news", "label": "News" }
+  ],
+  "sources": [
+    { "name": "U.S. Securities and Exchange Commission", "type": "Government agency", "feed": "https://www.sec.gov/news/pressreleases.rss", "column": "professional_bodies", "require": ["ai"] },
+    { "name": "Insurance Journal", "type": "News outlet", "feed": "https://www.insurancejournal.com/rss/news/", "column": "news", "require": ["ai"], "linkSite": ["insurancejournal.com"] },
+    { "name": "Claims Journal", "type": "News outlet", "feed": "https://www.claimsjournal.com/feed/", "column": "news", "require": ["ai"], "linkSite": ["claimsjournal.com"] },
+    { "name": "InsuranceNewsNet", "type": "News outlet", "feed": "https://insurancenewsnet.com/topics/life-insurance-news-articles/feed", "column": "news", "require": ["ai"], "linkSite": ["insurancenewsnet.com"] },
+    { "name": "WealthManagement.com", "type": "News outlet", "feed": "https://www.wealthmanagement.com/rss.xml", "column": "news", "require": ["ai"], "linkSite": ["wealthmanagement.com"] },
+    { "name": "Financial Planning", "type": "News outlet", "feed": "https://www.financial-planning.com/feed?rss=true", "column": "news", "require": ["ai"], "linkSite": ["financial-planning.com"] },
+    { "name": "Kitces (Nerd's Eye View)", "type": "News outlet", "feed": "https://feeds.kitces.com/KitcesNerdsEyeView", "column": "news", "require": ["ai"], "linkSite": ["kitces.com"] }
+  ]
+}
