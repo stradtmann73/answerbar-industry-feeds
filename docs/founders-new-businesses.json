@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-11-30T08:12:12.716Z",
+  "updated_at": "2026-12-01T01:55:43.787Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-          "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-          "source_name": "BBC News",
-          "source_url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-30T06:07:45.000Z"
+          "headline": "Anthropic's CEO Wants to Write the Law Slowing Down Its Competition",
+          "summary": "In an essay, Anthropic's founder proposes legislation that would force AI companies to slow down development of their most advanced models.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/jason-aten/anthropics-ceo-wants-to-write-the-law-slowing-down-its-competition/91444316",
+          "published_at": "2026-11-30T22:22:08.000Z"
         },
         {
-          "headline": "'I Am Not a Doomer': Mark Cuban on Health Care, A.I. and Texas Politics",
-          "summary": "The Dallas-based billionaire's latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
-          "source_name": "The New York Times Small Business",
-          "source_url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
-          "published_at": "2026-11-29T10:01:55.000Z"
+          "headline": "A $22 Billion AI Company Wants to Answer Your Startup's Phone for $29. Here's the Lesson for Founders",
+          "summary": "The cheapest growth money you will ever raise is the call you stop missing.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/tobi-opeyemi-amure/elevenlabs-ai-company-answer-startup-phone-founders/91443925",
+          "published_at": "2026-11-30T20:16:55.000Z"
         },
         {
-          "headline": "The 5 wildest AI predictions from Leopold Aschenbrenner's leaked investor letter",
-          "summary": "Leopold Aschenbrenner, the former OpenAI researcher turned hedge fund founder, is back in the public eye with some startling predictions about AI.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/leopold-aschenbrenner-leaked-investor-letter-situational-awareness-ai-predictions-anthropic-2026-11",
-          "published_at": "2026-11-28T21:11:15.000Z"
+          "headline": "Character AI Bankruptcy Sale Could Include 21 Million Users' Chat Histories, State AGs Warn",
+          "summary": "The bankrupt chatbot startup's most valuable asset may be its trove of user conversations. Now dozens of states are trying to stop that data from being sold.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/sam-blum/character-ai-bankruptcy-sale-could-include-21-million-users-chat-histories-state-ags-warn/91443786",
+          "published_at": "2026-11-30T20:10:20.000Z"
         }
       ]
     }
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 1
+      "kept": 3
     },
     {
       "source": "Fortune",
@@ -108,7 +108,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "Fast Company",
@@ -178,7 +178,7 @@
     {
       "source": "Fox Business",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "MarketWatch",
