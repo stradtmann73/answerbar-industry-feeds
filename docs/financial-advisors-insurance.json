@@ -1,0 +1,81 @@
+{
+  "industry": "financial-advisors-insurance",
+  "title": "AI for Financial Advisors & Insurance",
+  "updated_at": "2026-12-01T21:33:57.735Z",
+  "columns": [
+    {
+      "key": "professional_bodies",
+      "label": "Professional bodies",
+      "items": []
+    },
+    {
+      "key": "research",
+      "label": "Research",
+      "items": []
+    },
+    {
+      "key": "news",
+      "label": "News",
+      "items": [
+        {
+          "headline": "13 Investment Must Reads for This Week (Dec. 1, 2026)",
+          "summary": "Questions about the AI trade and the resulting market tumult dominated recent coverage, including fallout from the Anthropic IPO, performance of buffer ETFs amid the dip and recent trends in investor behavior.",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/etfs/13-investment-must-reads-for-this-week-dec-1-2026-",
+          "published_at": "2026-12-01T17:00:25.000Z"
+        },
+        {
+          "headline": "Carney Warns AI Security Risk Will Grow After Canada Cyberattack",
+          "summary": "Prime Minister Mark Carney said some data was compromised due to a cybersecurity breach within Canadian government networks, and warned artificial intelligence poses a growing risk to national security.",
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/01/341597.htm",
+          "published_at": "2026-12-01T16:23:25.000Z"
+        },
+        {
+          "headline": "Viewpoint: AI Is Changing Cybercrime, in Unexpected Ways",
+          "summary": "An employee joins a Microsoft Teams call with what appears to be the CEO of their company's parent organization.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/01/894052.htm",
+          "published_at": "2026-12-01T11:49:29.000Z"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "U.S. Securities and Exchange Commission",
+      "ok": true,
+      "kept": 0
+    },
+    {
+      "source": "Insurance Journal",
+      "ok": true,
+      "kept": 5
+    },
+    {
+      "source": "Claims Journal",
+      "ok": true,
+      "kept": 3
+    },
+    {
+      "source": "InsuranceNewsNet",
+      "ok": true,
+      "kept": 3
+    },
+    {
+      "source": "WealthManagement.com",
+      "ok": true,
+      "kept": 8
+    },
+    {
+      "source": "Financial Planning",
+      "ok": true,
+      "kept": 0
+    },
+    {
+      "source": "Kitces (Nerd's Eye View)",
+      "ok": true,
+      "kept": 0
+    }
+  ]
+}
