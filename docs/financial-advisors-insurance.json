@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-01T21:33:57.735Z",
+  "updated_at": "2026-12-02T02:16:45.999Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "New research on AI and the future of the actuarial profession",
+          "summary": "\"AI Risks in the Actuarial Profession: Insights from Senior Leaders\" draws on exploratory interviews across insurance, reinsurance, consulting, technology, and academia.",
+          "source_name": "InsuranceNewsNet",
+          "source_url": "https://insurancenewsnet.com/oarticle/new-research-on-ai-and-the-future-of-the-actuarial-profession",
+          "published_at": "2026-12-01T18:36:24.000Z"
+        },
+        {
           "headline": "13 Investment Must Reads for This Week (Dec. 1, 2026)",
           "summary": "Questions about the AI trade and the resulting market tumult dominated recent coverage, including fallout from the Anthropic IPO, performance of buffer ETFs amid the dip and recent trends in investor behavior.",
           "source_name": "WealthManagement.com",
@@ -30,13 +37,6 @@
           "source_name": "Claims Journal",
           "source_url": "https://www.claimsjournal.com/news/national/2026/12/01/341597.htm",
           "published_at": "2026-12-01T16:23:25.000Z"
-        },
-        {
-          "headline": "Viewpoint: AI Is Changing Cybercrime, in Unexpected Ways",
-          "summary": "An employee joins a Microsoft Teams call with what appears to be the CEO of their company's parent organization.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/01/894052.htm",
-          "published_at": "2026-12-01T11:49:29.000Z"
         }
       ]
     }
@@ -50,7 +50,7 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "Claims Journal",
@@ -60,7 +60,7 @@
     {
       "source": "InsuranceNewsNet",
       "ok": true,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "WealthManagement.com",

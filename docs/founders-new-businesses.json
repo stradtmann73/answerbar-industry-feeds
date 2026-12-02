@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-01T21:33:57.735Z",
+  "updated_at": "2026-12-02T02:16:45.999Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,6 +26,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "How to Keep Your Emails From Looking Like Spam in the Age of AI",
+          "summary": "AI has made it easier to write an email. That means everyone can write emails just like yours. Use these tips to be authentic and stand out.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/how-to-keep-your-emails-from-looking-like-spam-in-the-age-of-ai",
+          "published_at": "2026-12-01T22:00:00.000Z"
+        },
+        {
           "headline": "A $6 Press Release Fooled Google's AI. Here's What Business Owners Should Know",
           "summary": "If AI is telling your story, make sure it's getting the facts straight.",
           "source_name": "Inc.",
@@ -38,13 +45,6 @@
           "source_name": "Inc.",
           "source_url": "https://www.inc.com/dan-schawbel/pixar-cofounder-ed-catmull-says-workers-worried-about-ai-should-do-1-thing-differently/91444202",
           "published_at": "2026-12-01T16:15:00.000Z"
-        },
-        {
-          "headline": "Anthropic CEO Says the Company Is Holding Back New AI Models Over Safety Concerns",
-          "summary": "In an alarming essay, Anthropic's CEO writes that the company is reassigning more than 100 employees to safety and security projects.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/anthropic-ceo-says-the-company-is-holding-back-new-ai-models-over-safety-concerns",
-          "published_at": "2026-12-01T15:00:00.000Z"
         }
       ]
     }
@@ -103,12 +103,12 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fast Company",
@@ -182,8 +182,8 @@
     },
     {
       "source": "MarketWatch",
-      "ok": true,
-      "kept": 0
+      "ok": false,
+      "error": "HTTP 400"
     },
     {
       "source": "Yahoo Finance",
