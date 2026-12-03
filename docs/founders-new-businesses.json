@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-02T02:16:45.999Z",
+  "updated_at": "2026-12-03T07:09:07.416Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "How to Keep Your Emails From Looking Like Spam in the Age of AI",
-          "summary": "AI has made it easier to write an email. That means everyone can write emails just like yours. Use these tips to be authentic and stand out.",
+          "headline": "She Went to Harvard to Become an Astronaut, And Ended Up Building a $13 Million AI Business Instead",
+          "summary": "This Harvard alum's career took an unexpected turn.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/how-to-keep-your-emails-from-looking-like-spam-in-the-age-of-ai",
-          "published_at": "2026-12-01T22:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/building-a-business/she-went-to-harvard-to-become-an-astronaut-and-ended-up-building-a-13-million-ai-business-instead",
+          "published_at": "2026-12-02T21:32:31.000Z"
         },
         {
-          "headline": "A $6 Press Release Fooled Google's AI. Here's What Business Owners Should Know",
-          "summary": "If AI is telling your story, make sure it's getting the facts straight.",
+          "headline": "OpenAI Is Offering Small Businesses Free, Hands-On Help. These 4 Types of Companies Aren't Invited",
+          "summary": "OpenWorks Partners can receive up to $8,000 a month to help local businesses integrate AI into their day-to-day operations.",
           "source_name": "Inc.",
-          "source_url": "https://www.inc.com/iza-montalvo/a-6-press-release-fooled-googles-ai-heres-what-business-owners-should-know/91444399",
-          "published_at": "2026-12-01T17:00:00.000Z"
+          "source_url": "https://www.inc.com/moses-jeanfrancois/openai-offering-small-businesses-free-hands-on-help/91444724",
+          "published_at": "2026-12-02T17:17:01.000Z"
         },
         {
-          "headline": "Pixar Co-Founder Ed Catmull Says Workers Worried About AI Should Do 1 Thing Differently",
-          "summary": "The 81-year-old says engaging with new technology is better than resisting it, which gives owners a way to talk with employees who feel anxious.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/dan-schawbel/pixar-cofounder-ed-catmull-says-workers-worried-about-ai-should-do-1-thing-differently/91444202",
-          "published_at": "2026-12-01T16:15:00.000Z"
+          "headline": "How to Get AI to Recommend Your Company, Why 10 Independent Sources Beat a Big Launch",
+          "summary": "A loud launch splash or an SEO checklist will not put your company in AI answers. Here's what actually gets brands recommended.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/how-to-get-ai-to-recommend-your-company-why-10-independent-sources-beat-a-big-launch",
+          "published_at": "2026-12-02T15:45:00.000Z"
         }
       ]
     }
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fortune",
@@ -108,7 +108,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 1
+      "kept": 3
     },
     {
       "source": "Fast Company",
@@ -123,7 +123,7 @@
     {
       "source": "BBC News",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "The New York Times Small Business",
@@ -178,12 +178,12 @@
     {
       "source": "Fox Business",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "MarketWatch",
-      "ok": false,
-      "error": "HTTP 400"
+      "ok": true,
+      "kept": 0
     },
     {
       "source": "Yahoo Finance",

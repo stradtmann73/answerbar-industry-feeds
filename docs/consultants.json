@@ -1,12 +1,19 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-01T21:33:57.735Z",
+  "updated_at": "2026-12-03T07:09:07.416Z",
   "columns": [
     {
       "key": "professional_bodies",
       "label": "Professional bodies",
       "items": [
+        {
+          "headline": "Marc Hodes is our new AI&Digital Centre for Excellence Lead",
+          "summary": "A new chapter for EMCC Global's AI & Digital Centre for Excellence. As AI continues to reshape the world of work, how do we ensure that coaching, mentoring and supervision",
+          "source_name": "EMCC Global",
+          "source_url": "https://emccglobal.org/marc-hodes-is-our-new-aidigital-centre-for-excellence-lead/",
+          "published_at": "2026-12-02T08:10:50.000Z"
+        },
         {
           "headline": "The Phishing Scam I Almost Fell for Started as a Consulting Inquiry",
           "summary": "I work in technology, cybersecurity, and AI, and I still came close to falling for a phishing scam. It started with an email that looked like the kind of inquiry",
@@ -20,13 +27,6 @@
           "source_name": "Chartered Management Institute",
           "source_url": "https://www.managers.org.uk/knowledge-and-insights/article/the-human-connection-why-empathy-is-a-managers-unique-edge-in-the-age-of-ai/",
           "published_at": "2026-11-06T09:56:22.000Z"
-        },
-        {
-          "headline": "\"Make sure it's your servant\": great communication in the AI era",
-          "summary": "Find out how to make the best of communication in an AI world without losing the human touch.",
-          "source_name": "Chartered Management Institute",
-          "source_url": "https://www.managers.org.uk/knowledge-and-insights/article/make-sure-its-your-servant-great-communication-in-the-ai-era/",
-          "published_at": "2026-11-05T12:45:51.000Z"
         }
       ]
     },
@@ -34,6 +34,13 @@
       "key": "research",
       "label": "Research",
       "items": [
+        {
+          "headline": "AI is not 'gutting' Canada's tech sector, it is transforming it",
+          "summary": "Some areas of Canada's tech sector are shrinking, while others are growing. This changing landscape may require workers to gain new skills.",
+          "source_name": "The Conversation",
+          "source_url": "https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205",
+          "published_at": "2026-12-02T13:04:42.000Z"
+        },
         {
           "headline": "With AI blamed for mass layoffs, here's how we can ensure workers get a fairer go",
           "summary": "A string of mass redundancies highlights the need to strengthen workers' rights. Countries such as Germany and Denmark offer approaches that could work here, too.",
@@ -55,6 +62,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+          "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+          "source_name": "NPR",
+          "source_url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+          "published_at": "2026-12-02T10:00:00.000Z"
+        },
+        {
           "headline": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
           "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
           "source_name": "NPR",
@@ -67,13 +81,6 @@
           "source_name": "BBC News",
           "source_url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-11-30T06:07:45.000Z"
-        },
-        {
-          "headline": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-          "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
-          "source_name": "BBC News",
-          "source_url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-23T00:08:00.000Z"
         }
       ]
     }
@@ -82,7 +89,7 @@
     {
       "source": "Chartered Management Institute",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Institute of Management Consultants USA",
@@ -92,7 +99,7 @@
     {
       "source": "EMCC Global",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Pew Research Center",
@@ -102,7 +109,7 @@
     {
       "source": "NPR",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "MIT Sloan Management Review",
@@ -117,7 +124,7 @@
     {
       "source": "The Conversation",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "MIT Technology Review",
@@ -132,7 +139,7 @@
     {
       "source": "BBC News",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "NPR Technology",
