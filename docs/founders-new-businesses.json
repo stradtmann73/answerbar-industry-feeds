@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-04T07:52:19.457Z",
+  "updated_at": "2026-12-04T20:46:09.625Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Bill Gates warns major cyberattacks could become a weekly reality",
-          "summary": "Microsoft co-founder Bill Gates expects significant cyberattacks to make headlines every week in the coming years, he said Thursday during Axios' AI+ Summit in San Francisco.",
-          "source_name": "Axios",
-          "source_url": "https://www.axios.com/2026/12/04/ai-risks-bill-gates-microsoft-cyberattacks",
-          "published_at": "2026-12-04T02:04:25.000Z"
+          "headline": "Ukrainian soldiers are eyeing a new early warning sensor to spot Russian drones before it's too late",
+          "summary": "A British-Ukrainian startup has developed an AI-enabled passive sensor network to track drone activity and identify launch patterns.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/ukrainian-troops-want-more-early-warning-sensors-spot-russian-drones-2026-12",
+          "published_at": "2026-12-04T15:35:05.000Z"
         },
         {
-          "headline": "Emma Grede Makes Time for an 8 a.m. Call With Aspiring Entrepreneurs. Here's Why",
-          "summary": "AI may be taking entry-level jobs, but it can't replace a good mentor.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/daniela-pierre-bravo/emma-grede-says-ai-makes-workplace-mentorship-more-important-than-ever/91446514",
-          "published_at": "2026-12-03T20:00:00.000Z"
-        },
-        {
-          "headline": "AI Agents Made Code Cheap. Here's How Software Companies Can Still Win.",
-          "summary": "The SaaSpocalypse is real, but it isn't hitting every tool equally. Here's how to tell which software is prepping and which is just praying.",
+          "headline": "Skydance Could Cut Up to 8,000 Jobs After Its $111 Billion Warner Bros. Deal. Where Is the Ax Falling?",
+          "summary": "David Ellison's new media empire is carrying $87 billion in debt, and AI is part of his plan to pay it down.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/ai-agents-made-code-cheap-heres-how-software-companies-can-still-win",
-          "published_at": "2026-12-03T19:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/skydance-could-cut-up-to-8000-jobs-after-its-111-billion-warner-bros-deal",
+          "published_at": "2026-12-04T14:45:00.000Z"
+        },
+        {
+          "headline": "Software Ate the World. AI Will Eat the Winners.",
+          "summary": "The last wave crowned the giants. This one is priced against the wage bill.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/software-ate-the-world-ai-will-eat-the-winners",
+          "published_at": "2026-12-04T14:35:00.000Z"
         }
       ]
     }
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "Fortune",
@@ -108,7 +108,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 1
+      "kept": 4
     },
     {
       "source": "Fast Company",
@@ -153,7 +153,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Business News Daily",

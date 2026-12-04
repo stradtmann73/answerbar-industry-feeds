@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-04T07:52:19.457Z",
+  "updated_at": "2026-12-04T20:46:09.625Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "What Do AI Damage Estimates Bring to the Claims Table?",
-          "summary": "Bringing two sides on anything together seems less than likely in an increasingly polarized world. But some believe that artificial intelligence has a chance to bring two opposites closer to an unlikely agreement.",
+          "headline": "Google Invests $17 Billion in Georgia Data Center Campus",
+          "summary": "Alphabet Inc.'s Google plans to invest $17 billion in a new data center campus near Augusta, Georgia, expanding its footprint in the state as technology companies pour billions into infrastructure to support artificial...",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/04/894566.htm",
-          "published_at": "2026-12-04T06:11:13.000Z"
+          "source_url": "https://www.insurancejournal.com/news/southeast/2026/12/04/894659.htm",
+          "published_at": "2026-12-04T15:19:40.000Z"
         },
         {
-          "headline": "NSA and Big Tech Sound Alarm Over AI Threat to Encryption",
-          "summary": "A coalition of US tech companies made an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption \"as soon as possible,\" with one executive warning, \"Do not ignore this.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/04/894569.htm",
-          "published_at": "2026-12-04T06:03:35.000Z"
+          "headline": "The WealthStack Podcast: When AI Meets Human Irrationality with Michael Liersch",
+          "summary": "Edelman Financial Engines' Michael Liersch discusses the intersection of AI, behavioral finance and financial planning.",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-when-ai-meets-human-irrationality-with-michael-liersch",
+          "published_at": "2026-12-04T14:47:47.000Z"
         },
         {
-          "headline": "AI Cyberattacks Stir Business Leaders on Who Should Shoulder The Costs",
-          "summary": "A boom in cyberattacks powered by artificial intelligence has business executives questioning whether the technology companies behind powerful AI should bear more responsibility for any financial harm their systems...",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/04/341653.htm",
-          "published_at": "2026-12-04T06:00:11.000Z"
+          "headline": "Vanguard's Altruist Acquisition Could Bring a Big Four Custodian Back to the Forefront",
+          "summary": "With the deal closed, Altruist CEO Jason Wenk plans to accelerate platform development and embed Hazel AI more deeply, while analysts see opportunities for Vanguard to expand its advisor reach and low-cost fund...",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/advisor-support-platforms/vanguard-closes-altruist-deal-eyes-ai-driven-growth",
+          "published_at": "2026-12-04T14:43:52.000Z"
         }
       ]
     }
@@ -50,7 +50,7 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "Claims Journal",
@@ -65,12 +65,12 @@
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 7
+      "kept": 8
     },
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Kitces (Nerd's Eye View)",
