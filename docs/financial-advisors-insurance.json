@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-03T07:09:07.416Z",
+  "updated_at": "2026-12-04T07:52:19.457Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Data Center Noise Is Keeping Neighbors Up, and Fueling Lawsuits",
-          "summary": "For residents near a small Mississippi community where Elon Musk built a power plant to run one of the world's largest artificial-intelligence supercomputers, the sound of the AI boom is like a leaf blower that never...",
+          "headline": "What Do AI Damage Estimates Bring to the Claims Table?",
+          "summary": "Bringing two sides on anything together seems less than likely in an increasingly polarized world. But some believe that artificial intelligence has a chance to bring two opposites closer to an unlikely agreement.",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/03/894339.htm",
-          "published_at": "2026-12-03T06:06:42.000Z"
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/04/894566.htm",
+          "published_at": "2026-12-04T06:11:13.000Z"
         },
         {
-          "headline": "Markets/Coverages: Coalition Unveils New Affirmative AI Coverage Endorsements",
-          "summary": "Cyber insurer Coalition announced a suite of AI endorsements designed to expand and affirm its coverage.",
+          "headline": "NSA and Big Tech Sound Alarm Over AI Threat to Encryption",
+          "summary": "A coalition of US tech companies made an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption \"as soon as possible,\" with one executive warning, \"Do not ignore this.",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/02/894319.htm",
-          "published_at": "2026-12-02T17:35:11.000Z"
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/04/894569.htm",
+          "published_at": "2026-12-04T06:03:35.000Z"
         },
         {
-          "headline": "Google Sued by Parents Trying to Keep AI Out of Schools",
-          "summary": "A group of parents sued Google on Tuesday to curb the tech giant's aggressive push to distribute its artificial intelligence tools to students in K-12 schools.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/02/894237.htm",
-          "published_at": "2026-12-02T14:29:24.000Z"
+          "headline": "AI Cyberattacks Stir Business Leaders on Who Should Shoulder The Costs",
+          "summary": "A boom in cyberattacks powered by artificial intelligence has business executives questioning whether the technology companies behind powerful AI should bear more responsibility for any financial harm their systems...",
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/04/341653.htm",
+          "published_at": "2026-12-04T06:00:11.000Z"
         }
       ]
     }
@@ -50,12 +50,12 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "InsuranceNewsNet",
@@ -65,7 +65,7 @@
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 8
+      "kept": 7
     },
     {
       "source": "Financial Planning",

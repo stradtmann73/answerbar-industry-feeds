@@ -1,12 +1,19 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-03T07:09:07.416Z",
+  "updated_at": "2026-12-04T07:52:19.457Z",
   "columns": [
     {
       "key": "professional_bodies",
       "label": "Professional bodies",
       "items": [
+        {
+          "headline": "From managing people to leading people and AI: the new leadership challenge of agentic AI",
+          "summary": "As AI begins to act, the real test of leadership will be knowing when to trust it, when to question it and who is accountable",
+          "source_name": "Chartered Management Institute",
+          "source_url": "https://www.managers.org.uk/knowledge-and-insights/article/from-managing-people-to-leading-people-and-ai-the-new-leadership-challenge-of-agentic-ai/",
+          "published_at": "2026-12-03T21:25:50.000Z"
+        },
         {
           "headline": "Marc Hodes is our new AI&Digital Centre for Excellence Lead",
           "summary": "A new chapter for EMCC Global's AI & Digital Centre for Excellence. As AI continues to reshape the world of work, how do we ensure that coaching, mentoring and supervision",
@@ -20,13 +27,6 @@
           "source_name": "Institute of Management Consultants USA",
           "source_url": "https://www.imcusa.org/the-phishing-scam-i-almost-fell-for-started-as-a-consulting-inquiry/",
           "published_at": "2026-11-10T12:23:00.000Z"
-        },
-        {
-          "headline": "The human connection: why empathy is a manager's unique edge in the age of AI",
-          "summary": "Reflections on a CMI Malaysia roundtable, held on 26 October 2026 in Kuala Lumpur",
-          "source_name": "Chartered Management Institute",
-          "source_url": "https://www.managers.org.uk/knowledge-and-insights/article/the-human-connection-why-empathy-is-a-managers-unique-edge-in-the-age-of-ai/",
-          "published_at": "2026-11-06T09:56:22.000Z"
         }
       ]
     },
