@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-04T20:46:09.625Z",
+  "updated_at": "2026-12-05T07:39:36.231Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Ukrainian soldiers are eyeing a new early warning sensor to spot Russian drones before it's too late",
-          "summary": "A British-Ukrainian startup has developed an AI-enabled passive sensor network to track drone activity and identify launch patterns.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/ukrainian-troops-want-more-early-warning-sensors-spot-russian-drones-2026-12",
-          "published_at": "2026-12-04T15:35:05.000Z"
+          "headline": "4 AI Strategies I'd Use to Build a Profitable One-Person Business in 2027 (No Staff, No Code).",
+          "summary": "AI is reshaping how businesses launch, uncover opportunities and gain a competitive edge before their first sale.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/4-ai-strategies-id-use-to-build-a-profitable-one-person-business-in-2027-no-staff-no-code",
+          "published_at": "2026-12-05T03:00:00.000Z"
         },
         {
-          "headline": "Skydance Could Cut Up to 8,000 Jobs After Its $111 Billion Warner Bros. Deal. Where Is the Ax Falling?",
-          "summary": "David Ellison's new media empire is carrying $87 billion in debt, and AI is part of his plan to pay it down.",
+          "headline": "What Chairing the Space Force Association Taught Me About AI Governance That Most Boardrooms Miss",
+          "summary": "Boards can speed up AI adoption without losing control by assigning clear owners, cutting committee bottlenecks and building oversight into their systems.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/skydance-could-cut-up-to-8000-jobs-after-its-111-billion-warner-bros-deal",
-          "published_at": "2026-12-04T14:45:00.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/what-chairing-the-space-force-association-taught-me-about-ai-governance-that-most-boardrooms-miss",
+          "published_at": "2026-12-04T21:00:00.000Z"
         },
         {
-          "headline": "Software Ate the World. AI Will Eat the Winners.",
-          "summary": "The last wave crowned the giants. This one is priced against the wage bill.",
+          "headline": "Not Every Business Problem Needs Another Hire. Here's What to Consider First.",
+          "summary": "Before you make your next hire, map the work. AI made execution cheap. The edge now is judgement.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/software-ate-the-world-ai-will-eat-the-winners",
-          "published_at": "2026-12-04T14:35:00.000Z"
+          "source_url": "https://www.entrepreneur.com/entrepreneurs/not-every-business-problem-needs-another-hire-heres-what-to-consider-first",
+          "published_at": "2026-12-04T18:00:00.000Z"
         }
       ]
     }
@@ -108,7 +108,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "Fast Company",

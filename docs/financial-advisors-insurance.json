@@ -55,7 +55,7 @@
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "InsuranceNewsNet",
@@ -65,7 +65,7 @@
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 8
+      "kept": 7
     },
     {
       "source": "Financial Planning",
