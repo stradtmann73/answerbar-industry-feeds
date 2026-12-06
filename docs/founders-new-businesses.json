@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-05T20:26:24.013Z",
+  "updated_at": "2026-12-06T20:27:08.888Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
+          "summary": "Halter's virtual fences started on a New Zealand dairy farm. Next comes a test of whether the technology can change the economics of ranching worldwide.",
+          "source_name": "Bloomberg",
+          "source_url": "https://www.bloomberg.com/news/features/2026-12-06/thiel-backed-2-billion-startup-bets-ai-collars-can-rule-cattle",
+          "published_at": "2026-12-06T18:00:32.000Z"
+        },
+        {
+          "headline": "AI is worth about $47,000 to your small business, unless it's more than 8 years old",
+          "summary": "JPMorganChase Institute data on 124,000 small businesses shows that one of the oldest patterns in economics and technology is playing out again.",
+          "source_name": "Fortune",
+          "source_url": "https://fortune.com/2026/12/06/small-business-ai-revenue-jpmorganchase-institute-older-firms/",
+          "published_at": "2026-12-06T14:00:00.000Z"
+        },
+        {
           "headline": "Canva Is Getting Hired Mid-Workflow. Why Every Business Should Treat AI Assistants as a Sales Channel",
           "summary": "Canva's AI-assistant push is bringing in hundreds of thousands of sign-ups mid-task, showing how founders can turn agents into a real acquisition channel.",
           "source_name": "Inc.",
           "source_url": "https://www.inc.com/robert-gillespie/canva-ai-assistants-mid-workflow-sales-channel/91445014",
           "published_at": "2026-12-05T14:00:00.000Z"
-        },
-        {
-          "headline": "GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
-          "summary": "Thomas Dohmke hired a 14-year-old at his startup, Entire. The hire raises a question about how AI could change who gets ahead in software engineering.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
-          "published_at": "2026-12-05T12:00:01.000Z"
-        },
-        {
-          "headline": "4 AI Strategies I'd Use to Build a Profitable One-Person Business in 2027 (No Staff, No Code).",
-          "summary": "AI is reshaping how businesses launch, uncover opportunities and gain a competitive edge before their first sale.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/4-ai-strategies-id-use-to-build-a-profitable-one-person-business-in-2027-no-staff-no-code",
-          "published_at": "2026-12-05T03:00:00.000Z"
         }
       ]
     }
@@ -103,7 +103,7 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Entrepreneur",
@@ -143,7 +143,7 @@
     {
       "source": "Bloomberg",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Forbes Entrepreneurs",
@@ -153,7 +153,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Business News Daily",
