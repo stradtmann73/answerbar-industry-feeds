@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-06T20:27:08.888Z",
+  "updated_at": "2026-12-07T08:01:16.603Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,6 +26,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy",
+          "summary": "OpenAI CEO Sam Altman says businesses still aren't ambitious enough with what they can achieve with AI.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
+          "published_at": "2026-12-07T06:19:45.000Z"
+        },
+        {
           "headline": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
           "summary": "Halter's virtual fences started on a New Zealand dairy farm. Next comes a test of whether the technology can change the economics of ranching worldwide.",
           "source_name": "Bloomberg",
@@ -38,13 +45,6 @@
           "source_name": "Fortune",
           "source_url": "https://fortune.com/2026/12/06/small-business-ai-revenue-jpmorganchase-institute-older-firms/",
           "published_at": "2026-12-06T14:00:00.000Z"
-        },
-        {
-          "headline": "Canva Is Getting Hired Mid-Workflow. Why Every Business Should Treat AI Assistants as a Sales Channel",
-          "summary": "Canva's AI-assistant push is bringing in hundreds of thousands of sign-ups mid-task, showing how founders can turn agents into a real acquisition channel.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/robert-gillespie/canva-ai-assistants-mid-workflow-sales-channel/91445014",
-          "published_at": "2026-12-05T14:00:00.000Z"
         }
       ]
     }
@@ -103,7 +103,7 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
@@ -143,7 +143,7 @@
     {
       "source": "Bloomberg",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Forbes Entrepreneurs",
@@ -153,7 +153,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Business News Daily",
