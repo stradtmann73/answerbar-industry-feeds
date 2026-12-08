@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-08T01:56:11.015Z",
+  "updated_at": "2026-12-08T18:16:09.814Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Richard Socher's startup is teaching AI to build itself. His 3 reasons why it won't end in apocalypse include capitalism itself",
-          "summary": "The CEO of $4.65 billion startup Recursive dismissed \"very elaborate, very creative sci-fi scenarios that are sometimes now disguised as research.\"",
-          "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/07/richard-socher-recursive-self-improving-ai-apocalypse-capitalism-supply-chain-brainstorm-ai/",
-          "published_at": "2026-12-07T23:18:27.000Z"
+          "headline": "From Disney to Notion: 53 Leaders Who Pulled Off 2026's Boldest Business Bets",
+          "summary": "From billion-dollar deals to breakthroughs in AI, these 53 executives and entrepreneurs have made an impact on their companies and industries.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/staff/from-disney-to-notion-53-leaders-who-pulled-off-2026s-boldest-business-bets/91430805",
+          "published_at": "2026-12-08T12:00:00.000Z"
         },
         {
-          "headline": "Mark Cuban Says AI Agents Are Creating More Work. His Fix Isn't More Technology",
-          "summary": "The entrepreneur and investor said that AI agents are giving him anxiety. His proposed solution is unexpected.",
+          "headline": "Two Friends Hated Bad Movie Dubbing. Now Nvidia, Meta, and Stripe Use Their $22 Billion Startup",
+          "summary": "The generative AI voice company has expanded into conversational AI customer service agents used by businesses and governments alike.",
           "source_name": "Inc.",
-          "source_url": "https://www.inc.com/kevin-haynes/mark-cuban-says-ai-agents-creating-more-work/91448280",
-          "published_at": "2026-12-07T22:45:34.000Z"
+          "source_url": "https://www.inc.com/aaron-mok/two-friends-hated-bad-movie-dubbing-now-nvidia-meta-and-stripe-use-their-22-billion-startup/91430584",
+          "published_at": "2026-12-08T12:00:00.000Z"
         },
         {
-          "headline": "Google Is Putting a Price on AI Agents. Here's What Small Businesses Need to Ask Now",
-          "summary": "Google's new Workspace AI agent rules take effect February 1 with paid tiers starting April 1, here is what small businesses should ask vendors and admins now.",
+          "headline": "The 'Show and Tell' Fundraising Strategy That Took Midi Health to a $1 Billion Valuation",
+          "summary": "How founder Joanna Strober won over skeptical investors, scaled a multistate virtual care clinic, and leveraged AI to build the first menopause-focused unicorn.",
           "source_name": "Inc.",
-          "source_url": "https://www.inc.com/pam-didner/google-ai-agents-mcp-workspace-pricing-2027/91447946",
-          "published_at": "2026-12-07T21:58:52.000Z"
+          "source_url": "https://www.inc.com/kaylawebster/the-show-and-tell-fundraising-strategy-that-took-midi-health-to-a-1-billion-valuation/91430566",
+          "published_at": "2026-12-08T12:00:00.000Z"
         }
       ]
     }
@@ -98,22 +98,22 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 3
+      "kept": 6
     },
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Axios",
@@ -168,7 +168,7 @@
     {
       "source": "Los Angeles Times Business",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "USA Today Money",
