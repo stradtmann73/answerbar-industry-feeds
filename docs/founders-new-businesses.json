@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-07T08:01:16.603Z",
+  "updated_at": "2026-12-08T01:56:11.015Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy",
-          "summary": "OpenAI CEO Sam Altman says businesses still aren't ambitious enough with what they can achieve with AI.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
-          "published_at": "2026-12-07T06:19:45.000Z"
-        },
-        {
-          "headline": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
-          "summary": "Halter's virtual fences started on a New Zealand dairy farm. Next comes a test of whether the technology can change the economics of ranching worldwide.",
-          "source_name": "Bloomberg",
-          "source_url": "https://www.bloomberg.com/news/features/2026-12-06/thiel-backed-2-billion-startup-bets-ai-collars-can-rule-cattle",
-          "published_at": "2026-12-06T18:00:32.000Z"
-        },
-        {
-          "headline": "AI is worth about $47,000 to your small business, unless it's more than 8 years old",
-          "summary": "JPMorganChase Institute data on 124,000 small businesses shows that one of the oldest patterns in economics and technology is playing out again.",
+          "headline": "Richard Socher's startup is teaching AI to build itself. His 3 reasons why it won't end in apocalypse include capitalism itself",
+          "summary": "The CEO of $4.65 billion startup Recursive dismissed \"very elaborate, very creative sci-fi scenarios that are sometimes now disguised as research.\"",
           "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/06/small-business-ai-revenue-jpmorganchase-institute-older-firms/",
-          "published_at": "2026-12-06T14:00:00.000Z"
+          "source_url": "https://fortune.com/2026/12/07/richard-socher-recursive-self-improving-ai-apocalypse-capitalism-supply-chain-brainstorm-ai/",
+          "published_at": "2026-12-07T23:18:27.000Z"
+        },
+        {
+          "headline": "Mark Cuban Says AI Agents Are Creating More Work. His Fix Isn't More Technology",
+          "summary": "The entrepreneur and investor said that AI agents are giving him anxiety. His proposed solution is unexpected.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/kevin-haynes/mark-cuban-says-ai-agents-creating-more-work/91448280",
+          "published_at": "2026-12-07T22:45:34.000Z"
+        },
+        {
+          "headline": "Google Is Putting a Price on AI Agents. Here's What Small Businesses Need to Ask Now",
+          "summary": "Google's new Workspace AI agent rules take effect February 1 with paid tiers starting April 1, here is what small businesses should ask vendors and admins now.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/pam-didner/google-ai-agents-mcp-workspace-pricing-2027/91447946",
+          "published_at": "2026-12-07T21:58:52.000Z"
         }
       ]
     }
@@ -98,17 +98,17 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 1
+      "kept": 3
     },
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fast Company",
@@ -153,7 +153,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Business News Daily",

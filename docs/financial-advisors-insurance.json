@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-07T08:01:16.603Z",
+  "updated_at": "2026-12-08T01:56:11.015Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "FBI Warns AI Is Helping Hackers Automate Attacks on US Targets",
-          "summary": "The Federal Bureau of Investigation warned that hackers are increasingly using artificial intelligence to conduct cyberattacks against US government agencies and private companies, allowing them to probe computer...",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/07/894723.htm",
-          "published_at": "2026-12-07T06:02:12.000Z"
+          "headline": "Recently-Launched Aligned Wealth Adds $2.5B Team From Capital Group",
+          "summary": "$5.5B Aligned Wealth, which is leaning into AI-driven wealth platforms, has added a San Francisco office a few months after launch with a duo from Capital Group Private Client Services.",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/ria-news/newly-launched-aligned-wealth-adds-2-5b-team-from-capital-group",
+          "published_at": "2026-12-07T21:43:40.000Z"
         },
         {
-          "headline": "NSA And Big Tech Sound Alarm Over AI Threat to Encryption",
-          "summary": "A coalition of U.S. tech companies made an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption \"as soon as possible,\" with one executive warning, \"Do not ignore this.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/07/341672.htm",
-          "published_at": "2026-12-07T06:00:09.000Z"
+          "headline": "Morningstar Opens Research to Advisors Via Common AI Platforms",
+          "summary": "Financial advisors using Morningstar's direct platform can now tap Claude, ChatGPT and Copilot through new MCP connectors for investment research and portfolio analysis.",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/morningstar-opens-ai-research-to-advisors-via-mcp",
+          "published_at": "2026-12-07T18:35:10.000Z"
         },
         {
-          "headline": "Google Invests $17 Billion in Georgia Data Center Campus",
-          "summary": "Alphabet Inc.'s Google plans to invest $17 billion in a new data center campus near Augusta, Georgia, expanding its footprint in the state as technology companies pour billions into infrastructure to support artificial...",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/southeast/2026/12/04/894659.htm",
-          "published_at": "2026-12-04T15:19:40.000Z"
+          "headline": "Private market deals still depend on relationships, not AI, says wealthtech CEO",
+          "summary": "Anna Joo Fee built wealthtech firm Goodfin to help serve busy, high-earning investors shut out of pre-IPO deals. Then advisors and family offices started calling.",
+          "source_name": "Financial Planning",
+          "source_url": "https://www.financial-planning.com/news/private-market-deals-still-depend-on-relationships-not-ai-says-wealthtech-ceo",
+          "published_at": "2026-12-07T18:29:35.000Z"
         }
       ]
     }
@@ -55,22 +55,22 @@
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "InsuranceNewsNet",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 7
+      "kept": 8
     },
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Kitces (Nerd's Eye View)",
