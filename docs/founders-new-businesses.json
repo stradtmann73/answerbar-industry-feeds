@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-09T03:47:06.248Z",
+  "updated_at": "2026-12-09T20:50:30.007Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "An AI-Built Website Can Save You Time and Money Now, But Here's the Long-Term Cost You Might Be Overlooking",
-          "summary": "AI can dramatically reduce the cost of launching a website. Founders also need to understand what happens when the business outgrows what they built.",
+          "headline": "Your Business Has Years of Valuable Content. AI Can Help You Put It Back to Work.",
+          "summary": "Your company's older articles and resources may still hold valuable knowledge. Here's how to find what's worth updating.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/tech/an-ai-built-website-can-save-you-time-and-money-now-but-heres-the-long-term-cost-you-might-be-overlooking",
-          "published_at": "2026-12-08T18:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/tech/your-business-has-years-of-valuable-content-ai-can-help-you-put-it-back-to-work",
+          "published_at": "2026-12-09T18:00:00.000Z"
         },
         {
-          "headline": "AI Assistants Now Decide Which Brands Shoppers Consider. Here's How to Win the Recommendation.",
-          "summary": "Agentic commerce has arrived as discovery, not checkout, and brands that don't own the AI's recommendation may never be considered.",
+          "headline": "3 Women Who Started Side Hustles Making $10K+ a Month Reveal the Most Valuable AI Tools They Used in the Early Days",
+          "summary": "Learn from them to launch your own lucrative business.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/tech/ai-assistants-now-decide-which-brands-shoppers-consider-heres-how-to-win-the-recommendation",
-          "published_at": "2026-12-08T17:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/side-hustle/3-women-who-started-side-hustles-making-10k-a-month-reveal-the-most-valuable-ai-tools-they-used-in-the-early-days",
+          "published_at": "2026-12-09T17:43:30.000Z"
         },
         {
-          "headline": "Taylor Swift Vows to 'Do Whatever' It Takes to Stop Deepfakes in First Public Comments About AI",
-          "summary": "Fake AI wedding photos and AI-generated songs based on her work? Taylor Swift calls it \"all weird.\"",
+          "headline": "Why Small Businesses Are Hiring AI, Not Elves, This Holiday Season",
+          "summary": "Facing tighter margins and larger workloads, small business owners are using AI this holiday season to speed up marketing, forecast inventory and keep checkout moving.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/taylor-swift-vows-to-do-whatever-it-takes-to-stop-deepfakes-in-first-public-comments-about-ai",
-          "published_at": "2026-12-08T16:28:08.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/why-small-businesses-are-hiring-ai-not-elves-this-holiday-season",
+          "published_at": "2026-12-09T14:35:00.000Z"
         }
       ]
     }
@@ -98,17 +98,17 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "Fast Company",
@@ -138,7 +138,7 @@
     {
       "source": "The Wall Street Journal",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Bloomberg",

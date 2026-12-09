@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-08T18:16:09.814Z",
+  "updated_at": "2026-12-09T20:50:30.007Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "New York Times Sues Musk's SpaceXSI for Copyright Infringement Over AI Training",
-          "summary": "The New York Times sued SpaceXSI in San Francisco federal court on Monday, alleging Elon Musk's company misused millions of the news organization's articles without permission to train its AI-powered chatbot Grok.",
+          "headline": "Cyber Insurance Prices Stabilize (for the Most Part) as AI-Related Cyber Threats Rise",
+          "summary": "The global cyber insurance sector is showing increasing signs of stability, a trend that is supported by selective underwriting, robust reserving practices, and adequate reinsurance protection, according to S&P Global...",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/08/894956.htm",
-          "published_at": "2026-12-08T15:20:37.000Z"
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/09/895123.htm",
+          "published_at": "2026-12-09T16:55:26.000Z"
         },
         {
-          "headline": "Florida Pension Cuts Stock Holdings on AI Concentration Risk",
-          "summary": "Florida's $233 billion public pension fund cut its global stock holdings by 2% amid concerns that its investments were too heavily concentrated in companies tied to artificial intelligence.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/southeast/2026/12/08/894944.htm",
-          "published_at": "2026-12-08T15:02:46.000Z"
+          "headline": "AI Peril Everywhere Leaves Finance Chiefs With Few Escape Routes",
+          "summary": "Finance chiefs grappling with mounting AI risks are casting a wide net to diversify their investments, but a difficult year for private markets has left them with few straightforward options.",
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/09/341739.htm",
+          "published_at": "2026-12-09T16:25:26.000Z"
         },
         {
-          "headline": "RIA Edge Podcast: Building a Digitally Native RIA Platform with Ritik Malhotra",
-          "summary": "Savvy Wealth's Ritik Malhotra explains how the firm pairs its 1099 advisor model with AI tools to help advisors and the RIA grow.",
-          "source_name": "WealthManagement.com",
-          "source_url": "https://www.wealthmanagement.com/ria-edge/ria-edge-podcast-building-a-digitally-native-ria-platform-with-ritik-malhotra",
-          "published_at": "2026-12-08T14:31:55.000Z"
+          "headline": "Business Leaders Invited to Meet Trump's AI Task Force",
+          "summary": "JPMorgan Chase & Co.'s Jamie Dimon and Goldman Sachs Group Inc.'s David Solomon are among the business leaders slated to attend a roundtable Wednesday with President Donald Trump's artificial intelligence task force...",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/09/895143.htm",
+          "published_at": "2026-12-09T15:48:05.000Z"
         }
       ]
     }
@@ -55,7 +55,7 @@
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 4
+      "kept": 5
     },
     {
       "source": "InsuranceNewsNet",
@@ -65,12 +65,12 @@
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 7
+      "kept": 6
     },
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Kitces (Nerd's Eye View)",
