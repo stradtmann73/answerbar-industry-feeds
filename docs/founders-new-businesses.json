@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-08T18:16:09.814Z",
+  "updated_at": "2026-12-09T03:47:06.248Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "From Disney to Notion: 53 Leaders Who Pulled Off 2026's Boldest Business Bets",
-          "summary": "From billion-dollar deals to breakthroughs in AI, these 53 executives and entrepreneurs have made an impact on their companies and industries.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/staff/from-disney-to-notion-53-leaders-who-pulled-off-2026s-boldest-business-bets/91430805",
-          "published_at": "2026-12-08T12:00:00.000Z"
+          "headline": "An AI-Built Website Can Save You Time and Money Now, But Here's the Long-Term Cost You Might Be Overlooking",
+          "summary": "AI can dramatically reduce the cost of launching a website. Founders also need to understand what happens when the business outgrows what they built.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/tech/an-ai-built-website-can-save-you-time-and-money-now-but-heres-the-long-term-cost-you-might-be-overlooking",
+          "published_at": "2026-12-08T18:00:00.000Z"
         },
         {
-          "headline": "Two Friends Hated Bad Movie Dubbing. Now Nvidia, Meta, and Stripe Use Their $22 Billion Startup",
-          "summary": "The generative AI voice company has expanded into conversational AI customer service agents used by businesses and governments alike.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/aaron-mok/two-friends-hated-bad-movie-dubbing-now-nvidia-meta-and-stripe-use-their-22-billion-startup/91430584",
-          "published_at": "2026-12-08T12:00:00.000Z"
+          "headline": "AI Assistants Now Decide Which Brands Shoppers Consider. Here's How to Win the Recommendation.",
+          "summary": "Agentic commerce has arrived as discovery, not checkout, and brands that don't own the AI's recommendation may never be considered.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/tech/ai-assistants-now-decide-which-brands-shoppers-consider-heres-how-to-win-the-recommendation",
+          "published_at": "2026-12-08T17:00:00.000Z"
         },
         {
-          "headline": "The 'Show and Tell' Fundraising Strategy That Took Midi Health to a $1 Billion Valuation",
-          "summary": "How founder Joanna Strober won over skeptical investors, scaled a multistate virtual care clinic, and leveraged AI to build the first menopause-focused unicorn.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/kaylawebster/the-show-and-tell-fundraising-strategy-that-took-midi-health-to-a-1-billion-valuation/91430566",
-          "published_at": "2026-12-08T12:00:00.000Z"
+          "headline": "Taylor Swift Vows to 'Do Whatever' It Takes to Stop Deepfakes in First Public Comments About AI",
+          "summary": "Fake AI wedding photos and AI-generated songs based on her work? Taylor Swift calls it \"all weird.\"",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/taylor-swift-vows-to-do-whatever-it-takes-to-stop-deepfakes-in-first-public-comments-about-ai",
+          "published_at": "2026-12-08T16:28:08.000Z"
         }
       ]
     }
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 6
+      "kept": 1
     },
     {
       "source": "Fortune",
@@ -108,12 +108,12 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 0
+      "kept": 3
     },
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Axios",
