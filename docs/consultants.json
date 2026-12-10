@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-04T07:52:19.457Z",
+  "updated_at": "2026-12-10T14:25:08.993Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -20,13 +20,6 @@
           "source_name": "EMCC Global",
           "source_url": "https://emccglobal.org/marc-hodes-is-our-new-aidigital-centre-for-excellence-lead/",
           "published_at": "2026-12-02T08:10:50.000Z"
-        },
-        {
-          "headline": "The Phishing Scam I Almost Fell for Started as a Consulting Inquiry",
-          "summary": "I work in technology, cybersecurity, and AI, and I still came close to falling for a phishing scam. It started with an email that looked like the kind of inquiry",
-          "source_name": "Institute of Management Consultants USA",
-          "source_url": "https://www.imcusa.org/the-phishing-scam-i-almost-fell-for-started-as-a-consulting-inquiry/",
-          "published_at": "2026-11-10T12:23:00.000Z"
         }
       ]
     },
@@ -94,7 +87,7 @@
     {
       "source": "Institute of Management Consultants USA",
       "ok": true,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "EMCC Global",

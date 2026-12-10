@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-09T20:50:30.007Z",
+  "updated_at": "2026-12-10T14:25:08.993Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "DeepSeek stock listing could happen in Shanghai as AI startup eyes February IPO filing date: report",
+          "summary": "The Chinese startup reportedly plans to file by February 6 for a listing on Shanghai's STAR market, Reuters reports , citing two anonymous sources. The filing is timed to the start of Lunar New Year.",
+          "source_name": "Fast Company",
+          "source_url": "https://www.fastcompany.com/91656171/deepseek-stock-listing-ipo-date-near-ai-startup-eyes-2027-report",
+          "published_at": "2026-12-10T12:59:00.000Z"
+        },
+        {
+          "headline": "Higgsfield Is Nearing a $15 Billion Valuation. Its Next Bet Isn't Just on Video",
+          "summary": "The AI startup is reportedly nearing a new funding deal that would nearly triple its valuation in just four months.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/moses-jeanfrancois/higgsfield-nearing-15-billion-dollar-valuation/91449345",
+          "published_at": "2026-12-09T21:11:33.000Z"
+        },
+        {
           "headline": "Your Business Has Years of Valuable Content. AI Can Help You Put It Back to Work.",
           "summary": "Your company's older articles and resources may still hold valuable knowledge. Here's how to find what's worth updating.",
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/business-news/tech/your-business-has-years-of-valuable-content-ai-can-help-you-put-it-back-to-work",
           "published_at": "2026-12-09T18:00:00.000Z"
-        },
-        {
-          "headline": "3 Women Who Started Side Hustles Making $10K+ a Month Reveal the Most Valuable AI Tools They Used in the Early Days",
-          "summary": "Learn from them to launch your own lucrative business.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/side-hustle/3-women-who-started-side-hustles-making-10k-a-month-reveal-the-most-valuable-ai-tools-they-used-in-the-early-days",
-          "published_at": "2026-12-09T17:43:30.000Z"
-        },
-        {
-          "headline": "Why Small Businesses Are Hiring AI, Not Elves, This Holiday Season",
-          "summary": "Facing tighter margins and larger workloads, small business owners are using AI this holiday season to speed up marketing, forecast inventory and keep checkout moving.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/why-small-businesses-are-hiring-ai-not-elves-this-holiday-season",
-          "published_at": "2026-12-09T14:35:00.000Z"
         }
       ]
     }
@@ -98,22 +98,22 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Axios",
@@ -138,7 +138,7 @@
     {
       "source": "The Wall Street Journal",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Bloomberg",
