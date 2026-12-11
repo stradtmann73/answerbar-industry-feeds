@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-10T14:25:08.993Z",
+  "updated_at": "2026-12-11T09:12:52.399Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "OpenAI Says 30 Million Queries Equal Shower's Worth of Water",
+          "summary": "Thirty million median ChatGPT queries use about the same amount of water at data centers as a single shower, OpenAI said in a study detailing new estimates on the environmental and energy impact of its artificial...",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/11/895424.htm",
+          "published_at": "2026-12-11T06:03:23.000Z"
+        },
+        {
+          "headline": "Senator Blumenthal Questions Hertz's Use of AI Scanners to Inspect Rental Cars",
+          "summary": "The top Democrat on a Senate investigative subcommittee on Thursday raised concerns about Hertz's use of artificial intelligence to inspect returned rental cars for damage.",
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/11/341775.htm",
+          "published_at": "2026-12-11T06:00:06.000Z"
+        },
+        {
           "headline": "Global Watchdogs Make Fresh Bid to Scrutinize AI Insurance Risks",
           "summary": "Global insurance watchdogs are planning a comprehensive review of the risks from artificial intelligence to insurance companies.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/international/2026/12/10/895169.htm",
-          "published_at": "2026-12-10T06:05:52.000Z"
-        },
-        {
-          "headline": "Cyber Insurance Prices Stabilize (for the Most Part) as AI-Related Cyber Threats Rise",
-          "summary": "The global cyber insurance sector is showing increasing signs of stability, a trend that is supported by selective underwriting, robust reserving practices, and adequate reinsurance protection, according to S&P Global...",
           "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/10/341747.htm",
-          "published_at": "2026-12-10T06:00:59.000Z"
-        },
-        {
-          "headline": "AI Peril Everywhere Leaves Finance Chiefs With Few Escape Routes",
-          "summary": "Finance chiefs grappling with mounting AI risks are casting a wide net to diversify their investments, but a difficult year for private markets has left them with few straightforward options.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/09/341739.htm",
-          "published_at": "2026-12-09T16:25:26.000Z"
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/10/341768.htm",
+          "published_at": "2026-12-10T17:18:29.000Z"
         }
       ]
     }
@@ -50,12 +50,12 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 6
+      "kept": 3
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 4
+      "kept": 5
     },
     {
       "source": "InsuranceNewsNet",
@@ -65,7 +65,7 @@
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 6
+      "kept": 4
     },
     {
       "source": "Financial Planning",

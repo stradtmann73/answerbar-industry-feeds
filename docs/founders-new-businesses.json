@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-10T14:25:08.993Z",
+  "updated_at": "2026-12-11T09:12:52.399Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "DeepSeek stock listing could happen in Shanghai as AI startup eyes February IPO filing date: report",
-          "summary": "The Chinese startup reportedly plans to file by February 6 for a listing on Shanghai's STAR market, Reuters reports , citing two anonymous sources. The filing is timed to the start of Lunar New Year.",
-          "source_name": "Fast Company",
-          "source_url": "https://www.fastcompany.com/91656171/deepseek-stock-listing-ipo-date-near-ai-startup-eyes-2027-report",
-          "published_at": "2026-12-10T12:59:00.000Z"
-        },
-        {
-          "headline": "Higgsfield Is Nearing a $15 Billion Valuation. Its Next Bet Isn't Just on Video",
-          "summary": "The AI startup is reportedly nearing a new funding deal that would nearly triple its valuation in just four months.",
+          "headline": "This AI Startup Says It's Sending Unsolicited Checks to Hollywood Studios. Experts Are Skeptical",
+          "summary": "Arcos Labs is taking an unconventional approach to compensating intellectual property owners.",
           "source_name": "Inc.",
-          "source_url": "https://www.inc.com/moses-jeanfrancois/higgsfield-nearing-15-billion-dollar-valuation/91449345",
-          "published_at": "2026-12-09T21:11:33.000Z"
+          "source_url": "https://www.inc.com/liyana-illyas/ai-startup-arcos-labs-unsolicited-checks-pixar-studio-ghibli/91449455",
+          "published_at": "2026-12-10T20:34:06.000Z"
         },
         {
-          "headline": "Your Business Has Years of Valuable Content. AI Can Help You Put It Back to Work.",
-          "summary": "Your company's older articles and resources may still hold valuable knowledge. Here's how to find what's worth updating.",
+          "headline": "Anthropic, OpenAI employees want to build family compounds with their newfound wealth, often with $10M, $20M budgets, real estate agents say",
+          "summary": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.",
+          "source_name": "Fortune",
+          "source_url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
+          "published_at": "2026-12-10T20:01:33.000Z"
+        },
+        {
+          "headline": "Want a Better Shot at Being Recommended by AI? Don't Try to Sell Customers Things They Don't Need.",
+          "summary": "AI rewards brands that are honest with customers about what they don't need.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/tech/your-business-has-years-of-valuable-content-ai-can-help-you-put-it-back-to-work",
-          "published_at": "2026-12-09T18:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/building-a-business/want-a-better-shot-at-being-recommended-by-ai-dont-try-to-sell-customers-things-they-dont-need",
+          "published_at": "2026-12-10T19:30:00.000Z"
         }
       ]
     }
@@ -103,7 +103,7 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Entrepreneur",
@@ -113,7 +113,7 @@
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Axios",
