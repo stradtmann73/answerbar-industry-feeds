@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-11T09:12:52.399Z",
+  "updated_at": "2026-12-12T05:50:32.375Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "OpenAI Says 30 Million Queries Equal Shower's Worth of Water",
-          "summary": "Thirty million median ChatGPT queries use about the same amount of water at data centers as a single shower, OpenAI said in a study detailing new estimates on the environmental and energy impact of its artificial...",
+          "headline": "At Protectors, agents took home a record of who they are",
+          "summary": "Insurance agents who attended could complete an onsite identity check using artificial intelligence video verification and receive a Protectors 2026 Onsite Verified badge on their public Agent Review profiles.",
+          "source_name": "InsuranceNewsNet",
+          "source_url": "https://insurancenewsnet.com/innarticle/at-protectors-agents-took-home-a-record-of-who-they-are",
+          "published_at": "2026-12-11T20:21:57.000Z"
+        },
+        {
+          "headline": "Most Data Centers Planned for Texas Don't Yet Have Customers",
+          "summary": "Two-thirds of the data-center projects seeking to hook up to Texas' power supplies don't yet have a customer, according to the state's grid operator, highlighting the uncertainty over the pace of the AI buildout.",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/11/895424.htm",
-          "published_at": "2026-12-11T06:03:23.000Z"
+          "source_url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm",
+          "published_at": "2026-12-11T16:11:23.000Z"
         },
         {
-          "headline": "Senator Blumenthal Questions Hertz's Use of AI Scanners to Inspect Rental Cars",
-          "summary": "The top Democrat on a Senate investigative subcommittee on Thursday raised concerns about Hertz's use of artificial intelligence to inspect returned rental cars for damage.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/11/341775.htm",
-          "published_at": "2026-12-11T06:00:06.000Z"
-        },
-        {
-          "headline": "Global Watchdogs Make Fresh Bid to Scrutinize AI Insurance Risks",
-          "summary": "Global insurance watchdogs are planning a comprehensive review of the risks from artificial intelligence to insurance companies.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/10/341768.htm",
-          "published_at": "2026-12-10T17:18:29.000Z"
+          "headline": "Adding an AI Tool Is the Wrong Way to Modernize Financial Advice",
+          "summary": "What happens to your operating model the day a product roadmap stalls out?",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/adding-an-ai-tool-is-the-wrong-way-to-modernize-financial-advice",
+          "published_at": "2026-12-11T15:04:50.000Z"
         }
       ]
     }
@@ -55,12 +55,12 @@
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "InsuranceNewsNet",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "WealthManagement.com",

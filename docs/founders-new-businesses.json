@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-11T09:12:52.399Z",
+  "updated_at": "2026-12-12T05:50:32.375Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "3 Practical Strategies For Using AI In Your Business This Coming Year",
+          "summary": "Here are three practical AI strategies I've seen work in the real world, and why your business should try them this year.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/3-practical-strategies-for-using-ai-in-your-business-this-coming-year",
+          "published_at": "2026-12-12T00:00:00.000Z"
+        },
+        {
+          "headline": "AI Can Write Your Marketing Copy. It Can't Tell You What Your Customers Care About.",
+          "summary": "AI has made creating marketing content easier than ever. But without a clear understanding of customers, companies risk producing more content that fails to connect.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/marketing/ai-can-write-your-marketing-copy-it-cant-tell-you-what-your-customers-care-about",
+          "published_at": "2026-12-11T18:00:00.000Z"
+        },
+        {
           "headline": "This AI Startup Says It's Sending Unsolicited Checks to Hollywood Studios. Experts Are Skeptical",
           "summary": "Arcos Labs is taking an unconventional approach to compensating intellectual property owners.",
           "source_name": "Inc.",
           "source_url": "https://www.inc.com/liyana-illyas/ai-startup-arcos-labs-unsolicited-checks-pixar-studio-ghibli/91449455",
           "published_at": "2026-12-10T20:34:06.000Z"
-        },
-        {
-          "headline": "Anthropic, OpenAI employees want to build family compounds with their newfound wealth, often with $10M, $20M budgets, real estate agents say",
-          "summary": "Privacy tops the wish lists of AI company founders and early employees who have achieved generational wealth from the AI boom.",
-          "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/10/family-compounds-bay-area-real-estate-ai-ipo-privacy/",
-          "published_at": "2026-12-10T20:01:33.000Z"
-        },
-        {
-          "headline": "Want a Better Shot at Being Recommended by AI? Don't Try to Sell Customers Things They Don't Need.",
-          "summary": "AI rewards brands that are honest with customers about what they don't need.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/want-a-better-shot-at-being-recommended-by-ai-dont-try-to-sell-customers-things-they-dont-need",
-          "published_at": "2026-12-10T19:30:00.000Z"
         }
       ]
     }
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Fortune",
@@ -108,7 +108,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "Fast Company",
