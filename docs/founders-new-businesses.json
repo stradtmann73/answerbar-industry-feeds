@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-12T05:50:32.375Z",
+  "updated_at": "2026-12-12T22:04:09.475Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "We Analyzed 760 AI Search Answers. One Thing Mattered More Than Google Rankings.",
+          "summary": "New analysis of 760 AI search responses shows backlinks, not Google rankings, drive AI citations.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/we-analyzed-760-ai-search-answers-one-thing-mattered-more-than-google-rankings",
+          "published_at": "2026-12-12T03:00:00.000Z"
+        },
+        {
+          "headline": "How to Turn ChatGPT Into an Entire Marketing Department for Your One-Person Business (No Staff, No Code)",
+          "summary": "You don't need staff or code to market a one-person business. Here's how to use ChatGPT to do the work of a full marketing team.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-an-entire-marketing-department-for-your-one-person-business-no-staff-no-code",
+          "published_at": "2026-12-12T03:00:00.000Z"
+        },
+        {
           "headline": "3 Practical Strategies For Using AI In Your Business This Coming Year",
           "summary": "Here are three practical AI strategies I've seen work in the real world, and why your business should try them this year.",
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/building-a-business/3-practical-strategies-for-using-ai-in-your-business-this-coming-year",
           "published_at": "2026-12-12T00:00:00.000Z"
-        },
-        {
-          "headline": "AI Can Write Your Marketing Copy. It Can't Tell You What Your Customers Care About.",
-          "summary": "AI has made creating marketing content easier than ever. But without a clear understanding of customers, companies risk producing more content that fails to connect.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/marketing/ai-can-write-your-marketing-copy-it-cant-tell-you-what-your-customers-care-about",
-          "published_at": "2026-12-11T18:00:00.000Z"
-        },
-        {
-          "headline": "This AI Startup Says It's Sending Unsolicited Checks to Hollywood Studios. Experts Are Skeptical",
-          "summary": "Arcos Labs is taking an unconventional approach to compensating intellectual property owners.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/liyana-illyas/ai-startup-arcos-labs-unsolicited-checks-pixar-studio-ghibli/91449455",
-          "published_at": "2026-12-10T20:34:06.000Z"
         }
       ]
     }
@@ -103,12 +103,12 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 2
+      "kept": 4
     },
     {
       "source": "Fast Company",
