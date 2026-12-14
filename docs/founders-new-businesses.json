@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-14T07:49:35.858Z",
+  "updated_at": "2026-12-14T17:55:00.299Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,6 +26,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "This AI Startup Raised $70 Million to Reinvent Social Commerce. Not Everyone Is Convinced",
+          "summary": "Perfect's bet on AI-generated shopping videos is sparking a debate about personalization, consumer trust, and the future of creator-led commerce.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/kamya-marwah/perfect-70m-seed-ai-shopping-video-creator-commerce/91450791",
+          "published_at": "2026-12-14T16:10:23.000Z"
+        },
+        {
           "headline": "Corporate Giants Are Spending More Than Ever Buying Startups. What's Driving the Boom?",
           "summary": "A record $224 billion in deals so far this year has shattered previous highs, fueled by several blockbuster acquisitions of AI-focused companies.",
           "source_name": "Inc.",
@@ -37,13 +44,6 @@
           "summary": "New analysis of 760 AI search responses shows backlinks, not Google rankings, drive AI citations.",
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/building-a-business/we-analyzed-760-ai-search-answers-one-thing-mattered-more-than-google-rankings",
-          "published_at": "2026-12-12T03:00:00.000Z"
-        },
-        {
-          "headline": "How to Turn ChatGPT Into an Entire Marketing Department for Your One-Person Business (No Staff, No Code)",
-          "summary": "You don't need staff or code to market a one-person business. Here's how to use ChatGPT to do the work of a full marketing team.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-an-entire-marketing-department-for-your-one-person-business-no-staff-no-code",
           "published_at": "2026-12-12T03:00:00.000Z"
         }
       ]
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Fortune",

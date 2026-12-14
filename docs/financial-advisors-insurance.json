@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-12T05:50:32.375Z",
+  "updated_at": "2026-12-14T17:55:00.299Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "At Protectors, agents took home a record of who they are",
-          "summary": "Insurance agents who attended could complete an onsite identity check using artificial intelligence video verification and receive a Protectors 2026 Onsite Verified badge on their public Agent Review profiles.",
-          "source_name": "InsuranceNewsNet",
-          "source_url": "https://insurancenewsnet.com/innarticle/at-protectors-agents-took-home-a-record-of-who-they-are",
-          "published_at": "2026-12-11T20:21:57.000Z"
-        },
-        {
-          "headline": "Most Data Centers Planned for Texas Don't Yet Have Customers",
-          "summary": "Two-thirds of the data-center projects seeking to hook up to Texas' power supplies don't yet have a customer, according to the state's grid operator, highlighting the uncertainty over the pace of the AI buildout.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm",
-          "published_at": "2026-12-11T16:11:23.000Z"
-        },
-        {
-          "headline": "Adding an AI Tool Is the Wrong Way to Modernize Financial Advice",
-          "summary": "What happens to your operating model the day a product roadmap stalls out?",
+          "headline": "Wealthspire Adds $6B GenTrust in Multi-Family Office Push",
+          "summary": "Wealthspire deepens its family office ambitions and gains a homegrown AI investment and client management system with the acquisition of New York-based GenTrust.",
           "source_name": "WealthManagement.com",
-          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/adding-an-ai-tool-is-the-wrong-way-to-modernize-financial-advice",
-          "published_at": "2026-12-11T15:04:50.000Z"
+          "source_url": "https://www.wealthmanagement.com/ria-news/wealthspire-adds-gentrust-in-multi-family-office-push",
+          "published_at": "2026-12-14T17:08:31.000Z"
+        },
+        {
+          "headline": "Register: Risky Future AI Tools for Insurance CX 'Demo Day' on December 16",
+          "summary": "Insurance Journal's Risky Future series is hosting the \"Insurance Customer Experience\" Demo Day, as part of a series of free AI tool demonstrations designed exclusively for carriers, retail agencies, CX leaders and...",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/14/895755.htm",
+          "published_at": "2026-12-14T16:47:23.000Z"
+        },
+        {
+          "headline": "NY Orders Utilities to Upgrade, Urges Trump to Bolster Cyber Defenses",
+          "summary": "New York Governor Kathy Hochul ordered the state's largest energy utilities to strengthen encryption defenses and called on President Donald Trump to increase federal cybersecurity funding, as worries grow over the...",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/east/2026/12/14/895692.htm",
+          "published_at": "2026-12-14T13:38:21.000Z"
         }
       ]
     }
@@ -55,7 +55,7 @@
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 3
+      "kept": 1
     },
     {
       "source": "InsuranceNewsNet",
@@ -65,17 +65,17 @@
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Kitces (Nerd's Eye View)",
-      "ok": true,
-      "kept": 0
+      "ok": false,
+      "error": "HTTP 525"
     }
   ]
 }

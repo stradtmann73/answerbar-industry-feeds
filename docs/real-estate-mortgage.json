@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-14T17:53:50.272Z",
+  "updated_at": "2026-12-14T17:55:00.299Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -16,44 +16,66 @@
     {
       "key": "news",
       "label": "News",
-      "items": []
+      "items": [
+        {
+          "headline": "DOE seeds $47 million for super intelligence-fueled building tech",
+          "summary": "The funding targets AI-style building controls, next-gen heating and cooling systems and construction innovation",
+          "source_name": "HousingWire",
+          "source_url": "https://www.housingwire.com/articles/doe-funding-building-technologies/",
+          "published_at": "2026-12-14T16:26:01.000Z"
+        },
+        {
+          "headline": "AI can draft offers, ARA says states should require human oversight",
+          "summary": "Codex Praedium proposal includes pre-send sign-off and state subpoena authority for AI operator logs",
+          "source_name": "HousingWire",
+          "source_url": "https://www.housingwire.com/articles/ara-licensee-oversight-ai-agents/",
+          "published_at": "2026-12-14T14:00:00.000Z"
+        },
+        {
+          "headline": "Business Platform Hatz AI Inks 13K SF at 16 Madison Square West",
+          "summary": "New York-based Hatz AI, an artificial intelligence platform designed for businesses, has secured a 12,530-square-foot office space in Manhattan's Flatiron District for its expanding company.",
+          "source_name": "Commercial Observer",
+          "source_url": "https://commercialobserver.com/2026/12/hatz-ai-lease-16-madison-square-west/",
+          "published_at": "2026-12-11T20:23:20.000Z"
+        }
+      ]
     }
   ],
   "sources": [
     {
       "source": "Inman",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "kept": 1
     },
     {
       "source": "HousingWire",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "kept": 2
     },
     {
       "source": "RISMedia",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "kept": 1
     },
     {
       "source": "Mortgage News Daily",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "kept": 0
     },
     {
       "source": "Scotsman Guide",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "kept": 0
     },
     {
       "source": "Bisnow",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "kept": 1
     },
     {
       "source": "Commercial Observer",
-      "ok": false,
-      "error": "fetch failed"
+      "ok": true,
+      "kept": 2
     }
   ],
   "market_data": [
