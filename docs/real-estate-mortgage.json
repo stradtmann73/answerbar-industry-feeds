@@ -1,0 +1,79 @@
+{
+  "industry": "real-estate-mortgage",
+  "title": "AI for Real Estate & Mortgage Firms",
+  "updated_at": "2026-12-14T17:53:50.272Z",
+  "columns": [
+    {
+      "key": "professional_bodies",
+      "label": "Professional bodies",
+      "items": []
+    },
+    {
+      "key": "research",
+      "label": "Research",
+      "items": []
+    },
+    {
+      "key": "news",
+      "label": "News",
+      "items": []
+    }
+  ],
+  "sources": [
+    {
+      "source": "Inman",
+      "ok": false,
+      "error": "fetch failed"
+    },
+    {
+      "source": "HousingWire",
+      "ok": false,
+      "error": "fetch failed"
+    },
+    {
+      "source": "RISMedia",
+      "ok": false,
+      "error": "fetch failed"
+    },
+    {
+      "source": "Mortgage News Daily",
+      "ok": false,
+      "error": "fetch failed"
+    },
+    {
+      "source": "Scotsman Guide",
+      "ok": false,
+      "error": "fetch failed"
+    },
+    {
+      "source": "Bisnow",
+      "ok": false,
+      "error": "fetch failed"
+    },
+    {
+      "source": "Commercial Observer",
+      "ok": false,
+      "error": "fetch failed"
+    }
+  ],
+  "market_data": [
+    {
+      "key": "rate",
+      "value": "--",
+      "change": "",
+      "direction": "flat"
+    },
+    {
+      "key": "price",
+      "value": "--",
+      "change": "",
+      "direction": "flat"
+    },
+    {
+      "key": "supply",
+      "value": "--",
+      "change": "",
+      "direction": "flat"
+    }
+  ]
+}

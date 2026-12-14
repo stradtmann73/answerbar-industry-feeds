@@ -15,6 +15,7 @@ const OUT_DIR = path.join(ROOT, "docs");
 const FIXTURE_DIR = process.env.FIXTURE_DIR ? path.resolve(process.env.FIXTURE_DIR) : null;
 const NOW = process.env.NOW ? new Date(process.env.NOW) : new Date();
 const USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0 Safari/537.36 AnswerBarIndustryFeeds/1.0";
+const FRED_API_KEY = process.env.FRED_API_KEY || "";
 
 // Whole-word matching, so "ai" does not match "said" or "maintain".
 const TERMS = {
@@ -132,6 +133,61 @@ function keep(item, source, cutoff) {
   return source.require.every((t) => TERMS[t].test(text));
 }
 
+async function fetchFred(series) {
+  if (!FRED_API_KEY) return null;
+  const url = `https://api.stlouisfed.org/fred/series/observations?series_id=${series}&api_key=${FRED_API_KEY}&file_type=json&sort_order=desc&limit=2`;
+  const res = await fetch(url, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error(`FRED HTTP ${res.status}`);
+  const data = await res.json();
+  const obs = (data.observations || []).filter((o) => o.value !== ".");
+  if (obs.length < 1) return null;
+  const latest = parseFloat(obs[0].value);
+  const prior = obs.length >= 2 ? parseFloat(obs[1].value) : null;
+  return { value: latest, prior, date: obs[0].date };
+}
+
+function formatMarketValue(val, fmt) {
+  if (fmt === "percent") return val.toFixed(2) + "%";
+  if (fmt === "dollars") {
+    if (val >= 1000) return "$" + Math.round(val / 100) * 100 / 1000 + "K";
+    return "$" + Math.round(val).toLocaleString("en-US");
+  }
+  return val % 1 === 0 ? String(val) : val.toFixed(1);
+}
+
+function formatChange(latest, prior, fmt, changeLabel) {
+  if (prior == null) return { change: "", direction: "flat" };
+  const diff = latest - prior;
+  const sign = diff > 0 ? "+" : "";
+  let text;
+  if (fmt === "percent") text = sign + diff.toFixed(2) + " " + changeLabel;
+  else if (fmt === "dollars") text = sign + "$" + Math.abs(Math.round(diff / 100) * 100).toLocaleString("en-US") + " " + changeLabel;
+  else text = sign + (diff % 1 === 0 ? String(diff) : diff.toFixed(1)) + " " + changeLabel;
+  const direction = diff > 0 ? "up" : diff < 0 ? "down" : "flat";
+  return { change: text, direction };
+}
+
+async function buildMarketData(specs) {
+  if (!Array.isArray(specs) || !specs.length) return null;
+  const results = [];
+  for (const spec of specs) {
+    if (spec.disabled) continue;
+    try {
+      if (spec.type === "fred") {
+        const obs = await fetchFred(spec.series);
+        if (!obs) { results.push({ key: spec.key, value: "--", change: "", direction: "flat" }); continue; }
+        const value = formatMarketValue(obs.value, spec.format);
+        const { change, direction } = formatChange(obs.value, obs.prior, spec.format, spec.change_label || "");
+        results.push({ key: spec.key, value, change, direction });
+      }
+    } catch (err) {
+      console.error(`::warning::market_data ${spec.key}: ${err.message}`);
+      results.push({ key: spec.key, value: "--", change: "", direction: "flat" });
+    }
+  }
+  return results.length ? results : null;
+}
+
 async function buildIndustry(industry, settings) {
   const outFile = path.join(OUT_DIR, `${industry.key}.json`);
   const previous = existsSync(outFile) ? JSON.parse(await readFile(outFile, "utf8")) : null;
@@ -199,7 +255,9 @@ async function buildIndustry(industry, settings) {
   }
   const columns = industry.columns.map((c, ci) => ({ key: c.key, label: c.label, items: picked[ci] }));
 
-  const changed = JSON.stringify(columns) !== JSON.stringify(previous?.columns);
+  const marketData = await buildMarketData(industry.market_data);
+  const changed = JSON.stringify(columns) !== JSON.stringify(previous?.columns)
+    || JSON.stringify(marketData) !== JSON.stringify(previous?.market_data);
   const out = {
     industry: industry.key,
     title: industry.title,
@@ -207,6 +265,7 @@ async function buildIndustry(industry, settings) {
     columns,
     sources: report
   };
+  if (marketData) out.market_data = marketData;
   await writeFile(outFile, JSON.stringify(out, null, 2) + "\n");
   return { industry: industry.key, changed, report, counts: columns.map((c) => `${c.label}: ${c.items.length}`) };
 }

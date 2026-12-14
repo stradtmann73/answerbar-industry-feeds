@@ -1,0 +1,24 @@
+{
+  "key": "real-estate-mortgage",
+  "title": "AI for Real Estate & Mortgage Firms",
+  "columns": [
+    { "key": "professional_bodies", "label": "Professional bodies" },
+    { "key": "research", "label": "Research" },
+    { "key": "news", "label": "News" }
+  ],
+  "sources": [
+    { "name": "Inman", "type": "News outlet", "feed": "https://feeds.feedburner.com/inmannews", "column": "news", "require": ["ai"], "linkSite": ["inman.com"] },
+    { "name": "HousingWire", "type": "News outlet", "feed": "https://www.housingwire.com/feed/", "column": "news", "require": ["ai"], "linkSite": ["housingwire.com"] },
+    { "name": "RISMedia", "type": "News outlet", "feed": "https://rismedia.com/feed/", "column": "news", "require": ["ai"], "linkSite": ["rismedia.com"] },
+    { "name": "Mortgage News Daily", "type": "News outlet", "feed": "https://www.mortgagenewsdaily.com/rss/news", "column": "news", "require": ["ai"], "linkSite": ["mortgagenewsdaily.com"] },
+    { "name": "Scotsman Guide", "type": "News outlet", "feed": "https://www.scotsmanguide.com/feed/", "column": "news", "require": ["ai"], "linkSite": ["scotsmanguide.com"] },
+    { "name": "Bisnow", "type": "News outlet", "feed": "https://www.bisnow.com/rss-feed/home", "column": "news", "require": ["ai"], "linkSite": ["bisnow.com"] },
+    { "name": "Commercial Observer", "type": "News outlet", "feed": "https://commercialobserver.com/feed/", "column": "news", "require": ["ai"], "linkSite": ["commercialobserver.com"] }
+  ],
+  "market_data": [
+    { "key": "rate", "type": "fred", "series": "MORTGAGE30US", "label": "30-yr fixed rate", "format": "percent", "change_label": "from last week" },
+    { "key": "apps", "type": "fred", "series": "MORTGAGE30US", "label": "Mortgage apps", "disabled": true, "note": "MBA data not available via FRED; placeholder for future source" },
+    { "key": "price", "type": "fred", "series": "MSPUS", "label": "Median home price", "format": "dollars", "change_label": "from prior quarter" },
+    { "key": "supply", "type": "fred", "series": "MSACSR", "label": "Months of supply", "format": "number", "change_label": "from prior month" }
+  ]
+}

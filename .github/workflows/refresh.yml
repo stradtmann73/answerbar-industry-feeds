@@ -28,6 +28,8 @@ jobs:
 
       - name: Pull feeds and rebuild the page data
         run: node build.mjs
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
 
       - name: Publish if anything changed
         run: |
