@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-14T17:55:00.299Z",
+  "updated_at": "2026-12-14T18:26:07.194Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,6 +26,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "These 10 AI Tech Gadgets Feel Like the Future and Make a Perfect Gift",
+          "summary": "These standout products incorporate AI into their functionality.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/these-10-ai-tech-gadgets-feel-like-the-future-and-make-a-perfect-gift",
+          "published_at": "2026-12-14T16:57:18.000Z"
+        },
+        {
           "headline": "This AI Startup Raised $70 Million to Reinvent Social Commerce. Not Everyone Is Convinced",
           "summary": "Perfect's bet on AI-generated shopping videos is sparking a debate about personalization, consumer trust, and the future of creator-led commerce.",
           "source_name": "Inc.",
@@ -38,13 +45,6 @@
           "source_name": "Inc.",
           "source_url": "https://www.inc.com/kevin-haynes/corporate-giants-are-spending-more-than-ever-buying-startups-whats-driving-the-boom/91450903",
           "published_at": "2026-12-13T18:57:02.000Z"
-        },
-        {
-          "headline": "We Analyzed 760 AI Search Answers. One Thing Mattered More Than Google Rankings.",
-          "summary": "New analysis of 760 AI search responses shows backlinks, not Google rankings, drive AI citations.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/we-analyzed-760-ai-search-answers-one-thing-mattered-more-than-google-rankings",
-          "published_at": "2026-12-12T03:00:00.000Z"
         }
       ]
     }

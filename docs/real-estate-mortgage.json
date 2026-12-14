@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-14T17:55:00.299Z",
+  "updated_at": "2026-12-14T18:26:07.194Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "The 2027 Marketing Advantage: Clarity Over Volume",
+          "summary": "Technology has made producing polished marketing more accessible than ever. AI can generate content in seconds, while sophisticated platforms allow real estate professionals to execute campaigns at scale that once...",
+          "source_name": "RISMedia",
+          "source_url": "https://www.rismedia.com/2026/12/14/the-2027-marketing-advantage-clarity-over-volume/",
+          "published_at": "2026-12-14T17:59:21.000Z"
+        },
+        {
           "headline": "DOE seeds $47 million for super intelligence-fueled building tech",
           "summary": "The funding targets AI-style building controls, next-gen heating and cooling systems and construction innovation",
           "source_name": "HousingWire",
@@ -30,13 +37,6 @@
           "source_name": "HousingWire",
           "source_url": "https://www.housingwire.com/articles/ara-licensee-oversight-ai-agents/",
           "published_at": "2026-12-14T14:00:00.000Z"
-        },
-        {
-          "headline": "Business Platform Hatz AI Inks 13K SF at 16 Madison Square West",
-          "summary": "New York-based Hatz AI, an artificial intelligence platform designed for businesses, has secured a 12,530-square-foot office space in Manhattan's Flatiron District for its expanding company.",
-          "source_name": "Commercial Observer",
-          "source_url": "https://commercialobserver.com/2026/12/hatz-ai-lease-16-madison-square-west/",
-          "published_at": "2026-12-11T20:23:20.000Z"
         }
       ]
     }
@@ -75,27 +75,27 @@
     {
       "source": "Commercial Observer",
       "ok": true,
-      "kept": 2
+      "kept": 1
     }
   ],
   "market_data": [
     {
       "key": "rate",
-      "value": "--",
-      "change": "",
-      "direction": "flat"
+      "value": "7.23%",
+      "change": "+0.02 from last week",
+      "direction": "up"
     },
     {
       "key": "price",
-      "value": "--",
-      "change": "",
-      "direction": "flat"
+      "value": "$393.3K",
+      "change": "$20,200 from prior quarter",
+      "direction": "down"
     },
     {
       "key": "supply",
-      "value": "--",
-      "change": "",
-      "direction": "flat"
+      "value": "8",
+      "change": "-1.3 from prior month",
+      "direction": "down"
     }
   ]
 }
