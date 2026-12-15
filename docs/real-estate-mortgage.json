@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-14T18:26:07.194Z",
+  "updated_at": "2026-12-15T10:02:12.798Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "The Contradiction Tax: Why AI alone cannot fix mortgage lending",
+          "summary": "Redesigning mortgage operations is necessary; establishing which financial facts can be relied upon is essential",
+          "source_name": "HousingWire",
+          "source_url": "https://www.housingwire.com/articles/contradiction-tax-ai-mortgage-costs/",
+          "published_at": "2026-12-15T08:00:00.000Z"
+        },
+        {
           "headline": "The 2027 Marketing Advantage: Clarity Over Volume",
           "summary": "Technology has made producing polished marketing more accessible than ever. AI can generate content in seconds, while sophisticated platforms allow real estate professionals to execute campaigns at scale that once...",
           "source_name": "RISMedia",
@@ -30,13 +37,6 @@
           "source_name": "HousingWire",
           "source_url": "https://www.housingwire.com/articles/doe-funding-building-technologies/",
           "published_at": "2026-12-14T16:26:01.000Z"
-        },
-        {
-          "headline": "AI can draft offers, ARA says states should require human oversight",
-          "summary": "Codex Praedium proposal includes pre-send sign-off and state subpoena authority for AI operator logs",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/ara-licensee-oversight-ai-agents/",
-          "published_at": "2026-12-14T14:00:00.000Z"
         }
       ]
     }
@@ -75,7 +75,7 @@
     {
       "source": "Commercial Observer",
       "ok": true,
-      "kept": 1
+      "kept": 0
     }
   ],
   "market_data": [

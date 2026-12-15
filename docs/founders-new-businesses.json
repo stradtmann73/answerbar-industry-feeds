@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-14T18:26:07.194Z",
+  "updated_at": "2026-12-15T10:02:12.798Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Dario Amodei Just Took a Shot at Jensen Huang and Mark Zuckerberg Over AI",
+          "summary": "In an interview on '60 Minutes,' Anthropic's co-founder made it clear he doesn't think tech CEOs know what they're doing with AI.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/jason-aten/dario-amodei-just-took-a-shot-at-jensen-huang-and-mark-zuckerberg-over-ai/91451570",
+          "published_at": "2026-12-15T02:24:09.000Z"
+        },
+        {
+          "headline": "Your Business May Be Showing Up in AI Search, But Is It Bringing in Clients? Here's How to Find Out.",
+          "summary": "Keeping business information accurate, sharing helpful content, and tracking results regularly help firms see which marketing efforts are worth investing in.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/marketing/your-business-may-be-showing-up-in-ai-search-but-is-it-bringing-in-clients-heres-how-to-find-out",
+          "published_at": "2026-12-14T19:30:00.000Z"
+        },
+        {
           "headline": "These 10 AI Tech Gadgets Feel Like the Future and Make a Perfect Gift",
           "summary": "These standout products incorporate AI into their functionality.",
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/building-a-business/these-10-ai-tech-gadgets-feel-like-the-future-and-make-a-perfect-gift",
           "published_at": "2026-12-14T16:57:18.000Z"
-        },
-        {
-          "headline": "This AI Startup Raised $70 Million to Reinvent Social Commerce. Not Everyone Is Convinced",
-          "summary": "Perfect's bet on AI-generated shopping videos is sparking a debate about personalization, consumer trust, and the future of creator-led commerce.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/kamya-marwah/perfect-70m-seed-ai-shopping-video-creator-commerce/91450791",
-          "published_at": "2026-12-14T16:10:23.000Z"
-        },
-        {
-          "headline": "Corporate Giants Are Spending More Than Ever Buying Startups. What's Driving the Boom?",
-          "summary": "A record $224 billion in deals so far this year has shattered previous highs, fueled by several blockbuster acquisitions of AI-focused companies.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/kevin-haynes/corporate-giants-are-spending-more-than-ever-buying-startups-whats-driving-the-boom/91450903",
-          "published_at": "2026-12-13T18:57:02.000Z"
         }
       ]
     }
