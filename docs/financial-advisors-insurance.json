@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-16T05:54:50.018Z",
+  "updated_at": "2026-12-16T17:09:48.631Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Allstate Says It Suffered AI-Driven Cyberattack in November",
-          "summary": "Allstate Corp. said it suffered what it believes was an artificial intelligence-driven cyberattack last month, and the full scope and impact are not yet known. According to a filing with the U.S.",
+          "headline": "What AI really changed for advisors in 2026",
+          "summary": "Many advisors embraced AI this year, and ran into its limits. From FOMO to falling token prices, see our top stories on what changed.",
+          "source_name": "Financial Planning",
+          "source_url": "https://www.financial-planning.com/news/what-ai-really-changed-for-advisors-in-2026",
+          "published_at": "2026-12-16T16:12:00.000Z"
+        },
+        {
+          "headline": "Four States Sue AI Giants, Demand Independent Safety Oversight",
+          "summary": "Four US states have sued major American and Chinese AI companies, seeking a court order to block the development and release of AI systems they say pose unacceptable risks to children and public safety, according to a...",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/15/895995.htm",
-          "published_at": "2026-12-15T22:53:08.000Z"
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/16/896100.htm",
+          "published_at": "2026-12-16T13:35:36.000Z"
         },
         {
-          "headline": "Former Envestnet Executive Molly Weiss Joins AI Platform Nevis",
-          "summary": "Former Envestnet product chief Molly Weiss has moved to AI wealth tech firm Nevis, taking on a role focused on building partnerships across the wealth management industry.",
-          "source_name": "WealthManagement.com",
-          "source_url": "https://www.wealthmanagement.com/advisor-support-platforms/molly-weiss-leaves-envestnet-to-join-nevis-as-ai-push",
-          "published_at": "2026-12-15T19:41:30.000Z"
-        },
-        {
-          "headline": "Global Crime Syndicates Are Hunting Down Millions in AI and Crypto Gear",
-          "summary": "Cathay Pacific's Boeing 747 was taxiing onto a runway at Los Angeles International Airport for a flight to Hong Kong when the pilot received a call instructing him to halt the plane immediately.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/15/341848.htm",
-          "published_at": "2026-12-15T14:57:23.000Z"
+          "headline": "AI Cyberattacks Could Freeze Bank Accounts, UK's Burnham Warns",
+          "summary": "Banks could be targeted by AI-enabled cyberattacks, leaving people unable to withdraw money from their accounts, UK Prime Minister Andy Burnham warned.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/16/896063.htm",
+          "published_at": "2026-12-16T11:21:48.000Z"
         }
       ]
     }
@@ -50,17 +50,17 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 3
+      "kept": 5
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 3
+      "kept": 6
     },
     {
       "source": "InsuranceNewsNet",
       "ok": true,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "WealthManagement.com",
@@ -70,7 +70,7 @@
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Kitces (Nerd's Eye View)",

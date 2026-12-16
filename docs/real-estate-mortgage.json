@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-16T05:54:50.018Z",
+  "updated_at": "2026-12-16T17:09:48.631Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Exclusive: ICE opens mortgage platforms to clients' AI tools in limited release",
+          "summary": "ICE is working with a select group of lenders and seeking servicing partners",
+          "source_name": "HousingWire",
+          "source_url": "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/",
+          "published_at": "2026-12-16T10:00:00.000Z"
+        },
+        {
           "headline": "Talking To Our Computers Was Sci-Fi. Now Future Office Design Will Have To Plan For It",
           "summary": "Voice AI adoption is changing office design, with occupiers seeking quiet focus pods and collaborative spaces.",
           "source_name": "Bisnow",
@@ -30,13 +37,6 @@
           "source_name": "RISMedia",
           "source_url": "https://www.rismedia.com/2026/12/15/remax-plus-names-david-stroh-as-ai-and-technology-director/",
           "published_at": "2026-12-15T20:23:39.000Z"
-        },
-        {
-          "headline": "Oracle's Booming Cloud Business Comes With A Surprisingly Big Price Tag",
-          "summary": "Oracle's cloud revenue surged 80%, beating Wall Street's expectations, but spending on AI data center infrastructure pushed free cash flow to negative $24.4B.",
-          "source_name": "Bisnow",
-          "source_url": "https://www.bisnow.com/news/national/data-center-capital-markets/oracle-s-booming-cloud-business-comes-with-a-surprisingly-massive-price-tag",
-          "published_at": "2026-12-15T19:39:14.000Z"
         }
       ]
     }
@@ -45,7 +45,7 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "HousingWire",
