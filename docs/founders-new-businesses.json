@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-15T10:02:12.798Z",
+  "updated_at": "2026-12-16T05:54:50.018Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Dario Amodei Just Took a Shot at Jensen Huang and Mark Zuckerberg Over AI",
-          "summary": "In an interview on '60 Minutes,' Anthropic's co-founder made it clear he doesn't think tech CEOs know what they're doing with AI.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/jason-aten/dario-amodei-just-took-a-shot-at-jensen-huang-and-mark-zuckerberg-over-ai/91451570",
-          "published_at": "2026-12-15T02:24:09.000Z"
+          "headline": "Google veteran Jeff Dean is eyeing a $22 billion valuation for startup Discovery Loop",
+          "summary": "The former Google chief scientist floated several valuations, including $50 billion, before the AI trade lost some of its momentum.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
+          "published_at": "2026-12-16T04:41:51.000Z"
         },
         {
-          "headline": "Your Business May Be Showing Up in AI Search, But Is It Bringing in Clients? Here's How to Find Out.",
-          "summary": "Keeping business information accurate, sharing helpful content, and tracking results regularly help firms see which marketing efforts are worth investing in.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/marketing/your-business-may-be-showing-up-in-ai-search-but-is-it-bringing-in-clients-heres-how-to-find-out",
-          "published_at": "2026-12-14T19:30:00.000Z"
+          "headline": "OpenAI privately urged Congress to scrutinize US data sales to Chinese AI companies",
+          "summary": "OpenAI sends a letter to Congress saying US data sales to China are a security threat, as pressure mounts on some AI startups to exit China's market.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12",
+          "published_at": "2026-12-15T23:49:59.000Z"
         },
         {
-          "headline": "These 10 AI Tech Gadgets Feel Like the Future and Make a Perfect Gift",
-          "summary": "These standout products incorporate AI into their functionality.",
+          "headline": "What AI Hesitation Is Actually Doing to Your Organization",
+          "summary": "Delaying AI adoption can quietly undermine employee engagement, innovation and competitive advantage.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/these-10-ai-tech-gadgets-feel-like-the-future-and-make-a-perfect-gift",
-          "published_at": "2026-12-14T16:57:18.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/tech/what-ai-hesitation-is-actually-doing-to-your-organization",
+          "published_at": "2026-12-15T23:00:00.000Z"
         }
       ]
     }
@@ -52,8 +52,8 @@
   "sources": [
     {
       "source": "U.S. Chamber of Commerce",
-      "ok": true,
-      "kept": 3
+      "ok": false,
+      "error": "HTTP 403"
     },
     {
       "source": "SBA Office of Advocacy",
@@ -98,12 +98,12 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Entrepreneur",
@@ -138,7 +138,7 @@
     {
       "source": "The Wall Street Journal",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Bloomberg",
@@ -153,7 +153,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "Business News Daily",

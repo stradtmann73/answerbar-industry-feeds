@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-15T10:02:12.798Z",
+  "updated_at": "2026-12-16T05:54:50.018Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -40,13 +40,6 @@
           "source_name": "The Conversation",
           "source_url": "https://theconversation.com/with-ai-blamed-for-mass-layoffs-heres-how-we-can-ensure-workers-get-a-fairer-go-296948",
           "published_at": "2026-11-19T19:05:25.000Z"
-        },
-        {
-          "headline": "AI is set to change the graduate job market. Here's how unis can respond",
-          "summary": "Tech companies are pursuing artificial intelligence systems capable of matching or exceeding human performance across a broad range of intellectual tasks.",
-          "source_name": "The Conversation",
-          "source_url": "https://theconversation.com/ai-is-set-to-change-the-graduate-job-market-heres-how-unis-can-respond-295450",
-          "published_at": "2026-11-15T17:25:31.000Z"
         }
       ]
     },
@@ -87,7 +80,7 @@
     {
       "source": "Institute of Management Consultants USA",
       "ok": true,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "EMCC Global",
@@ -132,7 +125,7 @@
     {
       "source": "BBC News",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "NPR Technology",

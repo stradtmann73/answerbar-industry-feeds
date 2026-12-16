@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-15T10:02:12.798Z",
+  "updated_at": "2026-12-16T05:54:50.018Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "The Contradiction Tax: Why AI alone cannot fix mortgage lending",
-          "summary": "Redesigning mortgage operations is necessary; establishing which financial facts can be relied upon is essential",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/contradiction-tax-ai-mortgage-costs/",
-          "published_at": "2026-12-15T08:00:00.000Z"
+          "headline": "Talking To Our Computers Was Sci-Fi. Now Future Office Design Will Have To Plan For It",
+          "summary": "Voice AI adoption is changing office design, with occupiers seeking quiet focus pods and collaborative spaces.",
+          "source_name": "Bisnow",
+          "source_url": "https://www.bisnow.com/news/netherlands/ai/talking-to-our-computers-was-sci-fi-now-future-office-design-will-have-to-plan-for-it",
+          "published_at": "2026-12-16T05:07:03.000Z"
         },
         {
-          "headline": "The 2027 Marketing Advantage: Clarity Over Volume",
-          "summary": "Technology has made producing polished marketing more accessible than ever. AI can generate content in seconds, while sophisticated platforms allow real estate professionals to execute campaigns at scale that once...",
+          "headline": "REMAX Plus Names David Stroh as AI and Technology Director",
+          "summary": "Above, David Stroh RE/MAX Plus has appointed David Stroh, Realtor®, GRI, PSA, as its AI and Technologies director.",
           "source_name": "RISMedia",
-          "source_url": "https://www.rismedia.com/2026/12/14/the-2027-marketing-advantage-clarity-over-volume/",
-          "published_at": "2026-12-14T17:59:21.000Z"
+          "source_url": "https://www.rismedia.com/2026/12/15/remax-plus-names-david-stroh-as-ai-and-technology-director/",
+          "published_at": "2026-12-15T20:23:39.000Z"
         },
         {
-          "headline": "DOE seeds $47 million for super intelligence-fueled building tech",
-          "summary": "The funding targets AI-style building controls, next-gen heating and cooling systems and construction innovation",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/doe-funding-building-technologies/",
-          "published_at": "2026-12-14T16:26:01.000Z"
+          "headline": "Oracle's Booming Cloud Business Comes With A Surprisingly Big Price Tag",
+          "summary": "Oracle's cloud revenue surged 80%, beating Wall Street's expectations, but spending on AI data center infrastructure pushed free cash flow to negative $24.4B.",
+          "source_name": "Bisnow",
+          "source_url": "https://www.bisnow.com/news/national/data-center-capital-markets/oracle-s-booming-cloud-business-comes-with-a-surprisingly-massive-price-tag",
+          "published_at": "2026-12-15T19:39:14.000Z"
         }
       ]
     }
@@ -45,12 +45,12 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 1
+      "kept": 3
     },
     {
       "source": "HousingWire",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "RISMedia",
@@ -70,7 +70,7 @@
     {
       "source": "Bisnow",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Commercial Observer",
