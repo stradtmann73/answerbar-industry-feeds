@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-17T05:47:14.834Z",
+  "updated_at": "2026-12-17T12:57:06.906Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "The AI Honeymoon Is Over. Here's What Leaders Need to Do Now.",
-          "summary": "Learn how to map where AI shapes decisions, close governance gaps and set clear standards before an AI mistake reaches your customers.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/the-ai-honeymoon-is-over-heres-what-leaders-need-to-do-now",
-          "published_at": "2026-12-17T01:30:00.000Z"
+          "headline": "Bond investors aren't getting paid enough for deficit risks and the AI debt market is 'shaky,' warns the founder of a $21 billion hedge fund",
+          "summary": "Investors in bonds are getting far too little compensation for the risks they're taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
+          "source_name": "MarketWatch",
+          "source_url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+          "published_at": "2026-12-17T11:26:00.000Z"
         },
         {
-          "headline": "Your Team Can Tell When You're Managing With AI. Here's How to Use It Without Losing Their Trust.",
-          "summary": "Use these six steps to prepare with AI without losing the judgment and personal connection your team needs from you.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/your-team-can-tell-when-youre-managing-with-ai-heres-how-to-use-it-without-losing-their-trust",
-          "published_at": "2026-12-16T23:00:00.000Z"
+          "headline": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
+          "summary": "Koyal uses AI models to transform scripts into films for creators in TV, film, and ads, as investors bet on Hollywood production tools.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12",
+          "published_at": "2026-12-17T10:00:01.000Z"
         },
         {
-          "headline": "ChatGPT's Skydive Can Run Your Computer Over 20 Times Faster. The Speed Isn't What Should Worry You",
-          "summary": "OpenAI's new tool speeds up software tasks on Mac, but founders who chase raw speed without guardrails risk costly mistakes.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/michael-tasner/openai-chatgpt-skydive-over-20x-faster-ai-guardrails/91457146",
-          "published_at": "2026-12-16T22:05:15.000Z"
+          "headline": "The Most Underrated Skill in the AI Era Is Knowing When to Say No",
+          "summary": "Use these questions to cut through AI-driven project overload and focus your team on the initiatives that actually move the business.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/the-most-underrated-skill-in-the-ai-era-knowing-when-to-say-no",
+          "published_at": "2026-12-17T03:00:00.000Z"
         }
       ]
     }
@@ -72,8 +72,8 @@
     },
     {
       "source": "America's SBDC",
-      "ok": true,
-      "kept": 1
+      "ok": false,
+      "error": "HTTP 415"
     },
     {
       "source": "National Small Business Association",
@@ -103,7 +103,7 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
@@ -113,7 +113,7 @@
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Axios",
@@ -153,7 +153,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Business News Daily",
@@ -183,7 +183,7 @@
     {
       "source": "MarketWatch",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Yahoo Finance",

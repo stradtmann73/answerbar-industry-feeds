@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-17T05:47:14.834Z",
+  "updated_at": "2026-12-17T12:57:06.906Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Google to Pay $1B in FTC Settlement, Let Schools Opt Out of AI Mode",
+          "summary": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/17/896179.htm",
+          "published_at": "2026-12-17T06:07:49.000Z"
+        },
+        {
+          "headline": "15 New 'Demo Days' for Insurance Technology Discovery in 2027",
+          "summary": "Wells Media Group Inc. announced its 2027 Insurtech Demo Days calendar, a lineup of 15 virtual events where property/casualty insurance professionals can see AI and other technology tools in action.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/17/896141.htm",
+          "published_at": "2026-12-17T06:02:18.000Z"
+        },
+        {
           "headline": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
           "summary": "Alphabet Inc.'s Google agreed to pay a $1 billion penalty and allow parents and schools to opt out of using artificial intelligence tools as part of a settlement with the Federal Trade Commission, the primary U.S.",
           "source_name": "Claims Journal",
           "source_url": "https://www.claimsjournal.com/news/national/2026/12/16/341890.htm",
           "published_at": "2026-12-16T19:30:09.000Z"
-        },
-        {
-          "headline": "FINRA Finds Consumers Remain Wary of Using AI for Finances",
-          "summary": "A new FINRA Foundation survey finds that many Americans hesitate to trust AI with money matters, though interest in using it to spot scams and manage budgets wisely is growing.",
-          "source_name": "WealthManagement.com",
-          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/consumers-remain-wary-of-using-ai-for-finances",
-          "published_at": "2026-12-16T19:19:17.000Z"
-        },
-        {
-          "headline": "Planner Intelligence: Why I'm Not Threatened by AI",
-          "summary": "We reject AI because we want advice from someone who's walked in our shoes, not something that has no feet.",
-          "source_name": "WealthManagement.com",
-          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/planner-intelligence-why-i-m-not-threatened-by-ai",
-          "published_at": "2026-12-16T16:21:50.000Z"
         }
       ]
     }
@@ -50,12 +50,12 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 6
+      "kept": 5
     },
     {
       "source": "InsuranceNewsNet",
