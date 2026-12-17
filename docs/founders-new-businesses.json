@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-16T17:09:48.631Z",
+  "updated_at": "2026-12-17T00:01:38.858Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Follow Google's 4-Step Playbook to Test New Business Ideas Without Breaking the Bank",
-          "summary": "Using AI isn't just about efficiency. Exclusive new research from Google shows how it can help stress-test new ideas, too.",
+          "headline": "ChatGPT's Skydive Can Run Your Computer Over 20 Times Faster. The Speed Isn't What Should Worry You",
+          "summary": "OpenAI's new tool speeds up software tasks on Mac, but founders who chase raw speed without guardrails risk costly mistakes.",
           "source_name": "Inc.",
-          "source_url": "https://www.inc.com/aaron-mok/follow-googles-4-step-playbook-to-test-new-business-ideas-without-breaking-the-bank/91451779",
-          "published_at": "2026-12-16T16:30:00.000Z"
+          "source_url": "https://www.inc.com/michael-tasner/openai-chatgpt-skydive-over-20x-faster-ai-guardrails/91457146",
+          "published_at": "2026-12-16T22:05:15.000Z"
         },
         {
-          "headline": "The AI boom is minting a new generation of philanthropists. What will they fund?",
-          "summary": "The artificial intelligence boom could soon mint a new generation of philanthropists.",
-          "source_name": "Fast Company",
-          "source_url": "https://www.fastcompany.com/91657068/the-ai-boom-is-minting-a-new-generation-of-philanthropists-what-will-they-fund",
-          "published_at": "2026-12-16T15:09:54.000Z"
+          "headline": "Databricks Is Now Worth $236 Billion. But Its Next Big Move Isn't Going Public",
+          "summary": "The AI startup has secured another $4 billion in funding. However, CEO Ali Ghodsi continues to resist an IPO.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/moses-jeanfrancois/databricks-now-worth-236-billion-dollars/91456814",
+          "published_at": "2026-12-16T20:35:07.000Z"
         },
         {
-          "headline": "Google veteran Jeff Dean is eyeing a $22 billion valuation for startup Discovery Loop",
-          "summary": "The former Google chief scientist floated several valuations, including $50 billion, before the AI trade lost some of its momentum.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/jeff-deans-discovery-loop-closing-in-on-22-billion-valuation-2026-12",
-          "published_at": "2026-12-16T04:41:51.000Z"
+          "headline": "AI Shoppers Converted 72 Percent Better on Cyber Monday. What That Actually Means for Founders",
+          "summary": "Adobe's Cyber Monday data shows AI-referred visitors converting far better than other traffic, which says as much about the shopper as about a new channel.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/temilola-agbede/ai-referred-shoppers-cyber-monday-conversion-high-intent-traffic/91452145",
+          "published_at": "2026-12-16T19:00:00.000Z"
         }
       ]
     }
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 1
+      "kept": 4
     },
     {
       "source": "Fortune",
@@ -108,7 +108,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 4
+      "kept": 1
     },
     {
       "source": "Fast Company",

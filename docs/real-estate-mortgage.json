@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-16T17:09:48.631Z",
+  "updated_at": "2026-12-17T00:01:38.858Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Exclusive: ICE opens mortgage platforms to clients' AI tools in limited release",
-          "summary": "ICE is working with a select group of lenders and seeking servicing partners",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/",
-          "published_at": "2026-12-16T10:00:00.000Z"
+          "headline": "In the AI arms race, five U.S. cities lead the world in projected CRE demand",
+          "summary": "New York City is ahead of the pack in AI readiness and support",
+          "source_name": "Scotsman Guide",
+          "source_url": "https://www.scotsmanguide.com/news/in-the-ai-arms-race-five-us-cities-lead-the-world-in-projected-cre-demand/",
+          "published_at": "2026-12-16T23:53:09.000Z"
         },
         {
-          "headline": "Talking To Our Computers Was Sci-Fi. Now Future Office Design Will Have To Plan For It",
-          "summary": "Voice AI adoption is changing office design, with occupiers seeking quiet focus pods and collaborative spaces.",
-          "source_name": "Bisnow",
-          "source_url": "https://www.bisnow.com/news/netherlands/ai/talking-to-our-computers-was-sci-fi-now-future-office-design-will-have-to-plan-for-it",
-          "published_at": "2026-12-16T05:07:03.000Z"
-        },
-        {
-          "headline": "REMAX Plus Names David Stroh as AI and Technology Director",
-          "summary": "Above, David Stroh RE/MAX Plus has appointed David Stroh, Realtor®, GRI, PSA, as its AI and Technologies director.",
+          "headline": "Are You Using AI the Right Way or Wasting Your Time?",
+          "summary": "AI can help real estate professionals become more efficient and effective at their jobs, it can also send them down a time-wasting rabbit hole.",
           "source_name": "RISMedia",
-          "source_url": "https://www.rismedia.com/2026/12/15/remax-plus-names-david-stroh-as-ai-and-technology-director/",
-          "published_at": "2026-12-15T20:23:39.000Z"
+          "source_url": "https://www.rismedia.com/2026/12/16/are-you-using-ai-the-right-way-or-wasting-your-time/",
+          "published_at": "2026-12-16T21:41:27.000Z"
+        },
+        {
+          "headline": "For Morgan Stanley And Goldman Sachs, Data Center Debt Is The New Cash Cow",
+          "summary": "Morgan Stanley and Goldman Sachs now earn more from data center debt than energy deals as AI infrastructure financing reshapes the bond market.",
+          "source_name": "Bisnow",
+          "source_url": "https://www.bisnow.com/news/national/data-center-capital-markets/for-morgan-stanley-and-goldman-sachs-data-center-debt-is-the-new-cash-cow",
+          "published_at": "2026-12-16T21:29:35.000Z"
         }
       ]
     }
@@ -65,17 +65,17 @@
     {
       "source": "Scotsman Guide",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Bisnow",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "Commercial Observer",
       "ok": true,
-      "kept": 0
+      "kept": 1
     }
   ],
   "market_data": [
