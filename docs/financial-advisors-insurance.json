@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-17T12:57:06.906Z",
+  "updated_at": "2026-12-17T22:00:57.369Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Google to Pay $1B in FTC Settlement, Let Schools Opt Out of AI Mode",
-          "summary": "Alphabet's Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed.",
+          "headline": "Democrats Promote 'AI Bill of Rights' to Retain Human Control",
+          "summary": "Incoming House Speaker Hakeem Jeffries unveiled an \"AI Bill of Rights\" that he said would guide next year's Democratic congressional majority in regulating artificial intelligence and assure the fast-developing...",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/17/896179.htm",
-          "published_at": "2026-12-17T06:07:49.000Z"
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/17/896281.htm",
+          "published_at": "2026-12-17T14:32:59.000Z"
         },
         {
-          "headline": "15 New 'Demo Days' for Insurance Technology Discovery in 2027",
-          "summary": "Wells Media Group Inc. announced its 2027 Insurtech Demo Days calendar, a lineup of 15 virtual events where property/casualty insurance professionals can see AI and other technology tools in action.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/17/896141.htm",
-          "published_at": "2026-12-17T06:02:18.000Z"
+          "headline": "Finfluencer Launches Personal Finance App With Human CFP Component",
+          "summary": "Ask Dolly combines AI-powered financial education with access to CFP professionals to help consumers early in their wealth-building journey.",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/financial-technology/vivian-tu-launches-ask-dolly-finance-app-with-cfps",
+          "published_at": "2026-12-17T14:12:41.000Z"
         },
         {
-          "headline": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
-          "summary": "Alphabet Inc.'s Google agreed to pay a $1 billion penalty and allow parents and schools to opt out of using artificial intelligence tools as part of a settlement with the Federal Trade Commission, the primary U.S.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/16/341890.htm",
-          "published_at": "2026-12-16T19:30:09.000Z"
+          "headline": "Cyberattacks put wealth firms on notice. The threat is only growing",
+          "summary": "Driven by AI, cyberattacks hit some of the biggest names in wealth management this year. Here are the vulnerabilities firms see, and what regulators are doing to mitigate them.",
+          "source_name": "Financial Planning",
+          "source_url": "https://www.financial-planning.com/news/cyberattacks-put-wealth-firms-on-notice-the-threat-is-only-growing",
+          "published_at": "2026-12-17T13:00:00.000Z"
         }
       ]
     }
@@ -50,22 +50,22 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "InsuranceNewsNet",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 5
+      "kept": 6
     },
     {
       "source": "Financial Planning",

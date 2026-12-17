@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-17T05:47:14.834Z",
+  "updated_at": "2026-12-17T22:00:57.369Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "AI Listing Photo Legislation Spreads as More Policymakers Crack Down on 'Housefishing'",
+          "summary": "As AI usage continues to advance across the real estate industry, with AI listing photos ever-growing in popularity, policymakers have taken notice of what some have identified as an issue called \"housefishing.\"...",
+          "source_name": "RISMedia",
+          "source_url": "https://www.rismedia.com/2026/12/17/ai-listing-photo-legislation-spreads-as-more-policymakers-crack-down-on-housefishing/",
+          "published_at": "2026-12-17T17:53:44.000Z"
+        },
+        {
+          "headline": "Peter Johnson of Avison Young: 5 Questions",
+          "summary": "Avison Young's Peter Johnson has enjoyed a front-row seat to New York City's artificial intelligence-driven tech craze this year, and the subsequent flurry of office leasing that has followed.",
+          "source_name": "Commercial Observer",
+          "source_url": "https://commercialobserver.com/2026/12/peter-johnson-avison-young-5-questions/",
+          "published_at": "2026-12-17T17:30:41.000Z"
+        },
+        {
           "headline": "Talking To Our Computers Was Sci-Fi. Now Future Office Design Will Have To Plan For It",
           "summary": "Voice AI adoption is changing office design, with occupiers seeking quiet focus pods and collaborative spaces.",
           "source_name": "Bisnow",
           "source_url": "https://www.bisnow.com/news/netherlands/ai/talking-to-our-computers-was-sci-fi-now-future-office-design-will-have-to-plan-for-it",
           "published_at": "2026-12-17T04:32:40.000Z"
-        },
-        {
-          "headline": "In the AI arms race, five U.S. cities lead the world in projected CRE demand",
-          "summary": "New York City is ahead of the pack in AI readiness and support",
-          "source_name": "Scotsman Guide",
-          "source_url": "https://www.scotsmanguide.com/news/in-the-ai-arms-race-five-us-cities-lead-the-world-in-projected-cre-demand/",
-          "published_at": "2026-12-16T23:53:09.000Z"
-        },
-        {
-          "headline": "Are You Using AI the Right Way or Wasting Your Time?",
-          "summary": "AI can help real estate professionals become more efficient and effective at their jobs, it can also send them down a time-wasting rabbit hole.",
-          "source_name": "RISMedia",
-          "source_url": "https://www.rismedia.com/2026/12/16/are-you-using-ai-the-right-way-or-wasting-your-time/",
-          "published_at": "2026-12-16T21:41:27.000Z"
         }
       ]
     }
@@ -50,12 +50,12 @@
     {
       "source": "HousingWire",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "RISMedia",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Mortgage News Daily",
@@ -75,15 +75,15 @@
     {
       "source": "Commercial Observer",
       "ok": true,
-      "kept": 1
+      "kept": 2
     }
   ],
   "market_data": [
     {
       "key": "rate",
-      "value": "7.23%",
-      "change": "+0.02 from last week",
-      "direction": "up"
+      "value": "7.15%",
+      "change": "-0.08 from last week",
+      "direction": "down"
     },
     {
       "key": "price",

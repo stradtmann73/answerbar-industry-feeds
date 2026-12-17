@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-17T12:57:06.906Z",
+  "updated_at": "2026-12-17T22:00:57.369Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Bond investors aren't getting paid enough for deficit risks and the AI debt market is 'shaky,' warns the founder of a $21 billion hedge fund",
-          "summary": "Investors in bonds are getting far too little compensation for the risks they're taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
-          "source_name": "MarketWatch",
-          "source_url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
-          "published_at": "2026-12-17T11:26:00.000Z"
+          "headline": "The AI Advantage for Small Businesses",
+          "summary": "Small businesses can win with a clear strategy for determining where AI can make the greatest difference without adding complexity.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/matan-bar/the-ai-advantage-for-small-businesses/91452040",
+          "published_at": "2026-12-17T20:48:00.000Z"
         },
         {
-          "headline": "How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking",
-          "summary": "Koyal uses AI models to transform scripts into films for creators in TV, film, and ads, as investors bet on Hollywood production tools.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/koyal-ai-film-startup-raises-3-million-y-combinator-2026-12",
-          "published_at": "2026-12-17T10:00:01.000Z"
-        },
-        {
-          "headline": "The Most Underrated Skill in the AI Era Is Knowing When to Say No",
-          "summary": "Use these questions to cut through AI-driven project overload and focus your team on the initiatives that actually move the business.",
+          "headline": "6 AI Crimes That Should Terrify Every CEO",
+          "summary": "While entrepreneurs are figuring out how to monetize artificial intelligence, criminals are already cashing in.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/the-most-underrated-skill-in-the-ai-era-knowing-when-to-say-no",
-          "published_at": "2026-12-17T03:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/tech/6-ai-crimes-that-should-terrify-every-ceo",
+          "published_at": "2026-12-17T19:30:00.000Z"
+        },
+        {
+          "headline": "One of the Best Books of 2026 Reveals the Pure Insanity of the California Gold Rush and Finds Eerie Parallels to the AI Boom: 'Unprepared for What They Unleashed'",
+          "summary": "Bestselling historian Nathaniel Philbrick explains why the Gold Rush was Silicon Valley's first boom, why the guy selling shovels got rich, and how obsessive focus fuels his work.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/one-of-the-best-books-of-2026-reveals-the-pure-insanity-of-the-california-gold-rush-and-finds-eerie-parallels-to-the-ai-boom",
+          "published_at": "2026-12-17T19:12:00.000Z"
         }
       ]
     }
@@ -72,8 +72,8 @@
     },
     {
       "source": "America's SBDC",
-      "ok": false,
-      "error": "HTTP 415"
+      "ok": true,
+      "kept": 1
     },
     {
       "source": "National Small Business Association",
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 4
+      "kept": 1
     },
     {
       "source": "Fortune",
@@ -153,7 +153,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Business News Daily",
@@ -183,7 +183,7 @@
     {
       "source": "MarketWatch",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Yahoo Finance",
