@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-17T00:01:38.858Z",
+  "updated_at": "2026-12-17T05:47:14.834Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "The AI Honeymoon Is Over. Here's What Leaders Need to Do Now.",
+          "summary": "Learn how to map where AI shapes decisions, close governance gaps and set clear standards before an AI mistake reaches your customers.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/the-ai-honeymoon-is-over-heres-what-leaders-need-to-do-now",
+          "published_at": "2026-12-17T01:30:00.000Z"
+        },
+        {
+          "headline": "Your Team Can Tell When You're Managing With AI. Here's How to Use It Without Losing Their Trust.",
+          "summary": "Use these six steps to prepare with AI without losing the judgment and personal connection your team needs from you.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/your-team-can-tell-when-youre-managing-with-ai-heres-how-to-use-it-without-losing-their-trust",
+          "published_at": "2026-12-16T23:00:00.000Z"
+        },
+        {
           "headline": "ChatGPT's Skydive Can Run Your Computer Over 20 Times Faster. The Speed Isn't What Should Worry You",
           "summary": "OpenAI's new tool speeds up software tasks on Mac, but founders who chase raw speed without guardrails risk costly mistakes.",
           "source_name": "Inc.",
           "source_url": "https://www.inc.com/michael-tasner/openai-chatgpt-skydive-over-20x-faster-ai-guardrails/91457146",
           "published_at": "2026-12-16T22:05:15.000Z"
-        },
-        {
-          "headline": "Databricks Is Now Worth $236 Billion. But Its Next Big Move Isn't Going Public",
-          "summary": "The AI startup has secured another $4 billion in funding. However, CEO Ali Ghodsi continues to resist an IPO.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/moses-jeanfrancois/databricks-now-worth-236-billion-dollars/91456814",
-          "published_at": "2026-12-16T20:35:07.000Z"
-        },
-        {
-          "headline": "AI Shoppers Converted 72 Percent Better on Cyber Monday. What That Actually Means for Founders",
-          "summary": "Adobe's Cyber Monday data shows AI-referred visitors converting far better than other traffic, which says as much about the shopper as about a new channel.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/temilola-agbede/ai-referred-shoppers-cyber-monday-conversion-high-intent-traffic/91452145",
-          "published_at": "2026-12-16T19:00:00.000Z"
         }
       ]
     }
@@ -108,7 +108,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 1
+      "kept": 3
     },
     {
       "source": "Fast Company",

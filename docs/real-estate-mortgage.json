@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-17T00:01:38.858Z",
+  "updated_at": "2026-12-17T05:47:14.834Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Talking To Our Computers Was Sci-Fi. Now Future Office Design Will Have To Plan For It",
+          "summary": "Voice AI adoption is changing office design, with occupiers seeking quiet focus pods and collaborative spaces.",
+          "source_name": "Bisnow",
+          "source_url": "https://www.bisnow.com/news/netherlands/ai/talking-to-our-computers-was-sci-fi-now-future-office-design-will-have-to-plan-for-it",
+          "published_at": "2026-12-17T04:32:40.000Z"
+        },
+        {
           "headline": "In the AI arms race, five U.S. cities lead the world in projected CRE demand",
           "summary": "New York City is ahead of the pack in AI readiness and support",
           "source_name": "Scotsman Guide",
@@ -30,13 +37,6 @@
           "source_name": "RISMedia",
           "source_url": "https://www.rismedia.com/2026/12/16/are-you-using-ai-the-right-way-or-wasting-your-time/",
           "published_at": "2026-12-16T21:41:27.000Z"
-        },
-        {
-          "headline": "For Morgan Stanley And Goldman Sachs, Data Center Debt Is The New Cash Cow",
-          "summary": "Morgan Stanley and Goldman Sachs now earn more from data center debt than energy deals as AI infrastructure financing reshapes the bond market.",
-          "source_name": "Bisnow",
-          "source_url": "https://www.bisnow.com/news/national/data-center-capital-markets/for-morgan-stanley-and-goldman-sachs-data-center-debt-is-the-new-cash-cow",
-          "published_at": "2026-12-16T21:29:35.000Z"
         }
       ]
     }
@@ -45,7 +45,7 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "HousingWire",
