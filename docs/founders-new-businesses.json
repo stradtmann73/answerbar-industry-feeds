@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-17T22:00:57.369Z",
+  "updated_at": "2026-12-18T05:15:59.510Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "The AI Advantage for Small Businesses",
-          "summary": "Small businesses can win with a clear strategy for determining where AI can make the greatest difference without adding complexity.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/matan-bar/the-ai-advantage-for-small-businesses/91452040",
-          "published_at": "2026-12-17T20:48:00.000Z"
+          "headline": "AI Is Making Brands Sound the Same. Here's How to Protect Yours.",
+          "summary": "AI is built to predict the average. Here's how to use it for speed without letting it erase what makes your brand stand out.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/ai-is-making-brands-sound-the-same-heres-how-to-protect-yours",
+          "published_at": "2026-12-18T00:00:00.000Z"
         },
         {
-          "headline": "6 AI Crimes That Should Terrify Every CEO",
-          "summary": "While entrepreneurs are figuring out how to monetize artificial intelligence, criminals are already cashing in.",
+          "headline": "Anyone Can Use AI to Sound Like an Expert. Here's How to Build an Edge Your Competitors Can't Match.",
+          "summary": "AI can make anyone sound knowledgeable. Here's how to find the capability your competitors can't match, and use AI to strengthen it.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/tech/6-ai-crimes-that-should-terrify-every-ceo",
-          "published_at": "2026-12-17T19:30:00.000Z"
+          "source_url": "https://www.entrepreneur.com/building-a-business/anyone-can-use-ai-to-sound-like-an-expert-heres-how-to-build-an-edge-your-competitors-cant-match",
+          "published_at": "2026-12-17T23:00:00.000Z"
         },
         {
-          "headline": "One of the Best Books of 2026 Reveals the Pure Insanity of the California Gold Rush and Finds Eerie Parallels to the AI Boom: 'Unprepared for What They Unleashed'",
-          "summary": "Bestselling historian Nathaniel Philbrick explains why the Gold Rush was Silicon Valley's first boom, why the guy selling shovels got rich, and how obsessive focus fuels his work.",
+          "headline": "Why Most AI Rollouts Stall, and How to Get Your Team to Actually Use the Tools",
+          "summary": "Use these steps to get your team using AI, starting with one problem they already want solved.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/one-of-the-best-books-of-2026-reveals-the-pure-insanity-of-the-california-gold-rush-and-finds-eerie-parallels-to-the-ai-boom",
-          "published_at": "2026-12-17T19:12:00.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/why-most-ai-rollouts-stall-and-how-to-get-your-team-to-actually-use-the-tools",
+          "published_at": "2026-12-17T22:00:00.000Z"
         }
       ]
     }
@@ -108,7 +108,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 3
+      "kept": 5
     },
     {
       "source": "Fast Company",

@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-17T22:00:57.369Z",
+  "updated_at": "2026-12-18T05:15:59.510Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -32,11 +32,11 @@
           "published_at": "2026-12-17T17:30:41.000Z"
         },
         {
-          "headline": "Talking To Our Computers Was Sci-Fi. Now Future Office Design Will Have To Plan For It",
-          "summary": "Voice AI adoption is changing office design, with occupiers seeking quiet focus pods and collaborative spaces.",
-          "source_name": "Bisnow",
-          "source_url": "https://www.bisnow.com/news/netherlands/ai/talking-to-our-computers-was-sci-fi-now-future-office-design-will-have-to-plan-for-it",
-          "published_at": "2026-12-17T04:32:40.000Z"
+          "headline": "NYC wants agents to flag AI-edited listing photos: REwire",
+          "summary": "Regulators are catching up with real estate tech. This week: Rocket Money's $27.5 million FTC settlement, NYC's AI photo rule, MaxHome's agent AI and more.",
+          "source_name": "Inman",
+          "source_url": "https://www.inman.com/2026/12/17/nyc-wants-agents-to-flag-ai-listing-photos-rewire/",
+          "published_at": "2026-12-17T10:00:24.000Z"
         }
       ]
     }
@@ -45,7 +45,7 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "HousingWire",
@@ -70,7 +70,7 @@
     {
       "source": "Bisnow",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Commercial Observer",
