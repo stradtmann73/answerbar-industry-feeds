@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-18T12:38:24.707Z",
+  "updated_at": "2026-12-18T21:55:36.357Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -27,6 +27,13 @@
       "key": "research",
       "label": "Research",
       "items": [
+        {
+          "headline": "What We Learned About AI in 2026",
+          "summary": "Americans grew more worried about AI's environmental toll, data centers and jobs in 2026, even as chatbot use reached about half of adults.",
+          "source_name": "Pew Research Center",
+          "source_url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
+          "published_at": "2026-12-18T15:01:38.000Z"
+        },
         {
           "headline": "AI is not 'gutting' Canada's tech sector, it is transforming it",
           "summary": "Some areas of Canada's tech sector are shrinking, while others are growing. This changing landscape may require workers to gain new skills.",
@@ -90,7 +97,7 @@
     {
       "source": "Pew Research Center",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "NPR",

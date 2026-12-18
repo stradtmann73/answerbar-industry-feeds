@@ -55,7 +55,7 @@
     {
       "source": "RISMedia",
       "ok": true,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "Mortgage News Daily",
@@ -75,7 +75,7 @@
     {
       "source": "Commercial Observer",
       "ok": true,
-      "kept": 2
+      "kept": 1
     }
   ],
   "market_data": [

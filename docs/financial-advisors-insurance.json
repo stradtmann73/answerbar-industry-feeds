@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-18T12:38:24.707Z",
+  "updated_at": "2026-12-18T21:55:36.357Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "AI In Insurance Claims: What Changed In 2026 And What Will 2027 Demand?",
-          "summary": "A year ago, most P&C insurers had adopted generative AI, but few had scaled it across claims.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/thought-leadership/siftmed/ai-in-insurance-claims-what-changed-in-2026-and-what-will-2027-demand.htm",
-          "published_at": "2026-12-18T10:00:29.000Z"
+          "headline": "Next-Best-Action Tech Grows Up: Inside WealthStream's Advice Intelligence Platform",
+          "summary": "Dan Daum's fintech startup assists advisors with AI-driven recommendations across planning scenarios, pairing specialized agents with human oversight to boost consistency, speed up advice delivery and train new advisors.",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/wealthstream-debuts-ai-advice-platform-for-advisors",
+          "published_at": "2026-12-18T21:18:57.000Z"
         },
         {
-          "headline": "New York Times Signs Expanded AI Content Deal with Google",
-          "summary": "The New York Times said on Tuesday it would allow Google to use its content in the tech company's AI products and services under an expanded licensing agreement, the latest in a series of deals between AI developers and...",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/east/2026/12/18/896166.htm",
-          "published_at": "2026-12-18T06:00:55.000Z"
+          "headline": "The Right AI Vendor Question Is Not About the Model",
+          "summary": "It is about where the data lives.",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/the-right-ai-vendor-question-is-not-about-the-model",
+          "published_at": "2026-12-18T15:28:36.000Z"
         },
         {
-          "headline": "Musk's Grok Accused of Fueling Man's Betting Habit, Suicide",
-          "summary": "Elon Musk's xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions provided by the chatbot.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/18/341927.htm",
-          "published_at": "2026-12-18T06:00:54.000Z"
+          "headline": "The WealthStack Podcast: Is Your Tech Stack Holding Your AI Strategy Back?",
+          "summary": "Advyzon's Dirk Pearson explains how AI is making the wealth management industry rethink the advisor tech stack.",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-is-your-tech-stack-holding-your-ai-strategy-back-",
+          "published_at": "2026-12-18T14:29:35.000Z"
         }
       ]
     }
@@ -50,12 +50,12 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 2
+      "kept": 4
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "InsuranceNewsNet",
@@ -65,7 +65,7 @@
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 6
+      "kept": 8
     },
     {
       "source": "Financial Planning",
@@ -74,8 +74,8 @@
     },
     {
       "source": "Kitces (Nerd's Eye View)",
-      "ok": false,
-      "error": "HTTP 525"
+      "ok": true,
+      "kept": 0
     }
   ]
 }

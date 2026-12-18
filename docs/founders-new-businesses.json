@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-18T12:38:24.707Z",
+  "updated_at": "2026-12-18T21:55:36.357Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -26,25 +26,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "AI Is Making Brands Sound the Same. Here's How to Protect Yours.",
-          "summary": "AI is built to predict the average. Here's how to use it for speed without letting it erase what makes your brand stand out.",
+          "headline": "How to Combine Emotional and Artificial Intelligence to Outpace the Competition",
+          "summary": "This potent mix will take you to the next level professionally.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/ai-is-making-brands-sound-the-same-heres-how-to-protect-yours",
-          "published_at": "2026-12-18T00:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/entrepreneurs/how-to-combine-emotional-and-artificial-intelligence-to-outpace-the-competition",
+          "published_at": "2026-12-18T18:00:00.000Z"
         },
         {
-          "headline": "Anyone Can Use AI to Sound Like an Expert. Here's How to Build an Edge Your Competitors Can't Match.",
-          "summary": "AI can make anyone sound knowledgeable. Here's how to find the capability your competitors can't match, and use AI to strengthen it.",
+          "headline": "Waiting on AI Visibility Gets More Expensive Every Quarter, So Stop Delaying the Inevitable",
+          "summary": "AI assistants now name brands when people ask what to buy. Those who fund that visibility early will build a lead against those who don't.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/anyone-can-use-ai-to-sound-like-an-expert-heres-how-to-build-an-edge-your-competitors-cant-match",
-          "published_at": "2026-12-17T23:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/waiting-on-ai-visibility-gets-more-expensive-every-quarter-so-stop-delaying-the-inevitable",
+          "published_at": "2026-12-18T17:00:00.000Z"
         },
         {
-          "headline": "Why Most AI Rollouts Stall, and How to Get Your Team to Actually Use the Tools",
-          "summary": "Use these steps to get your team using AI, starting with one problem they already want solved.",
+          "headline": "56% of U.S. Credit Unions Lost Members. Here's How to Make AI an Asset, Not an Exposure.",
+          "summary": "Here are five questions that expose the AI-adoption gap, and a 180-day plan to close it.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/why-most-ai-rollouts-stall-and-how-to-get-your-team-to-actually-use-the-tools",
-          "published_at": "2026-12-17T22:00:00.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/tech/56-of-u-s-credit-unions-lost-members-heres-how-to-make-ai-an-asset-not-an-exposure",
+          "published_at": "2026-12-18T15:30:00.000Z"
         }
       ]
     }
@@ -98,7 +98,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Fortune",
@@ -108,12 +108,12 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 5
+      "kept": 3
     },
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Axios",
