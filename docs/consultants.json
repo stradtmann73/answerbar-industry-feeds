@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-19T16:59:21.242Z",
+  "updated_at": "2026-12-19T21:13:38.899Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -40,13 +40,6 @@
           "source_name": "The Conversation",
           "source_url": "https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205",
           "published_at": "2026-12-02T13:04:42.000Z"
-        },
-        {
-          "headline": "With AI blamed for mass layoffs, here's how we can ensure workers get a fairer go",
-          "summary": "A string of mass redundancies highlights the need to strengthen workers' rights. Countries such as Germany and Denmark offer approaches that could work here, too.",
-          "source_name": "The Conversation",
-          "source_url": "https://theconversation.com/with-ai-blamed-for-mass-layoffs-heres-how-we-can-ensure-workers-get-a-fairer-go-296948",
-          "published_at": "2026-11-19T19:05:25.000Z"
         }
       ]
     },
@@ -87,7 +80,7 @@
     {
       "source": "Institute of Management Consultants USA",
       "ok": true,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "EMCC Global",
