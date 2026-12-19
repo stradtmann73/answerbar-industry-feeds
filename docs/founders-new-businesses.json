@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-19T05:04:44.058Z",
+  "updated_at": "2026-12-19T11:58:08.009Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+          "summary": "The gap between entrepreneurs using AI in 2027 will come down to one distinction, those who delegate work to AI and those who teach AI to delegate it.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/tech/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included",
+          "published_at": "2026-12-19T03:00:00.000Z"
+        },
+        {
           "headline": "How to Combine Emotional and Artificial Intelligence to Outpace the Competition",
           "summary": "This potent mix will take you to the next level professionally.",
           "source_name": "Entrepreneur",
@@ -45,13 +52,6 @@
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/business-news/waiting-on-ai-visibility-gets-more-expensive-every-quarter-so-stop-delaying-the-inevitable",
           "published_at": "2026-12-18T17:00:00.000Z"
-        },
-        {
-          "headline": "56% of U.S. Credit Unions Lost Members. Here's How to Make AI an Asset, Not an Exposure.",
-          "summary": "Here are five questions that expose the AI-adoption gap, and a 180-day plan to close it.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/tech/56-of-u-s-credit-unions-lost-members-heres-how-to-make-ai-an-asset-not-an-exposure",
-          "published_at": "2026-12-18T15:30:00.000Z"
         }
       ]
     }
