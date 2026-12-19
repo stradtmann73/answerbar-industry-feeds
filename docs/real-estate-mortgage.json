@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-18T05:15:59.510Z",
+  "updated_at": "2026-12-19T05:04:44.058Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "NTREIS gives Zillow an AI-era data license. Other MLSs are watching",
+          "summary": "NTREIS and Zillow signed an AI-era data license that sends revenue to brokers. Victor Lund and Zach Gorman explain why more MLSs are likely to follow.",
+          "source_name": "Inman",
+          "source_url": "https://www.inman.com/2026/12/18/zillow-ntreis-ai-listing-data/",
+          "published_at": "2026-12-18T20:51:55.000Z"
+        },
+        {
+          "headline": "Why bloggers will win AI search in 2027 (and how to get in on it)",
+          "summary": "Buyers ask ChatGPT before they call an agent. A real estate blog is how you get into the answer, here's how to write one AI will actually cite in 2027.",
+          "source_name": "Inman",
+          "source_url": "https://www.inman.com/2026/12/18/real-estate-blog-2027-writers-win-ai-search/",
+          "published_at": "2026-12-18T09:30:11.000Z"
+        },
+        {
           "headline": "AI Listing Photo Legislation Spreads as More Policymakers Crack Down on 'Housefishing'",
           "summary": "As AI usage continues to advance across the real estate industry, with AI listing photos ever-growing in popularity, policymakers have taken notice of what some have identified as an issue called \"housefishing.\"...",
           "source_name": "RISMedia",
           "source_url": "https://www.rismedia.com/2026/12/17/ai-listing-photo-legislation-spreads-as-more-policymakers-crack-down-on-housefishing/",
           "published_at": "2026-12-17T17:53:44.000Z"
-        },
-        {
-          "headline": "Peter Johnson of Avison Young: 5 Questions",
-          "summary": "Avison Young's Peter Johnson has enjoyed a front-row seat to New York City's artificial intelligence-driven tech craze this year, and the subsequent flurry of office leasing that has followed.",
-          "source_name": "Commercial Observer",
-          "source_url": "https://commercialobserver.com/2026/12/peter-johnson-avison-young-5-questions/",
-          "published_at": "2026-12-17T17:30:41.000Z"
-        },
-        {
-          "headline": "NYC wants agents to flag AI-edited listing photos: REwire",
-          "summary": "Regulators are catching up with real estate tech. This week: Rocket Money's $27.5 million FTC settlement, NYC's AI photo rule, MaxHome's agent AI and more.",
-          "source_name": "Inman",
-          "source_url": "https://www.inman.com/2026/12/17/nyc-wants-agents-to-flag-ai-listing-photos-rewire/",
-          "published_at": "2026-12-17T10:00:24.000Z"
         }
       ]
     }
@@ -45,7 +45,7 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 4
+      "kept": 5
     },
     {
       "source": "HousingWire",
@@ -70,7 +70,7 @@
     {
       "source": "Bisnow",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Commercial Observer",

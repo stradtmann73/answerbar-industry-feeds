@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-18T21:55:36.357Z",
+  "updated_at": "2026-12-19T05:04:44.058Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -70,7 +70,7 @@
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Kitces (Nerd's Eye View)",

@@ -1,12 +1,19 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-18T21:55:36.357Z",
+  "updated_at": "2026-12-19T05:04:44.058Z",
   "columns": [
     {
       "key": "professional_bodies",
       "label": "Professional bodies",
       "items": [
+        {
+          "headline": "Small Businesses to Small Towns: AI and Data Centers Are Making a Difference",
+          "summary": "AI and data centers are boosting small business growth and local budgets, but patchwork rules or moratoriums could reverse those gains.",
+          "source_name": "U.S. Chamber of Commerce",
+          "source_url": "https://www.uschamber.com/small-business/small-businesses-to-small-towns-ai-and-data-centers-are-making-a-difference",
+          "published_at": "2026-12-18T22:09:00.000Z"
+        },
         {
           "headline": "AI Helps Fuel Small Business Optimism Heading Into 2027",
           "summary": "Small business confidence held steady in the fourth quarter as business owners look toward 2027 with a focus on growing revenue and reducing costs according to the latest Justworks and U.S.",
@@ -53,7 +60,7 @@
     {
       "source": "U.S. Chamber of Commerce",
       "ok": true,
-      "kept": 5
+      "kept": 6
     },
     {
       "source": "SBA Office of Advocacy",
