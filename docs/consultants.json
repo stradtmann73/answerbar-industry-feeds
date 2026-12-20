@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-20T12:07:30.830Z",
+  "updated_at": "2026-12-20T17:17:24.443Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -80,7 +80,7 @@
     {
       "source": "Institute of Management Consultants USA",
       "ok": true,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "EMCC Global",
@@ -95,7 +95,7 @@
     {
       "source": "NPR",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "MIT Sloan Management Review",
