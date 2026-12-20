@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-20T17:17:24.443Z",
+  "updated_at": "2026-12-20T21:33:10.854Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -79,8 +79,8 @@
     },
     {
       "source": "America's SBDC",
-      "ok": true,
-      "kept": 1
+      "ok": false,
+      "error": "HTTP 415"
     },
     {
       "source": "National Small Business Association",
