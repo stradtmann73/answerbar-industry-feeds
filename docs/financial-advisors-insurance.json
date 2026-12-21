@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-21T05:31:45.102Z",
+  "updated_at": "2026-12-21T15:07:00.202Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Next-Best-Action Tech Grows Up: Inside WealthStream's Advice Intelligence Platform",
-          "summary": "Dan Daum's fintech startup assists advisors with AI-driven recommendations across planning scenarios, pairing specialized agents with human oversight to boost consistency, speed up advice delivery and train new advisors.",
-          "source_name": "WealthManagement.com",
-          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/wealthstream-debuts-ai-advice-platform-for-advisors",
-          "published_at": "2026-12-18T21:18:57.000Z"
+          "headline": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
+          "summary": "The Federal Aviation Administration's rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public...",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/21/896649.htm",
+          "published_at": "2026-12-21T14:06:53.000Z"
         },
         {
-          "headline": "The Right AI Vendor Question Is Not About the Model",
-          "summary": "It is about where the data lives.",
-          "source_name": "WealthManagement.com",
-          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/the-right-ai-vendor-question-is-not-about-the-model",
-          "published_at": "2026-12-18T15:28:36.000Z"
+          "headline": "AI Poses Harder-to-Predict Risks for Insurers in 2027",
+          "summary": "Insurers have spent decades modeling the cost of disasters. But rapid advances in artificial intelligence are creating risks that are harder to assess, setting up a bigger test for the industry in 2027.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/21/896628.htm",
+          "published_at": "2026-12-21T11:44:34.000Z"
         },
         {
-          "headline": "The WealthStack Podcast: Is Your Tech Stack Holding Your AI Strategy Back?",
-          "summary": "Advyzon's Dirk Pearson explains how AI is making the wealth management industry rethink the advisor tech stack.",
-          "source_name": "WealthManagement.com",
-          "source_url": "https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-is-your-tech-stack-holding-your-ai-strategy-back-",
-          "published_at": "2026-12-18T14:29:35.000Z"
+          "headline": "AI Doomsday Fears Permeated Silicon Valley for Years. In 2026, They Went Mainstream",
+          "summary": "The corporate race toward powerful artificial intelligence has never been about the mundane.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/west/2026/12/21/896353.htm",
+          "published_at": "2026-12-21T06:00:44.000Z"
         }
       ]
     }
@@ -50,12 +50,12 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 4
+      "kept": 6
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 2
+      "kept": 4
     },
     {
       "source": "InsuranceNewsNet",

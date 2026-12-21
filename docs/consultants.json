@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-21T05:31:45.102Z",
+  "updated_at": "2026-12-21T15:07:00.202Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -80,7 +80,7 @@
     {
       "source": "Institute of Management Consultants USA",
       "ok": true,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "EMCC Global",
