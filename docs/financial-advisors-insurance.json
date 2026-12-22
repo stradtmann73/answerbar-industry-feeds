@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-22T00:29:37.637Z",
+  "updated_at": "2026-12-22T13:55:32.733Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "AI plays growing role on both sides of SEC exams",
-          "summary": "AI is a useful and powerful tool for SEC examiners, bad actors and RIA compliance teams alike. The technology is changing regulatory oversight in the industry, according to a panel of six experts.",
-          "source_name": "Financial Planning",
-          "source_url": "https://www.financial-planning.com/news/ai-plays-growing-role-on-both-sides-of-sec-exams",
-          "published_at": "2026-12-21T20:42:34.000Z"
+          "headline": "CIOs Look to Manage Volatility, Inflation, Concentration Risk While Seeking Opportunities in 2027",
+          "summary": "Wealth management investment heads also continue to pursue AI investment theses, find bright spots across equities, fixed income and private markets and plan to scale up direct indexing and tax-aware long-short...",
+          "source_name": "WealthManagement.com",
+          "source_url": "https://www.wealthmanagement.com/investing-strategies/cios-look-to-manage-volatility-inflation-concentration-risk-while-seeking-opportunities-in-2027",
+          "published_at": "2026-12-22T13:45:21.000Z"
         },
         {
-          "headline": "Musk's Grok Accused of Fueling Man's Betting Habit, Suicide",
-          "summary": "Elon Musk's xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions provided by the chatbot.",
+          "headline": "AI-Enabled Cyberattacks Force Security Firms to Turn Away Clients",
+          "summary": "Palo Alto Networks Inc.'s incident response arm is getting more than 50 calls a day about hacks involving AI tools. TeamT5, a security research outfit based in Taiwan, is so busy it's turning away prospective customers.",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/southcentral/2026/12/21/896671.htm",
-          "published_at": "2026-12-21T16:25:44.000Z"
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/22/896760.htm",
+          "published_at": "2026-12-22T11:11:40.000Z"
         },
         {
-          "headline": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
-          "summary": "The Federal Aviation Administration's rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public...",
+          "headline": "Poland's Regulator Warns Cyberattacks Threaten Payment Fintechs",
+          "summary": "Artificial Intelligence-assisted cyberattacks are becoming a threat to fintechs, which are flourishing as banks outsource more and more digital payment services, according to Poland's financial regulator.",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/21/896649.htm",
-          "published_at": "2026-12-21T14:06:53.000Z"
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/22/896756.htm",
+          "published_at": "2026-12-22T10:44:39.000Z"
         }
       ]
     }
@@ -50,22 +50,22 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 4
+      "kept": 5
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "InsuranceNewsNet",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 6
+      "kept": 7
     },
     {
       "source": "Financial Planning",
