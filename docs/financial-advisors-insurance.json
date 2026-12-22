@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-21T15:07:00.202Z",
+  "updated_at": "2026-12-22T00:29:37.637Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "AI plays growing role on both sides of SEC exams",
+          "summary": "AI is a useful and powerful tool for SEC examiners, bad actors and RIA compliance teams alike. The technology is changing regulatory oversight in the industry, according to a panel of six experts.",
+          "source_name": "Financial Planning",
+          "source_url": "https://www.financial-planning.com/news/ai-plays-growing-role-on-both-sides-of-sec-exams",
+          "published_at": "2026-12-21T20:42:34.000Z"
+        },
+        {
+          "headline": "Musk's Grok Accused of Fueling Man's Betting Habit, Suicide",
+          "summary": "Elon Musk's xAI was sued by the family of a 27-year-old Maryland man who allegedly lost his life savings after Grok gave him gambling advice and later killed himself using instructions provided by the chatbot.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/southcentral/2026/12/21/896671.htm",
+          "published_at": "2026-12-21T16:25:44.000Z"
+        },
+        {
           "headline": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
           "summary": "The Federal Aviation Administration's rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public...",
           "source_name": "Insurance Journal",
           "source_url": "https://www.insurancejournal.com/news/national/2026/12/21/896649.htm",
           "published_at": "2026-12-21T14:06:53.000Z"
-        },
-        {
-          "headline": "AI Poses Harder-to-Predict Risks for Insurers in 2027",
-          "summary": "Insurers have spent decades modeling the cost of disasters. But rapid advances in artificial intelligence are creating risks that are harder to assess, setting up a bigger test for the industry in 2027.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/international/2026/12/21/896628.htm",
-          "published_at": "2026-12-21T11:44:34.000Z"
-        },
-        {
-          "headline": "AI Doomsday Fears Permeated Silicon Valley for Years. In 2026, They Went Mainstream",
-          "summary": "The corporate race toward powerful artificial intelligence has never been about the mundane.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/west/2026/12/21/896353.htm",
-          "published_at": "2026-12-21T06:00:44.000Z"
         }
       ]
     }
@@ -50,7 +50,7 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 6
+      "kept": 4
     },
     {
       "source": "Claims Journal",
@@ -65,7 +65,7 @@
     {
       "source": "WealthManagement.com",
       "ok": true,
-      "kept": 8
+      "kept": 6
     },
     {
       "source": "Financial Planning",

@@ -1,12 +1,19 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-21T15:07:00.202Z",
+  "updated_at": "2026-12-22T00:29:37.637Z",
   "columns": [
     {
       "key": "professional_bodies",
       "label": "Professional bodies",
       "items": [
+        {
+          "headline": "The Consulting Competitive Advantage in 2027: Ethics, AI and Client Trust",
+          "summary": "Dear Colleagues, As the year draws to a close, I've been thinking about what lies ahead for our profession in 2027, and I've come to a conclusion: our focus on",
+          "source_name": "Institute of Management Consultants USA",
+          "source_url": "https://www.imcusa.org/consulting-competitive-advantage-ethics-ai-and-client-trust/",
+          "published_at": "2026-12-22T00:20:00.000Z"
+        },
         {
           "headline": "From managing people to leading people and AI: the new leadership challenge of agentic AI",
           "summary": "As AI begins to act, the real test of leadership will be knowing when to trust it, when to question it and who is accountable",
@@ -80,7 +87,7 @@
     {
       "source": "Institute of Management Consultants USA",
       "ok": true,
-      "kept": 0
+      "kept": 3
     },
     {
       "source": "EMCC Global",
