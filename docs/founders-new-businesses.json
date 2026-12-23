@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-23T05:56:00.978Z",
+  "updated_at": "2026-12-23T13:41:37.993Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "'So long as all Generative A.I. features are turned off': The New York Times lets Photoshop back in",
-          "summary": "A November email barred freelancers from Photoshop 2027. The reversal came three days after a multiyear Google licensing deal, with one condition attached.",
+          "headline": "Why the $1 Million One-Person Business Will Take Off in 2027",
+          "summary": "The new class of solopreneurs will leverage AI to accelerate their company's traction and scale.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/michael-rangel/why-the-1-million-one-person-business-will-take-off-in-2027/91458628",
+          "published_at": "2026-12-23T13:00:00.000Z"
+        },
+        {
+          "headline": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+          "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+          "source_name": "BBC News",
+          "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T12:36:17.000Z"
+        },
+        {
+          "headline": "Antler's CEO says AI founders mix costly and cheap models like a 'Birkin bag' with 'Zara and H&M'",
+          "summary": "A new Google Cloud deal gives Antler's 2,100 startups cloud credits, frontier models, and direct access to DeepMind researchers.",
           "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/22/new-york-times-google-ai-deal-photoshop-ban/",
-          "published_at": "2026-12-22T18:07:09.000Z"
-        },
-        {
-          "headline": "Does Your AI Strategy Stop at the Chatbot? You're Missing These 4 Wins Behind the Scenes.",
-          "summary": "AI doesn't have to be customer-facing to improve the customer experience. Here's what you may be overlooking.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/tech/does-your-ai-strategy-stop-at-the-chatbot-youre-missing-these-4-wins-behind-the-scenes",
-          "published_at": "2026-12-22T18:00:00.000Z"
-        },
-        {
-          "headline": "Comma.ai founder George Hotz welcomes you to AI's 'perpetual underclass'",
-          "summary": "Comma.ai's founder, George Hotz, says AI is eroding the value of your professional work. \"welcome to cybermarxism,\" he wrote.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/comma-ai-founder-george-hotz-perpetual-underclass-2026-12",
-          "published_at": "2026-12-22T17:20:21.000Z"
+          "source_url": "https://fortune.com/2026/12/23/antler-ceo-google-cloud-ai-startups-frontier-open-source-models/",
+          "published_at": "2026-12-23T12:00:00.000Z"
         }
       ]
     }
@@ -105,12 +105,12 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Entrepreneur",
@@ -130,7 +130,7 @@
     {
       "source": "BBC News",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "The New York Times Small Business",
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Business News Daily",
