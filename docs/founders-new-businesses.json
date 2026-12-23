@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-23T13:41:37.993Z",
+  "updated_at": "2026-12-23T22:52:59.224Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Why the $1 Million One-Person Business Will Take Off in 2027",
-          "summary": "The new class of solopreneurs will leverage AI to accelerate their company's traction and scale.",
+          "headline": "An Arcade Side Hustle Made Nearly $300,000 in Its First Year. Behind the Scenes, AI Kept Things Running",
+          "summary": "Retro Knights Arcade relies on vibe-coded business tools to run its back-office operations.",
           "source_name": "Inc.",
-          "source_url": "https://www.inc.com/michael-rangel/why-the-1-million-one-person-business-will-take-off-in-2027/91458628",
-          "published_at": "2026-12-23T13:00:00.000Z"
+          "source_url": "https://www.inc.com/brian-contreras/video-game-arcade-side-hustle-revenue-first-year-ai-infrastructure/91458561",
+          "published_at": "2026-12-23T19:37:32.000Z"
         },
         {
-          "headline": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-          "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
-          "source_name": "BBC News",
-          "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T12:36:17.000Z"
-        },
-        {
-          "headline": "Antler's CEO says AI founders mix costly and cheap models like a 'Birkin bag' with 'Zara and H&M'",
-          "summary": "A new Google Cloud deal gives Antler's 2,100 startups cloud credits, frontier models, and direct access to DeepMind researchers.",
+          "headline": "'Superheroes are a catastrophe': What Frank Herbert's 'Dune' warns about AI's founder-kings",
+          "summary": "From Anthropic's 50.1% founder vote to state bans on AI personhood, the industry is writing rules with no expiration date. Frank Herbert saw the danger.",
           "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/23/antler-ceo-google-cloud-ai-startups-frontier-open-source-models/",
-          "published_at": "2026-12-23T12:00:00.000Z"
+          "source_url": "https://fortune.com/2026/12/23/dune-part-three-ai-founder-control-anthropic-musk-huang/",
+          "published_at": "2026-12-23T16:52:07.000Z"
+        },
+        {
+          "headline": "AI Is Killing Entry-Level Jobs. Give Gen Z Real Power or Watch Them Build Your Competitor.",
+          "summary": "Big companies are closing entry-level doors just as AI-native 20-year-olds learn to scale on their own.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/business-news/ai-is-killing-entry-level-jobs-give-gen-z-real-power-or-watch-them-build-your-competitor",
+          "published_at": "2026-12-23T16:30:00.000Z"
         }
       ]
     }
@@ -105,7 +105,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Fortune",
@@ -115,7 +115,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fast Company",
@@ -130,7 +130,7 @@
     {
       "source": "BBC News",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "The New York Times Small Business",
