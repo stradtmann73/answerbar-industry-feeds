@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-22T23:01:23.183Z",
+  "updated_at": "2026-12-23T05:56:00.978Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -110,7 +110,7 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
