@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-24T05:58:44.953Z",
+  "updated_at": "2026-12-24T13:46:52.325Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "An Arcade Side Hustle Made Nearly $300,000 in Its First Year. Behind the Scenes, AI Kept Things Running",
-          "summary": "Retro Knights Arcade relies on vibe-coded business tools to run its back-office operations.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/brian-contreras/video-game-arcade-side-hustle-revenue-first-year-ai-infrastructure/91458561",
-          "published_at": "2026-12-23T19:37:32.000Z"
-        },
-        {
-          "headline": "'Superheroes are a catastrophe': What Frank Herbert's 'Dune' warns about AI's founder-kings",
-          "summary": "From Anthropic's 50.1% founder vote to state bans on AI personhood, the industry is writing rules with no expiration date. Frank Herbert saw the danger.",
+          "headline": "China has 16 million one-person companies. A Stanford economist says the U.S. office is safe, for now",
+          "summary": "Solo founders are using AI to do the work of whole teams, and Chinese cities are helping pay for it. Economist Nicholas Bloom still sees years of demand for offices.",
           "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/23/dune-part-three-ai-founder-control-anthropic-musk-huang/",
-          "published_at": "2026-12-23T16:52:07.000Z"
+          "source_url": "https://fortune.com/2026/12/24/china-one-person-companies-ai-office-nicholas-bloom/",
+          "published_at": "2026-12-24T13:00:00.000Z"
         },
         {
-          "headline": "AI Is Killing Entry-Level Jobs. Give Gen Z Real Power or Watch Them Build Your Competitor.",
-          "summary": "Big companies are closing entry-level doors just as AI-native 20-year-olds learn to scale on their own.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/ai-is-killing-entry-level-jobs-give-gen-z-real-power-or-watch-them-build-your-competitor",
-          "published_at": "2026-12-23T16:30:00.000Z"
+          "headline": "7 ways AI actually changed work for the better in 2026",
+          "summary": "AI evangelists talk about how the technology will cure cancer. Solopreneurs preached about building billion-dollar businesses backed solely by AI agents.",
+          "source_name": "Fast Company",
+          "source_url": "https://www.fastcompany.com/91659330/7-ways-ai-actually-changed-work-for-the-better-in-2026",
+          "published_at": "2026-12-24T11:00:00.000Z"
+        },
+        {
+          "headline": "I manage up to 8 AI agents all day at my startup. The constant context switching is taking a toll.",
+          "summary": "Amrita Bhasin manages up to eight AI agents for design, customer decks, demos, and website work, but struggles to switch off.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
+          "published_at": "2026-12-24T08:37:01.000Z"
         }
       ]
     }
@@ -105,7 +105,7 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fortune",
@@ -120,7 +120,7 @@
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Axios",
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Business News Daily",
