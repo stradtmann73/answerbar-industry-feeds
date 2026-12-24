@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-24T13:46:52.325Z",
+  "updated_at": "2026-12-24T22:49:48.229Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "What America's Top CEOs Are Saying About AI Could Matter to Small Businesses",
+          "summary": "You don't need a corporate-sized budget to get AI-ready.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/dan-schawbel/visas-ceo-becomes-business-roundtable-chair-as-ai-reshapes-how-employers-of-all-sizes-operate/91459738",
+          "published_at": "2026-12-24T19:00:00.000Z"
+        },
+        {
           "headline": "China has 16 million one-person companies. A Stanford economist says the U.S. office is safe, for now",
           "summary": "Solo founders are using AI to do the work of whole teams, and Chinese cities are helping pay for it. Economist Nicholas Bloom still sees years of demand for offices.",
           "source_name": "Fortune",
@@ -45,13 +52,6 @@
           "source_name": "Fast Company",
           "source_url": "https://www.fastcompany.com/91659330/7-ways-ai-actually-changed-work-for-the-better-in-2026",
           "published_at": "2026-12-24T11:00:00.000Z"
-        },
-        {
-          "headline": "I manage up to 8 AI agents all day at my startup. The constant context switching is taking a toll.",
-          "summary": "Amrita Bhasin manages up to eight AI agents for design, customer decks, demos, and website work, but struggles to switch off.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
-          "published_at": "2026-12-24T08:37:01.000Z"
         }
       ]
     }
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Business News Daily",

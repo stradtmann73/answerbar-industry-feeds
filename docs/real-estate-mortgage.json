@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-23T22:52:59.224Z",
+  "updated_at": "2026-12-24T22:49:48.229Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -25,18 +25,18 @@
           "published_at": "2026-12-23T19:31:24.000Z"
         },
         {
+          "headline": "ERA's Frank Malpica: AI alone isn't a strategy in 2027",
+          "summary": "Frank Malpica said AI in itself isn't a strategy, a smart integration and adoption strategy are what's needed to get the highest ROI for your agents.",
+          "source_name": "Inman",
+          "source_url": "https://www.inman.com/2026/12/23/eras-frank-malpica-ai-alone-isnt-a-strategy-in-2027/",
+          "published_at": "2026-12-23T18:45:55.000Z"
+        },
+        {
           "headline": "AI dominated real estate in 2026. In 2027, expect more caution",
           "summary": "Real estate's AI hype peaked in 2026. Here's why the industry is entering a more mature, cautious phase heading into 2027.",
           "source_name": "Inman",
           "source_url": "https://www.inman.com/2026/12/23/ai-in-real-estate-2026/",
           "published_at": "2026-12-23T10:00:41.000Z"
-        },
-        {
-          "headline": "North Pole real estate skates into 2027 on thin ice (SATIRE)",
-          "summary": "Sales fell, the lots drifted and Santa started using AI. A satirical look back at North Pole real estate in 2026 and ahead to 2027.",
-          "source_name": "Inman",
-          "source_url": "https://www.inman.com/2026/12/23/north-pole-housing-market-limps-out-of-2026/",
-          "published_at": "2026-12-23T10:00:05.000Z"
         }
       ]
     }
@@ -45,7 +45,7 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "HousingWire",
@@ -75,15 +75,15 @@
     {
       "source": "Commercial Observer",
       "ok": true,
-      "kept": 1
+      "kept": 0
     }
   ],
   "market_data": [
     {
       "key": "rate",
-      "value": "7.15%",
-      "change": "-0.08 from last week",
-      "direction": "down"
+      "value": "7.21%",
+      "change": "+0.06 from last week",
+      "direction": "up"
     },
     {
       "key": "price",

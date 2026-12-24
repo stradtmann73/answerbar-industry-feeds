@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-24T13:46:52.325Z",
+  "updated_at": "2026-12-24T22:49:48.229Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -137,7 +137,7 @@
     {
       "source": "NPR Technology",
       "ok": true,
-      "kept": 2
+      "kept": 1
     }
   ]
 }
