@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-25T05:55:16.066Z",
+  "updated_at": "2026-12-25T13:40:23.013Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "What America's Top CEOs Are Saying About AI Could Matter to Small Businesses",
-          "summary": "You don't need a corporate-sized budget to get AI-ready.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/dan-schawbel/visas-ceo-becomes-business-roundtable-chair-as-ai-reshapes-how-employers-of-all-sizes-operate/91459738",
-          "published_at": "2026-12-24T19:00:00.000Z"
+          "headline": "The career rise of Jensen Huang, Nvidia's founder and embattled face of the AI boom",
+          "summary": "Nvidia founder and former CEO Jensen Huang rose from a job at Denny's to becoming a face of the AI boom. Now, a scandal clouds it all.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/jensen-huang",
+          "published_at": "2026-12-25T11:03:01.000Z"
         },
         {
-          "headline": "China has 16 million one-person companies. A Stanford economist says the U.S. office is safe, for now",
-          "summary": "Solo founders are using AI to do the work of whole teams, and Chinese cities are helping pay for it. Economist Nicholas Bloom still sees years of demand for offices.",
+          "headline": "They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.",
+          "summary": "Former Salesforce, Google, and Meta employees who built AI startups shared how they're trying to stand out and win paying customers.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
+          "published_at": "2026-12-25T10:52:01.000Z"
+        },
+        {
+          "headline": "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
+          "summary": "Coinbase uses an SEC-registered adviser, Robinhood relies on a disclaimer, and startup Ulys calls it \"shared.\" An SEC staff carve-out excludes apps that give advice.",
           "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/24/china-one-person-companies-ai-office-nicholas-bloom/",
-          "published_at": "2026-12-24T13:00:00.000Z"
-        },
-        {
-          "headline": "7 ways AI actually changed work for the better in 2026",
-          "summary": "AI evangelists talk about how the technology will cure cancer. Solopreneurs preached about building billion-dollar businesses backed solely by AI agents.",
-          "source_name": "Fast Company",
-          "source_url": "https://www.fastcompany.com/91659330/7-ways-ai-actually-changed-work-for-the-better-in-2026",
-          "published_at": "2026-12-24T11:00:00.000Z"
+          "source_url": "https://fortune.com/2026/12/25/ai-investing-apps-losses-coinbase-robinhood-ulys/",
+          "published_at": "2026-12-25T08:46:00.000Z"
         }
       ]
     }
@@ -120,7 +120,7 @@
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Axios",
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "Business News Daily",
