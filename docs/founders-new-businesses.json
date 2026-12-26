@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-25T22:49:44.583Z",
+  "updated_at": "2026-12-26T05:48:01.729Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
+          "summary": "In 2027, the entrepreneurs who pull ahead won't just delegate work to AI. They'll teach AI to delegate it.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included-2",
+          "published_at": "2026-12-26T03:00:00.000Z"
+        },
+        {
+          "headline": "Silicon Valley's 'Willy Wonka' Helps Tech Founders Escape AI Angst",
+          "summary": "Venture capitalist Mike Wang offers extreme and sometimes over-the-top antidotes to burnout and backlash.",
+          "source_name": "The Wall Street Journal",
+          "source_url": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=pls_whats_news_us_business_f",
+          "published_at": "2026-12-26T02:00:00.000Z"
+        },
+        {
           "headline": "The career rise of Jensen Huang, Nvidia's founder and embattled face of the AI boom",
           "summary": "Nvidia founder and former CEO Jensen Huang rose from a job at Denny's to becoming a face of the AI boom. Now, a scandal clouds it all.",
           "source_name": "Business Insider",
           "source_url": "https://www.businessinsider.com/jensen-huang",
           "published_at": "2026-12-25T11:03:01.000Z"
-        },
-        {
-          "headline": "They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.",
-          "summary": "Former Salesforce, Google, and Meta employees who built AI startups shared how they're trying to stand out and win paying customers.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
-          "published_at": "2026-12-25T10:52:01.000Z"
-        },
-        {
-          "headline": "If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ",
-          "summary": "Coinbase uses an SEC-registered adviser, Robinhood relies on a disclaimer, and startup Ulys calls it \"shared.\" An SEC staff carve-out excludes apps that give advice.",
-          "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/25/ai-investing-apps-losses-coinbase-robinhood-ulys/",
-          "published_at": "2026-12-25T08:46:00.000Z"
         }
       ]
     }
@@ -115,7 +115,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Fast Company",
@@ -135,7 +135,7 @@
     {
       "source": "The New York Times Small Business",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "The New York Times Business",
@@ -145,7 +145,7 @@
     {
       "source": "The Wall Street Journal",
       "ok": true,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "Bloomberg",
