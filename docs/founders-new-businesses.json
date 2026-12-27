@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-27T05:38:57.864Z",
+  "updated_at": "2026-12-27T13:09:08.220Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "All my employees talk to AI out loud. Our phone booths are always full.",
+          "summary": "Ludvig Swanström, cofounder of the startup Vesence, said employees don't want to type to communicate with AI. That means the office can get noisy.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/startup-needs-phone-booths-workers-talk-to-ai-2026-12",
+          "published_at": "2026-12-27T10:18:01.000Z"
+        },
+        {
+          "headline": "This 27-year-old Gen Z founder says AI companies are paying him up to $10,000 for handmade art, and they find him on LinkedIn",
+          "summary": "\"The most relatable thing they could do is hire a human,\" says Casey Rickey, who uses AI to sell handmade collages to AI companies.",
+          "source_name": "Fortune",
+          "source_url": "https://fortune.com/2026/12/27/gen-z-founder-casey-rickey-ai-companies-handmade-art-linkedin/",
+          "published_at": "2026-12-27T10:00:00.000Z"
+        },
+        {
           "headline": "The Infatuation founder has survived 3 innovation waves. Now he's working to make agents 'safe' for JPMorgan",
           "summary": "He runs the Chase app and its AI agent strategy, and hands his own errands to an agent. Moving money, he says, is \"a very, very, very different thing.\"",
           "source_name": "Fortune",
           "source_url": "https://fortune.com/2026/12/26/chris-stang-chase-infatuation-ai-agents-instinct-jpmorgan/",
           "published_at": "2026-12-26T12:30:00.000Z"
-        },
-        {
-          "headline": "How to Turn ChatGPT Into a 10-Person Growth Team for Your One-Person Business (Manager Included)",
-          "summary": "In 2027, the entrepreneurs who pull ahead won't just delegate work to AI. They'll teach AI to delegate it.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-10-person-growth-team-for-your-one-person-business-manager-included-2",
-          "published_at": "2026-12-26T03:00:00.000Z"
-        },
-        {
-          "headline": "Silicon Valley's 'Willy Wonka' Helps Tech Founders Escape AI Angst",
-          "summary": "Venture capitalist Mike Wang offers extreme and sometimes over-the-top antidotes to burnout and backlash.",
-          "source_name": "The Wall Street Journal",
-          "source_url": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=pls_whats_news_us_business_f",
-          "published_at": "2026-12-26T02:00:00.000Z"
         }
       ]
     }
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Business News Daily",
