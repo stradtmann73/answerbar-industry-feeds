@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-27T13:09:08.220Z",
+  "updated_at": "2026-12-27T22:12:32.331Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year",
+          "summary": "Michael Moritz said during an interview with Axel Springer CEO Mathias Döpfner that investors will be more discerning with their money in 2027.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
+          "published_at": "2026-12-27T19:30:52.000Z"
+        },
+        {
           "headline": "All my employees talk to AI out loud. Our phone booths are always full.",
           "summary": "Ludvig Swanström, cofounder of the startup Vesence, said employees don't want to type to communicate with AI. That means the office can get noisy.",
           "source_name": "Business Insider",
@@ -45,13 +52,6 @@
           "source_name": "Fortune",
           "source_url": "https://fortune.com/2026/12/27/gen-z-founder-casey-rickey-ai-companies-handmade-art-linkedin/",
           "published_at": "2026-12-27T10:00:00.000Z"
-        },
-        {
-          "headline": "The Infatuation founder has survived 3 innovation waves. Now he's working to make agents 'safe' for JPMorgan",
-          "summary": "He runs the Chase app and its AI agent strategy, and hands his own errands to an agent. Moving money, he says, is \"a very, very, very different thing.\"",
-          "source_name": "Fortune",
-          "source_url": "https://fortune.com/2026/12/26/chris-stang-chase-infatuation-ai-agents-instinct-jpmorgan/",
-          "published_at": "2026-12-26T12:30:00.000Z"
         }
       ]
     }
@@ -110,12 +110,12 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fast Company",
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Business News Daily",
