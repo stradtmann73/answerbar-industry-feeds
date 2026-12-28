@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-28T06:18:16.892Z",
+  "updated_at": "2026-12-28T22:23:22.310Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "How RIAs drove organic growth in 2026, and how they can next year",
-          "summary": "New clients and new assets are increasingly central to firms' intrinsic value, even as they become harder to secure. AI, short video, teams and marketing can all help achieve organic growth at no great cost.",
-          "source_name": "Financial Planning",
-          "source_url": "https://www.financial-planning.com/news/how-rias-drove-organic-growth-in-2026-and-how-they-can-next-year",
-          "published_at": "2026-12-23T21:00:00.000Z"
+          "headline": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
+          "summary": "Indian banks and financial firms are seeking to enhance cyber insurance coverage against potential losses as a global wave of hacks increases the risk of disruption and data leaks, according to people familiar with the...",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/28/897184.htm",
+          "published_at": "2026-12-28T16:07:40.000Z"
         },
         {
-          "headline": "AI Power Boom Fuels Eminent-Domain Battles as Utilities Target Private Land",
-          "summary": "Randy and Becky Hood once dreamed of living out retirement in a log cabin on their north Louisiana farm surrounded by oaks and rolling hills.",
+          "headline": "OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding",
+          "summary": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model's...",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/southcentral/2026/12/23/897014.htm",
-          "published_at": "2026-12-23T17:00:47.000Z"
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/28/897092.htm",
+          "published_at": "2026-12-28T15:38:31.000Z"
         },
         {
-          "headline": "Young People Fear AI Is Taking Their Jobs. Mounting Evidence Suggests They're Right.",
-          "summary": "For three decades, an IT job provided a path to a better life in India. Over the years, millions of graduates, mostly studying engineering or computer sciences, landed junior tech jobs that paved the way to well-paid...",
+          "headline": "As AI Raises Cyber Risks for Financial Firms, What Does It Mean for Consumers?",
+          "summary": "As AI makes it easier for hackers to identify vulnerabilities and carry out attacks, financial firms are facing mounting pressure to protect their customers in what industry insiders describe as a near-continuous...",
           "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/international/2026/12/23/896821.htm",
-          "published_at": "2026-12-23T06:05:51.000Z"
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
+          "published_at": "2026-12-28T13:17:57.000Z"
         }
       ]
     }
@@ -70,7 +70,7 @@
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Kitces (Nerd's Eye View)",

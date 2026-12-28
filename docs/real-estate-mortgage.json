@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-28T06:18:16.892Z",
+  "updated_at": "2026-12-28T22:23:22.310Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "How AI Can Enhance Value and Increase NOI for Property Managers",
-          "summary": "AppFolio, the agentic-AI-driven Real Estate Performance Management Platform, drives outcomes for property managers, helping them achieve their big-picture goals.",
-          "source_name": "Commercial Observer",
-          "source_url": "https://commercialobserver.com/2026/12/how-ai-can-enhance-value-and-increase-noi-for-property-managers/",
-          "published_at": "2026-12-28T05:00:32.000Z"
-        },
-        {
-          "headline": "Ryan Serhant says an AI bubble is forming, and housing is stuck",
-          "summary": "SERHANT. reports 93.8% annual volume growth in 2026, while Serhant flags $500B in AI debt issuance and rates above 7%",
+          "headline": "Private builders deploy AI to compete with national homebuilders",
+          "summary": "Alex Akel is using AI to connect marketing, inventory, pricing, and follow-up to scale without adding overhead",
           "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/ai-driven-recession-serhant-14b/",
-          "published_at": "2026-12-23T19:31:24.000Z"
+          "source_url": "https://www.housingwire.com/articles/homebuilder-ai-scale-gap/",
+          "published_at": "2026-12-28T20:12:49.000Z"
         },
         {
-          "headline": "ERA's Frank Malpica: AI alone isn't a strategy in 2027",
-          "summary": "Frank Malpica said AI in itself isn't a strategy, a smart integration and adoption strategy are what's needed to get the highest ROI for your agents.",
+          "headline": "Homebuilding's customer value gap and what AI is changing",
+          "summary": "Lifestyle Home Builders is testing an AI agent called Tony to speed estimating, manage workflow, and reinforce core values",
+          "source_name": "HousingWire",
+          "source_url": "https://www.housingwire.com/articles/ai-homebuilding-value-gap/",
+          "published_at": "2026-12-28T15:12:00.000Z"
+        },
+        {
+          "headline": "You tiptoed into ChatGPT. Now kick your marketing up a notch",
+          "summary": "Stop sounding like every other agent. Use ChatGPT custom marketing to create materials that actually sound like you, and look like you too.",
           "source_name": "Inman",
-          "source_url": "https://www.inman.com/2026/12/23/eras-frank-malpica-ai-alone-isnt-a-strategy-in-2027/",
-          "published_at": "2026-12-23T18:45:55.000Z"
+          "source_url": "https://www.inman.com/2026/12/28/chatgpt-custom-marketing/",
+          "published_at": "2026-12-28T09:00:29.000Z"
         }
       ]
     }
@@ -50,7 +50,7 @@
     {
       "source": "HousingWire",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "RISMedia",
