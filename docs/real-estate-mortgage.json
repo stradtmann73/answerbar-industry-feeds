@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-24T22:49:48.229Z",
+  "updated_at": "2026-12-28T06:18:16.892Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "How AI Can Enhance Value and Increase NOI for Property Managers",
+          "summary": "AppFolio, the agentic-AI-driven Real Estate Performance Management Platform, drives outcomes for property managers, helping them achieve their big-picture goals.",
+          "source_name": "Commercial Observer",
+          "source_url": "https://commercialobserver.com/2026/12/how-ai-can-enhance-value-and-increase-noi-for-property-managers/",
+          "published_at": "2026-12-28T05:00:32.000Z"
+        },
+        {
           "headline": "Ryan Serhant says an AI bubble is forming, and housing is stuck",
           "summary": "SERHANT. reports 93.8% annual volume growth in 2026, while Serhant flags $500B in AI debt issuance and rates above 7%",
           "source_name": "HousingWire",
@@ -30,13 +37,6 @@
           "source_name": "Inman",
           "source_url": "https://www.inman.com/2026/12/23/eras-frank-malpica-ai-alone-isnt-a-strategy-in-2027/",
           "published_at": "2026-12-23T18:45:55.000Z"
-        },
-        {
-          "headline": "AI dominated real estate in 2026. In 2027, expect more caution",
-          "summary": "Real estate's AI hype peaked in 2026. Here's why the industry is entering a more mature, cautious phase heading into 2027.",
-          "source_name": "Inman",
-          "source_url": "https://www.inman.com/2026/12/23/ai-in-real-estate-2026/",
-          "published_at": "2026-12-23T10:00:41.000Z"
         }
       ]
     }
@@ -75,7 +75,7 @@
     {
       "source": "Commercial Observer",
       "ok": true,
-      "kept": 0
+      "kept": 1
     }
   ],
   "market_data": [
