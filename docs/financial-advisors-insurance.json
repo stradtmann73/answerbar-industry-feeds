@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-29T07:00:04.399Z",
+  "updated_at": "2026-12-29T19:54:53.774Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Global Finance Industry Grapples With Surge in Cyberattacks",
+          "summary": "Financial firms worldwide are facing a wave of cyberattacks, as advanced AI tools make it easier for hackers to identify software vulnerabilities, accelerate attacks and target a broader range of companies.",
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/29/342053.htm",
+          "published_at": "2026-12-29T16:41:31.000Z"
+        },
+        {
+          "headline": "UK Jobs Are Being Devoured by AI's Advance, Recruiter Warns",
+          "summary": "British jobs are being \"devoured\" by the rise in artificial intelligence as the emerging technology continues to have a huge impact on the labor market, one of the UK's top recruiters said.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/29/897281.htm",
+          "published_at": "2026-12-29T13:15:31.000Z"
+        },
+        {
           "headline": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats",
           "summary": "Banks are battling a surge in cyberattacks, pushing some executives to redirect their tech spending and resources to focus on protecting their firms.",
           "source_name": "Insurance Journal",
           "source_url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
           "published_at": "2026-12-29T06:10:14.000Z"
-        },
-        {
-          "headline": "Former OpenAI, Anthropic Researchers Detail Effort to Lower Safety Standards, Court Documents Show",
-          "summary": "For years AI researchers have warned the public about the risks of reckless AI development, increasingly in apocalyptic terms. But they have, until recently, offered few specifics about how major AI companies operate.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm",
-          "published_at": "2026-12-29T06:00:19.000Z"
-        },
-        {
-          "headline": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
-          "summary": "Indian banks and financial firms are seeking to enhance cyber insurance coverage against potential losses as a global wave of hacks increases the risk of disruption and data leaks, according to people familiar with the...",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/29/342028.htm",
-          "published_at": "2026-12-29T06:00:05.000Z"
         }
       ]
     }
@@ -50,12 +50,12 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "InsuranceNewsNet",

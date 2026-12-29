@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-29T07:00:04.399Z",
+  "updated_at": "2026-12-29T19:54:53.774Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Oracle's Larry Ellison and LVMH tycoon Bernard Arnault are among 2026's biggest billionaire losers, shedding a combined $169 billion in wealth",
+          "summary": "Concerns over AI spending and a luxury-market slump have taken a multibillion-dollar toll on the founders, while Elon Musk and Jeff Bezos watched their fortunes climb.",
+          "source_name": "Fortune",
+          "source_url": "https://fortune.com/article/oracles-larry-ellison-lvmh-tycoon-bernard-arnault-2026-biggest-billionaire-losers-shedding-combined-169-billion-in-wealth/",
+          "published_at": "2026-12-29T16:50:10.000Z"
+        },
+        {
+          "headline": "AI is creating a new generation of would-be philanthropists. Here's how they can make the biggest impact",
+          "summary": "This fall's wave of AI IPOs is creating a new generation of philanthropists among technology founders and employees, with tens of billions of dollars in wealth poised to reshape the future of giving.",
+          "source_name": "Fast Company",
+          "source_url": "https://www.fastcompany.com/91662425/ai-is-creating-a-new-generation-of-would-be-philanthropists-heres-how-they-can-make-the-biggest-impact-ai-technology-philanthropy",
+          "published_at": "2026-12-29T14:47:15.000Z"
+        },
+        {
           "headline": "The 4-Part Scorecard Every Leader Should Use Before Investing in AI",
           "summary": "A former AWS GM explains how to tell which AI investments deserve funding.",
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/building-a-business/the-4-part-scorecard-every-leader-should-use-before-investing-in-ai",
           "published_at": "2026-12-28T21:30:00.000Z"
-        },
-        {
-          "headline": "10 Ways to Be More Successful in Your Personal and Professional Life in 2027",
-          "summary": "​From better sleep to AI-run sales, here are 10 data-backed ideas I'm using in 2027 to grow my business and my life.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/entrepreneurs/10-ways-to-be-more-successful-in-your-personal-and-professional-life-in-2027",
-          "published_at": "2026-12-28T19:00:00.000Z"
-        },
-        {
-          "headline": "Half of Americans Use AI Chatbots, But Few Know How They Actually Work. Here's What You Need to Know.",
-          "summary": "When it comes to AI, it pays to know what's happening under the surface, even a little. Here's where I would start.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/half-of-americans-use-ai-chatbots-but-few-know-how-they-actually-work-heres-what-you-need-to-know",
-          "published_at": "2026-12-28T13:30:00.000Z"
         }
       ]
     }
@@ -110,7 +110,7 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Entrepreneur",
@@ -120,7 +120,7 @@
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Axios",

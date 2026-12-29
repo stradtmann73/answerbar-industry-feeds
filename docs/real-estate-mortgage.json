@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-28T22:23:22.310Z",
+  "updated_at": "2026-12-29T19:54:53.774Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Private builders deploy AI to compete with national homebuilders",
-          "summary": "Alex Akel is using AI to connect marketing, inventory, pricing, and follow-up to scale without adding overhead",
+          "headline": "He asked to learn building inside-out; now he's built an AI platform",
+          "summary": "Brown Haven Homes president Bogdan Constantin says Oasis is helping lift gross margin from 29% in 2026 to 36.7% by yearend",
           "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/homebuilder-ai-scale-gap/",
-          "published_at": "2026-12-28T20:12:49.000Z"
+          "source_url": "https://www.housingwire.com/articles/ai-platform-builder-margins/",
+          "published_at": "2026-12-29T19:36:51.000Z"
         },
         {
-          "headline": "Homebuilding's customer value gap and what AI is changing",
-          "summary": "Lifestyle Home Builders is testing an AI agent called Tony to speed estimating, manage workflow, and reinforce core values",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/ai-homebuilding-value-gap/",
-          "published_at": "2026-12-28T15:12:00.000Z"
+          "headline": "What Does ChatGPT Do When Asked to Name the Best Realtor in a Region?",
+          "summary": "At Homiere, many of our customers who are real estate agents ask us the same question: How exactly do AI platforms like ChatGPT decide who to name when someone asks for the best Realtor in an area? The reasons for...",
+          "source_name": "RISMedia",
+          "source_url": "https://www.rismedia.com/2026/12/29/what-does-chatgpt-do-when-asked-to-name-the-best-realtor-in-a-region/",
+          "published_at": "2026-12-29T16:18:01.000Z"
         },
         {
-          "headline": "You tiptoed into ChatGPT. Now kick your marketing up a notch",
-          "summary": "Stop sounding like every other agent. Use ChatGPT custom marketing to create materials that actually sound like you, and look like you too.",
-          "source_name": "Inman",
-          "source_url": "https://www.inman.com/2026/12/28/chatgpt-custom-marketing/",
-          "published_at": "2026-12-28T09:00:29.000Z"
+          "headline": "For Real Estate Tech in 2027, AI and Robotics Are All Anyone Can Talk About",
+          "summary": "By this time, you know the drill: Artificial intelligence and robotics are the present and foreseeable future of real estate technology.",
+          "source_name": "Commercial Observer",
+          "source_url": "https://commercialobserver.com/2026/12/real-estate-tech-2027-ai-robotics-forecast/",
+          "published_at": "2026-12-29T14:00:03.000Z"
         }
       ]
     }
@@ -45,17 +45,17 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "HousingWire",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "RISMedia",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Mortgage News Daily",
