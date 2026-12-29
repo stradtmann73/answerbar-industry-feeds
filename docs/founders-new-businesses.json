@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-28T22:23:22.310Z",
+  "updated_at": "2026-12-29T07:00:04.399Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "The 4-Part Scorecard Every Leader Should Use Before Investing in AI",
+          "summary": "A former AWS GM explains how to tell which AI investments deserve funding.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/the-4-part-scorecard-every-leader-should-use-before-investing-in-ai",
+          "published_at": "2026-12-28T21:30:00.000Z"
+        },
+        {
           "headline": "10 Ways to Be More Successful in Your Personal and Professional Life in 2027",
           "summary": "​From better sleep to AI-run sales, here are 10 data-backed ideas I'm using in 2027 to grow my business and my life.",
           "source_name": "Entrepreneur",
@@ -45,13 +52,6 @@
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/business-news/half-of-americans-use-ai-chatbots-but-few-know-how-they-actually-work-heres-what-you-need-to-know",
           "published_at": "2026-12-28T13:30:00.000Z"
-        },
-        {
-          "headline": "Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next year",
-          "summary": "Michael Moritz said during an interview with Axel Springer CEO Mathias Döpfner that investors will be more discerning with their money in 2027.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/michael-moritz-ai-startups-funding-freeze-2027-2026-12",
-          "published_at": "2026-12-27T19:30:52.000Z"
         }
       ]
     }
@@ -115,7 +115,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "Fast Company",
@@ -145,7 +145,7 @@
     {
       "source": "The Wall Street Journal",
       "ok": true,
-      "kept": 4
+      "kept": 3
     },
     {
       "source": "Bloomberg",

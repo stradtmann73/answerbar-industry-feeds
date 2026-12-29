@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-28T22:23:22.310Z",
+  "updated_at": "2026-12-29T07:00:04.399Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats",
+          "summary": "Banks are battling a surge in cyberattacks, pushing some executives to redirect their tech spending and resources to focus on protecting their firms.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
+          "published_at": "2026-12-29T06:10:14.000Z"
+        },
+        {
+          "headline": "Former OpenAI, Anthropic Researchers Detail Effort to Lower Safety Standards, Court Documents Show",
+          "summary": "For years AI researchers have warned the public about the risks of reckless AI development, increasingly in apocalyptic terms. But they have, until recently, offered few specifics about how major AI companies operate.",
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm",
+          "published_at": "2026-12-29T06:00:19.000Z"
+        },
+        {
           "headline": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
           "summary": "Indian banks and financial firms are seeking to enhance cyber insurance coverage against potential losses as a global wave of hacks increases the risk of disruption and data leaks, according to people familiar with the...",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/international/2026/12/28/897184.htm",
-          "published_at": "2026-12-28T16:07:40.000Z"
-        },
-        {
-          "headline": "OpenAI to Resume Internal Use of AI Model With Agents That Planned Wedding",
-          "summary": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world for a group wedding after employee instructions contributed to the model's...",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/28/897092.htm",
-          "published_at": "2026-12-28T15:38:31.000Z"
-        },
-        {
-          "headline": "As AI Raises Cyber Risks for Financial Firms, What Does It Mean for Consumers?",
-          "summary": "As AI makes it easier for hackers to identify vulnerabilities and carry out attacks, financial firms are facing mounting pressure to protect their customers in what industry insiders describe as a near-continuous...",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/28/897150.htm",
-          "published_at": "2026-12-28T13:17:57.000Z"
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/29/342028.htm",
+          "published_at": "2026-12-29T06:00:05.000Z"
         }
       ]
     }
@@ -50,12 +50,12 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "InsuranceNewsNet",
