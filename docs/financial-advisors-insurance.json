@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-30T14:19:02.634Z",
+  "updated_at": "2026-12-30T23:35:45.942Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -55,7 +55,7 @@
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "InsuranceNewsNet",

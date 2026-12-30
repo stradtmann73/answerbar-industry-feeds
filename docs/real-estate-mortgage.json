@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-30T14:19:02.634Z",
+  "updated_at": "2026-12-30T23:35:45.942Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -25,18 +25,18 @@
           "published_at": "2026-12-30T14:00:00.000Z"
         },
         {
-          "headline": "Fannie's Jan. 18 AI deadline isn't about models. It's about who is allowed to act.",
-          "summary": "New rules add 36-hour incident notice, insurance and annual officer attestation for AI-enabled actions",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
-          "published_at": "2026-12-30T08:00:00.000Z"
+          "headline": "Lindsey Tronolone: ChatGPT started recommending me because of my YouTube transcripts",
+          "summary": "The Jupiter, Florida, agent, who speaks at Inman Connect New York 2027, says consistency, longer videos and insider neighborhood knowledge turn YouTube viewers into clients.",
+          "source_name": "Inman",
+          "source_url": "https://www.inman.com/2026/12/30/lindsey-tronolone-real-estate-youtube-channel-inman-connect-new-york/",
+          "published_at": "2026-12-30T10:00:28.000Z"
         },
         {
-          "headline": "Who's the real estate brokerage boss: You or your AI?",
-          "summary": "The column flags listing photo edits, fair housing exposure, and data access controls as near-term issues for brokerages",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
-          "published_at": "2026-12-29T20:27:43.000Z"
+          "headline": "Your 2027 lead-gen stack starts with Google, then paid ads",
+          "summary": "Before you spend on ads, build your Google Business Profile for real estate. Seven steps to turn a search into a call, from reviews to AI search.",
+          "source_name": "Inman",
+          "source_url": "https://www.inman.com/2026/12/30/google-business-profile-for-real-estate/",
+          "published_at": "2026-12-30T09:00:23.000Z"
         }
       ]
     }
@@ -45,17 +45,17 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "HousingWire",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "RISMedia",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Mortgage News Daily",
@@ -75,7 +75,7 @@
     {
       "source": "Commercial Observer",
       "ok": true,
-      "kept": 1
+      "kept": 0
     }
   ],
   "market_data": [
