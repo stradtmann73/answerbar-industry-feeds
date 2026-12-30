@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-29T19:54:53.774Z",
+  "updated_at": "2026-12-30T06:14:38.953Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Who's the real estate brokerage boss: You or your AI?",
+          "summary": "The column flags listing photo edits, fair housing exposure, and data access controls as near-term issues for brokerages",
+          "source_name": "HousingWire",
+          "source_url": "https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
+          "published_at": "2026-12-29T20:27:43.000Z"
+        },
+        {
           "headline": "He asked to learn building inside-out; now he's built an AI platform",
           "summary": "Brown Haven Homes president Bogdan Constantin says Oasis is helping lift gross margin from 29% in 2026 to 36.7% by yearend",
           "source_name": "HousingWire",
@@ -30,13 +37,6 @@
           "source_name": "RISMedia",
           "source_url": "https://www.rismedia.com/2026/12/29/what-does-chatgpt-do-when-asked-to-name-the-best-realtor-in-a-region/",
           "published_at": "2026-12-29T16:18:01.000Z"
-        },
-        {
-          "headline": "For Real Estate Tech in 2027, AI and Robotics Are All Anyone Can Talk About",
-          "summary": "By this time, you know the drill: Artificial intelligence and robotics are the present and foreseeable future of real estate technology.",
-          "source_name": "Commercial Observer",
-          "source_url": "https://commercialobserver.com/2026/12/real-estate-tech-2027-ai-robotics-forecast/",
-          "published_at": "2026-12-29T14:00:03.000Z"
         }
       ]
     }
@@ -50,7 +50,7 @@
     {
       "source": "HousingWire",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "RISMedia",

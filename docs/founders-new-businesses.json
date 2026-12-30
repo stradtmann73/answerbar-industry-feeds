@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-29T19:54:53.774Z",
+  "updated_at": "2026-12-30T06:14:38.953Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+          "summary": "Leaked audio captures Meta chief AI officer Alexandr Wang telling founders AI will be better at making money than humans, prompting his apology on X.",
+          "source_name": "Fox Business",
+          "source_url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+          "published_at": "2026-12-30T01:57:25.000Z"
+        },
+        {
           "headline": "Oracle's Larry Ellison and LVMH tycoon Bernard Arnault are among 2026's biggest billionaire losers, shedding a combined $169 billion in wealth",
           "summary": "Concerns over AI spending and a luxury-market slump have taken a multibillion-dollar toll on the founders, while Elon Musk and Jeff Bezos watched their fortunes climb.",
           "source_name": "Fortune",
@@ -40,18 +47,11 @@
           "published_at": "2026-12-29T16:50:10.000Z"
         },
         {
-          "headline": "AI is creating a new generation of would-be philanthropists. Here's how they can make the biggest impact",
-          "summary": "This fall's wave of AI IPOs is creating a new generation of philanthropists among technology founders and employees, with tens of billions of dollars in wealth poised to reshape the future of giving.",
-          "source_name": "Fast Company",
-          "source_url": "https://www.fastcompany.com/91662425/ai-is-creating-a-new-generation-of-would-be-philanthropists-heres-how-they-can-make-the-biggest-impact-ai-technology-philanthropy",
-          "published_at": "2026-12-29T14:47:15.000Z"
-        },
-        {
-          "headline": "The 4-Part Scorecard Every Leader Should Use Before Investing in AI",
-          "summary": "A former AWS GM explains how to tell which AI investments deserve funding.",
+          "headline": "People Are Using AI Agents to Deal With Customer Service. Companies Are Scrambling to Keep Up.",
+          "summary": "Nightmare bots screw up basic security questions, rarely admit what they are and never get tired of waiting.",
           "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/building-a-business/the-4-part-scorecard-every-leader-should-use-before-investing-in-ai",
-          "published_at": "2026-12-28T21:30:00.000Z"
+          "source_url": "https://www.entrepreneur.com/business-news/people-are-using-ai-agents-to-deal-with-customer-service-companies-are-scrambling-to-keep-up",
+          "published_at": "2026-12-29T16:34:00.000Z"
         }
       ]
     }
@@ -115,7 +115,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fast Company",
@@ -185,7 +185,7 @@
     {
       "source": "Fox Business",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "MarketWatch",

@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-29T19:54:53.774Z",
+  "updated_at": "2026-12-30T06:14:38.953Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Google System Breached by Hacker Who Stole Gemini AI Code",
+          "summary": "Alphabet Inc.'s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking one of the first known successful cyberattacks of...",
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/30/342058.htm",
+          "published_at": "2026-12-30T06:00:55.000Z"
+        },
+        {
+          "headline": "What Won't Happen in 2027, It's Not All About AI",
+          "summary": "AI takes over everything up to and including knitting ugly Christmas sweaters, a shot to simulate exercise is found to pair with Ozempic, hackers wreak havoc on a whole new area of life none of us have thought could be …",
+          "source_name": "Claims Journal",
+          "source_url": "https://www.claimsjournal.com/news/national/2026/12/30/342065.htm",
+          "published_at": "2026-12-30T06:00:27.000Z"
+        },
+        {
           "headline": "Global Finance Industry Grapples With Surge in Cyberattacks",
           "summary": "Financial firms worldwide are facing a wave of cyberattacks, as advanced AI tools make it easier for hackers to identify software vulnerabilities, accelerate attacks and target a broader range of companies.",
           "source_name": "Claims Journal",
           "source_url": "https://www.claimsjournal.com/news/national/2026/12/29/342053.htm",
           "published_at": "2026-12-29T16:41:31.000Z"
-        },
-        {
-          "headline": "UK Jobs Are Being Devoured by AI's Advance, Recruiter Warns",
-          "summary": "British jobs are being \"devoured\" by the rise in artificial intelligence as the emerging technology continues to have a huge impact on the labor market, one of the UK's top recruiters said.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/international/2026/12/29/897281.htm",
-          "published_at": "2026-12-29T13:15:31.000Z"
-        },
-        {
-          "headline": "Global Banks Focusing Tech Resources on Cyber Defenses as AI Fuels Hacking Threats",
-          "summary": "Banks are battling a surge in cyberattacks, pushing some executives to redirect their tech spending and resources to focus on protecting their firms.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/international/2026/12/29/897224.htm",
-          "published_at": "2026-12-29T06:10:14.000Z"
         }
       ]
     }
@@ -55,7 +55,7 @@
     {
       "source": "Claims Journal",
       "ok": true,
-      "kept": 3
+      "kept": 5
     },
     {
       "source": "InsuranceNewsNet",
@@ -70,7 +70,7 @@
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Kitces (Nerd's Eye View)",

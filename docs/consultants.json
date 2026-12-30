@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2026-12-29T19:54:53.774Z",
+  "updated_at": "2026-12-30T06:14:38.953Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -102,7 +102,7 @@
     {
       "source": "NPR",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "MIT Sloan Management Review",
