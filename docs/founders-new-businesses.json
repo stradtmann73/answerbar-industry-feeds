@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-30T06:14:38.953Z",
+  "updated_at": "2026-12-30T14:19:02.634Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,25 +33,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "Travel Agents Were Supposed to Disappear. This $1 Billion Startup Is Betting on Their Success",
+          "summary": "Fora Travel is using AI to help a new generation of entrepreneurs build their businesses. Here's how.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/liyana-illyas/travel-agents-were-supposed-to-disappear-this-1-billion-startup-is-betting-on-their-success/91451128",
+          "published_at": "2026-12-30T13:00:00.000Z"
+        },
+        {
+          "headline": "The Next Test for AI Startups Isn't Better Technology. It's Proving 1 Number",
+          "summary": "AI spending is under an ROI microscope as companies head into 2027.",
+          "source_name": "Inc.",
+          "source_url": "https://www.inc.com/ray-fernandez/ai-investment-startup-founders-technology/91460329",
+          "published_at": "2026-12-30T11:00:00.000Z"
+        },
+        {
           "headline": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
           "summary": "Leaked audio captures Meta chief AI officer Alexandr Wang telling founders AI will be better at making money than humans, prompting his apology on X.",
           "source_name": "Fox Business",
           "source_url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
           "published_at": "2026-12-30T01:57:25.000Z"
-        },
-        {
-          "headline": "Oracle's Larry Ellison and LVMH tycoon Bernard Arnault are among 2026's biggest billionaire losers, shedding a combined $169 billion in wealth",
-          "summary": "Concerns over AI spending and a luxury-market slump have taken a multibillion-dollar toll on the founders, while Elon Musk and Jeff Bezos watched their fortunes climb.",
-          "source_name": "Fortune",
-          "source_url": "https://fortune.com/article/oracles-larry-ellison-lvmh-tycoon-bernard-arnault-2026-biggest-billionaire-losers-shedding-combined-169-billion-in-wealth/",
-          "published_at": "2026-12-29T16:50:10.000Z"
-        },
-        {
-          "headline": "People Are Using AI Agents to Deal With Customer Service. Companies Are Scrambling to Keep Up.",
-          "summary": "Nightmare bots screw up basic security questions, rarely admit what they are and never get tired of waiting.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/people-are-using-ai-agents-to-deal-with-customer-service-companies-are-scrambling-to-keep-up",
-          "published_at": "2026-12-29T16:34:00.000Z"
         }
       ]
     }
@@ -105,12 +105,12 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 0
+      "kept": 2
     },
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
@@ -120,7 +120,7 @@
     {
       "source": "Fast Company",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Axios",
@@ -145,7 +145,7 @@
     {
       "source": "The Wall Street Journal",
       "ok": true,
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "Bloomberg",

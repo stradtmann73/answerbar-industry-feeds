@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-30T06:14:38.953Z",
+  "updated_at": "2026-12-30T14:19:02.634Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
+          "headline": "bevri.ai launches AI-enabled loan origination system",
+          "summary": "Platform has been in 'soft launch' mode since August, with 4,000 loan officers actively using it",
+          "source_name": "HousingWire",
+          "source_url": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
+          "published_at": "2026-12-30T14:00:00.000Z"
+        },
+        {
+          "headline": "Fannie's Jan. 18 AI deadline isn't about models. It's about who is allowed to act.",
+          "summary": "New rules add 36-hour incident notice, insurance and annual officer attestation for AI-enabled actions",
+          "source_name": "HousingWire",
+          "source_url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
+          "published_at": "2026-12-30T08:00:00.000Z"
+        },
+        {
           "headline": "Who's the real estate brokerage boss: You or your AI?",
           "summary": "The column flags listing photo edits, fair housing exposure, and data access controls as near-term issues for brokerages",
           "source_name": "HousingWire",
           "source_url": "https://www.housingwire.com/articles/real-estate-ai-marketing-risk-governance/",
           "published_at": "2026-12-29T20:27:43.000Z"
-        },
-        {
-          "headline": "He asked to learn building inside-out; now he's built an AI platform",
-          "summary": "Brown Haven Homes president Bogdan Constantin says Oasis is helping lift gross margin from 29% in 2026 to 36.7% by yearend",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/ai-platform-builder-margins/",
-          "published_at": "2026-12-29T19:36:51.000Z"
-        },
-        {
-          "headline": "What Does ChatGPT Do When Asked to Name the Best Realtor in a Region?",
-          "summary": "At Homiere, many of our customers who are real estate agents ask us the same question: How exactly do AI platforms like ChatGPT decide who to name when someone asks for the best Realtor in an area? The reasons for...",
-          "source_name": "RISMedia",
-          "source_url": "https://www.rismedia.com/2026/12/29/what-does-chatgpt-do-when-asked-to-name-the-best-realtor-in-a-region/",
-          "published_at": "2026-12-29T16:18:01.000Z"
         }
       ]
     }
@@ -50,7 +50,7 @@
     {
       "source": "HousingWire",
       "ok": true,
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "RISMedia",

@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-30T06:14:38.953Z",
+  "updated_at": "2026-12-30T14:19:02.634Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Google System Breached by Hacker Who Stole Gemini AI Code",
-          "summary": "Alphabet Inc.'s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking one of the first known successful cyberattacks of...",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/30/342058.htm",
-          "published_at": "2026-12-30T06:00:55.000Z"
+          "headline": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts",
+          "summary": "A cyberattack that allowed a hacker to steal the code behind some of Google's most advanced AI models is alarming the security world, with some industry executives warning that the theft may lead to more hacks.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/30/897497.htm",
+          "published_at": "2026-12-30T12:35:52.000Z"
         },
         {
-          "headline": "What Won't Happen in 2027, It's Not All About AI",
-          "summary": "AI takes over everything up to and including knitting ugly Christmas sweaters, a shot to simulate exercise is found to pair with Ozempic, hackers wreak havoc on a whole new area of life none of us have thought could be …",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/30/342065.htm",
-          "published_at": "2026-12-30T06:00:27.000Z"
+          "headline": "Singapore Reels From Cyberattacks as AI Raises the Threat Level",
+          "summary": "Singapore is reeling from a wave of cyberattacks that have compromised the personal data of millions of people, exposing vulnerabilities in one of the world's most digitally advanced economies and intensifying pressure...",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/30/897431.htm",
+          "published_at": "2026-12-30T09:48:59.000Z"
         },
         {
-          "headline": "Global Finance Industry Grapples With Surge in Cyberattacks",
-          "summary": "Financial firms worldwide are facing a wave of cyberattacks, as advanced AI tools make it easier for hackers to identify software vulnerabilities, accelerate attacks and target a broader range of companies.",
-          "source_name": "Claims Journal",
-          "source_url": "https://www.claimsjournal.com/news/national/2026/12/29/342053.htm",
-          "published_at": "2026-12-29T16:41:31.000Z"
+          "headline": "Top International Stories of 2026: US-Iran War, Zurich-Beazley Merger, AI",
+          "summary": "The top international stories during 2026 covered a range of topics, including (predictably) the insurance ramifications of the US-Iran war as well as the details of Zurich's acquisition of Beazley, the payouts to...",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/international/2026/12/30/897414.htm",
+          "published_at": "2026-12-30T07:13:21.000Z"
         }
       ]
     }
@@ -50,7 +50,7 @@
     {
       "source": "Insurance Journal",
       "ok": true,
-      "kept": 3
+      "kept": 5
     },
     {
       "source": "Claims Journal",
