@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-31T14:28:58.517Z",
+  "updated_at": "2026-12-31T23:31:57.338Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "FAA Inks Deal for Stake in AI Technology Contractor",
+          "summary": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
+          "source_name": "The Wall Street Journal",
+          "source_url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
+          "published_at": "2026-12-31T19:00:00.000Z"
+        },
+        {
           "headline": "Meta's 29-Year-Old AI Chief Told a Room Full of Founders They'll Soon Be Obsolete: 'Humans Are So Stupid.'",
           "summary": "Leaked audio from a private retreat clashes with Mark Zuckerberg's public promise that AI will empower workers.",
           "source_name": "Entrepreneur",
@@ -45,13 +52,6 @@
           "source_name": "Inc.",
           "source_url": "https://www.inc.com/liyana-illyas/travel-agents-were-supposed-to-disappear-this-1-billion-startup-is-betting-on-their-success/91451128",
           "published_at": "2026-12-30T13:00:00.000Z"
-        },
-        {
-          "headline": "The Next Test for AI Startups Isn't Better Technology. It's Proving 1 Number",
-          "summary": "AI spending is under an ROI microscope as companies head into 2027.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/ray-fernandez/ai-investment-startup-founders-technology/91460329",
-          "published_at": "2026-12-30T11:00:00.000Z"
         }
       ]
     }
@@ -115,7 +115,7 @@
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Fast Company",
@@ -145,7 +145,7 @@
     {
       "source": "The Wall Street Journal",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Bloomberg",

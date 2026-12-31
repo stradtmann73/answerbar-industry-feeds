@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-31T14:28:58.517Z",
+  "updated_at": "2026-12-31T23:31:57.338Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,25 +18,25 @@
       "label": "News",
       "items": [
         {
-          "headline": "Why mortgage AI needs a better way to check its work",
-          "summary": "The column points to machine-checked math and argues mortgages need fast, unambiguous feedback loops",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/mortgage-ai-work-validation/",
-          "published_at": "2026-12-31T08:00:00.000Z"
+          "headline": "How Repeatable Is ChatGPT's List of the Best Local Businesses, and How Well Can a Script Stand in for It?",
+          "summary": "Many tools that monitor AI answers, and a large amount of research on them, use a script to call the vendor's programming interface (the API) in an attempt to replicate answers that chat platforms like ChatGPT and...",
+          "source_name": "RISMedia",
+          "source_url": "https://www.rismedia.com/2026/12/31/how-repeatable-chatgpts-list-local-business-how-well-script-stand-in/",
+          "published_at": "2026-12-31T16:42:10.000Z"
         },
         {
-          "headline": "bevri.ai launches AI-enabled loan origination system",
-          "summary": "Platform has been in 'soft launch' mode since August, with 4,000 loan officers actively using it",
-          "source_name": "HousingWire",
-          "source_url": "https://www.housingwire.com/articles/bevri-ai-los-launch/",
-          "published_at": "2026-12-30T14:00:00.000Z"
-        },
-        {
-          "headline": "Lindsey Tronolone: ChatGPT started recommending me because of my YouTube transcripts",
-          "summary": "The Jupiter, Florida, agent, who speaks at Inman Connect New York 2027, says consistency, longer videos and insider neighborhood knowledge turn YouTube viewers into clients.",
+          "headline": "Google isn't penalizing AI content. It's penalizing lazy content",
+          "summary": "Five spam updates in 2026 have agents blaming AI. Here are the seven shortcuts Google is actually punishing, and how to use AI without landing on the list.",
           "source_name": "Inman",
-          "source_url": "https://www.inman.com/2026/12/30/lindsey-tronolone-real-estate-youtube-channel-inman-connect-new-york/",
-          "published_at": "2026-12-30T10:00:28.000Z"
+          "source_url": "https://www.inman.com/2026/12/31/google-spam-update-2026/",
+          "published_at": "2026-12-31T09:30:29.000Z"
+        },
+        {
+          "headline": "5 predictions for winning leads when AI gets there first",
+          "summary": "AI is changing the listing appointment. Here's how to get leads in 2027 by leaning on referrals, in-person events and a detailed CMA.",
+          "source_name": "Inman",
+          "source_url": "https://www.inman.com/2026/12/31/how-to-get-leads-in-2027/",
+          "published_at": "2026-12-31T09:00:05.000Z"
         }
       ]
     }
@@ -45,7 +45,7 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "HousingWire",
@@ -55,7 +55,7 @@
     {
       "source": "RISMedia",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Mortgage News Daily",
@@ -81,8 +81,8 @@
   "market_data": [
     {
       "key": "rate",
-      "value": "7.21%",
-      "change": "+0.06 from last week",
+      "value": "7.25%",
+      "change": "+0.04 from last week",
       "direction": "up"
     },
     {
