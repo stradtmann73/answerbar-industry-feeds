@@ -1,7 +1,7 @@
 {
   "industry": "financial-advisors-insurance",
   "title": "AI for Financial Advisors & Insurance",
-  "updated_at": "2026-12-31T06:12:49.225Z",
+  "updated_at": "2026-12-31T14:28:58.517Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Wars, Hacks and the AI Race Top 2027 Geopolitical Risk Watchlist",
+          "summary": "Investors are looking ahead to 2027 with a number of nagging fears: war, cyber hacks, an AI-related shock, or some other unexpected event that could upend markets.",
+          "source_name": "Insurance Journal",
+          "source_url": "https://www.insurancejournal.com/news/national/2026/12/31/897624.htm",
+          "published_at": "2026-12-31T13:34:20.000Z"
+        },
+        {
           "headline": "As AI Raises Cyber Risks for Financial Firms, What Does It Mean for Consumers?",
           "summary": "As AI makes it easier for hackers to identify vulnerabilities and carry out attacks, financial firms are facing mounting pressure to protect their customers in what industry insiders describe as a near-continuous...",
           "source_name": "Claims Journal",
@@ -30,13 +37,6 @@
           "source_name": "Claims Journal",
           "source_url": "https://www.claimsjournal.com/news/national/2026/12/31/342098.htm",
           "published_at": "2026-12-31T06:00:10.000Z"
-        },
-        {
-          "headline": "People Moves: Chubb Hires Korman to Oversee AI Liability, Cyber Insurance",
-          "summary": "Chubb said it hired Zachary Korman as chairman, global cyber insurance and underwriting officer for AI liability. Korman joins Chubb from Embroidery, an AI oversight company he co-founded and led as CEO.",
-          "source_name": "Insurance Journal",
-          "source_url": "https://www.insurancejournal.com/news/national/2026/12/31/897556.htm",
-          "published_at": "2026-12-31T05:30:43.000Z"
         }
       ]
     }
@@ -70,7 +70,7 @@
     {
       "source": "Financial Planning",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Kitces (Nerd's Eye View)",
