@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2027-01-01T06:46:55.804Z",
+  "updated_at": "2027-01-01T19:47:45.702Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Walmart embraced Meta's Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products",
+          "summary": "Instinct texts shoppers a link, and the purchase happens on Amazon. Its founder has said commercial partnerships could take fees of 20% to 30%.",
+          "source_name": "Fortune",
+          "source_url": "https://fortune.com/2027/01/01/amazon-instinct-ai-agent-shopping-texts/",
+          "published_at": "2027-01-01T12:01:00.000Z"
+        },
+        {
           "headline": "Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you.",
           "summary": "Small business owners, especially those with outdated websites, risk getting lost in AI search. Guy Yalif from Webflow offered three hygiene tips.",
           "source_name": "Business Insider",
@@ -45,13 +52,6 @@
           "source_name": "The Wall Street Journal",
           "source_url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
           "published_at": "2026-12-31T19:00:00.000Z"
-        },
-        {
-          "headline": "Meta's 29-Year-Old AI Chief Told a Room Full of Founders They'll Soon Be Obsolete: 'Humans Are So Stupid.'",
-          "summary": "Leaked audio from a private retreat clashes with Mark Zuckerberg's public promise that AI will empower workers.",
-          "source_name": "Entrepreneur",
-          "source_url": "https://www.entrepreneur.com/business-news/metas-ai-chief-told-a-room-full-of-founders-theyll-soon-be-obsolete",
-          "published_at": "2026-12-30T14:15:00.000Z"
         }
       ]
     }
@@ -105,12 +105,12 @@
     {
       "source": "Inc.",
       "ok": true,
-      "kept": 2
+      "kept": 0
     },
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Entrepreneur",
@@ -145,7 +145,7 @@
     {
       "source": "The Wall Street Journal",
       "ok": true,
-      "kept": 2
+      "kept": 1
     },
     {
       "source": "Bloomberg",
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Business News Daily",

@@ -1,7 +1,7 @@
 {
   "industry": "consultants",
   "title": "Independent consultants and coaches",
-  "updated_at": "2027-01-01T06:46:55.804Z",
+  "updated_at": "2027-01-01T19:47:45.702Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -20,13 +20,6 @@
           "source_name": "Chartered Management Institute",
           "source_url": "https://www.managers.org.uk/knowledge-and-insights/article/from-managing-people-to-leading-people-and-ai-the-new-leadership-challenge-of-agentic-ai/",
           "published_at": "2026-12-03T21:25:50.000Z"
-        },
-        {
-          "headline": "Marc Hodes is our new AI&Digital Centre for Excellence Lead",
-          "summary": "A new chapter for EMCC Global's AI & Digital Centre for Excellence. As AI continues to reshape the world of work, how do we ensure that coaching, mentoring and supervision",
-          "source_name": "EMCC Global",
-          "source_url": "https://emccglobal.org/marc-hodes-is-our-new-aidigital-centre-for-excellence-lead/",
-          "published_at": "2026-12-02T08:10:50.000Z"
         }
       ]
     },
@@ -40,13 +33,6 @@
           "source_name": "Pew Research Center",
           "source_url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
           "published_at": "2026-12-18T15:01:38.000Z"
-        },
-        {
-          "headline": "AI is not 'gutting' Canada's tech sector, it is transforming it",
-          "summary": "Some areas of Canada's tech sector are shrinking, while others are growing. This changing landscape may require workers to gain new skills.",
-          "source_name": "The Conversation",
-          "source_url": "https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205",
-          "published_at": "2026-12-02T13:04:42.000Z"
         }
       ]
     },
@@ -54,6 +40,13 @@
       "key": "news",
       "label": "News",
       "items": [
+        {
+          "headline": "How is AI adoption impacting jobs?",
+          "summary": "Adoption of AI hasn't led to a lot of job losses yet, only a slowdown in hiring for younger workers. Still, uncertainty about the future is driving a lot of anxiety.",
+          "source_name": "NPR",
+          "source_url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
+          "published_at": "2027-01-01T09:12:44.000Z"
+        },
         {
           "headline": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
           "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job...",
@@ -67,13 +60,6 @@
           "source_name": "NPR Technology",
           "source_url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
           "published_at": "2026-12-22T09:18:24.000Z"
-        },
-        {
-          "headline": "AI is speeding up work, and raising expectations for workers",
-          "summary": "Workers in different occupations know AI is changing how they work. Many say the technology is speeding work up, but whether that makes their jobs better remains to be seen.",
-          "source_name": "NPR",
-          "source_url": "https://www.npr.org/2026/12/20/nx-s1-6080193/ai-is-speeding-up-work-and-raising-expectations-for-workers",
-          "published_at": "2026-12-20T12:02:50.000Z"
         }
       ]
     }
@@ -102,7 +88,7 @@
     {
       "source": "NPR",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "MIT Sloan Management Review",
