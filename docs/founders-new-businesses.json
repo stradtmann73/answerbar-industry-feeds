@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2026-12-31T23:31:57.338Z",
+  "updated_at": "2027-01-01T06:46:55.804Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you.",
+          "summary": "Small business owners, especially those with outdated websites, risk getting lost in AI search. Guy Yalif from Webflow offered three hygiene tips.",
+          "source_name": "Business Insider",
+          "source_url": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
+          "published_at": "2027-01-01T05:00:01.000Z"
+        },
+        {
           "headline": "FAA Inks Deal for Stake in AI Technology Contractor",
           "summary": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
           "source_name": "The Wall Street Journal",
@@ -45,13 +52,6 @@
           "source_name": "Entrepreneur",
           "source_url": "https://www.entrepreneur.com/business-news/metas-ai-chief-told-a-room-full-of-founders-theyll-soon-be-obsolete",
           "published_at": "2026-12-30T14:15:00.000Z"
-        },
-        {
-          "headline": "Travel Agents Were Supposed to Disappear. This $1 Billion Startup Is Betting on Their Success",
-          "summary": "Fora Travel is using AI to help a new generation of entrepreneurs build their businesses. Here's how.",
-          "source_name": "Inc.",
-          "source_url": "https://www.inc.com/liyana-illyas/travel-agents-were-supposed-to-disappear-this-1-billion-startup-is-betting-on-their-success/91451128",
-          "published_at": "2026-12-30T13:00:00.000Z"
         }
       ]
     }
@@ -160,7 +160,7 @@
     {
       "source": "Business Insider",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Business News Daily",
