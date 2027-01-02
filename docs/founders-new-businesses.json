@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2027-01-02T06:02:46.834Z",
+  "updated_at": "2027-01-02T13:37:15.235Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Hackers are driving an analog revival: Xerox stock tripled, and Kodak is bringing back microfilm",
+          "summary": "Kodak is bringing back microfilm, tape shipments are up, and Gen Z is buying vinyl. AI-driven cyberattacks are giving offline formats a new business case.",
+          "source_name": "Fortune",
+          "source_url": "https://fortune.com/2027/01/02/xerox-stock-ai-cyberattacks-paper-backup-analog-comeback/",
+          "published_at": "2027-01-02T10:59:00.000Z"
+        },
+        {
           "headline": "Your One-Person Business Might Not Need More Leads in 2027. Here's the ChatGPT Growth Audit I'd Run to Find Out.",
           "summary": "Before you create more marketing, use AI to find out whether marketing is really what your business needs.",
           "source_name": "Entrepreneur",
@@ -45,13 +52,6 @@
           "source_name": "Fortune",
           "source_url": "https://fortune.com/2027/01/01/amazon-instinct-ai-agent-shopping-texts/",
           "published_at": "2027-01-01T12:01:00.000Z"
-        },
-        {
-          "headline": "Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you.",
-          "summary": "Small business owners, especially those with outdated websites, risk getting lost in AI search. Guy Yalif from Webflow offered three hygiene tips.",
-          "source_name": "Business Insider",
-          "source_url": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
-          "published_at": "2027-01-01T05:00:01.000Z"
         }
       ]
     }
@@ -110,7 +110,7 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Entrepreneur",

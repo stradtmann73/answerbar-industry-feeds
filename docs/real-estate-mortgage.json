@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2027-01-02T06:02:46.834Z",
+  "updated_at": "2027-01-02T13:37:15.235Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Originators risk reputations when AI delivers inaccurate guidance",
+          "summary": "Lenders must ensure automated answers reflect reliable data and appropriate underwriting review",
+          "source_name": "Scotsman Guide",
+          "source_url": "https://www.scotsmanguide.com/news/originators-risk-reputations-when-ai-delivers-inaccurate-guidance/",
+          "published_at": "2027-01-01T12:15:00.000Z"
+        },
+        {
           "headline": "Every real estate brokerage merges into 1 (SATIRE)",
           "summary": "Satire: In the last real estate brokerage merger ever, every firm on Earth becomes Alpha & Omega Realty, run by an AI CEO.",
           "source_name": "Inman",
@@ -30,13 +37,6 @@
           "source_name": "RISMedia",
           "source_url": "https://www.rismedia.com/2026/12/31/how-repeatable-chatgpts-list-local-business-how-well-script-stand-in/",
           "published_at": "2026-12-31T16:42:10.000Z"
-        },
-        {
-          "headline": "Google isn't penalizing AI content. It's penalizing lazy content",
-          "summary": "Five spam updates in 2026 have agents blaming AI. Here are the seven shortcuts Google is actually punishing, and how to use AI without landing on the list.",
-          "source_name": "Inman",
-          "source_url": "https://www.inman.com/2026/12/31/google-spam-update-2026/",
-          "published_at": "2026-12-31T09:30:29.000Z"
         }
       ]
     }
@@ -65,7 +65,7 @@
     {
       "source": "Scotsman Guide",
       "ok": true,
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Bisnow",
