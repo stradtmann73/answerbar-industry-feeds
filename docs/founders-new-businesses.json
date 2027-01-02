@@ -1,7 +1,7 @@
 {
   "industry": "founders-new-businesses",
   "title": "Founders and new businesses",
-  "updated_at": "2027-01-01T19:47:45.702Z",
+  "updated_at": "2027-01-02T06:02:46.834Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -33,6 +33,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Your One-Person Business Might Not Need More Leads in 2027. Here's the ChatGPT Growth Audit I'd Run to Find Out.",
+          "summary": "Before you create more marketing, use AI to find out whether marketing is really what your business needs.",
+          "source_name": "Entrepreneur",
+          "source_url": "https://www.entrepreneur.com/building-a-business/how-to-turn-chatgpt-into-a-growth-team-for-your-one-person-business",
+          "published_at": "2027-01-02T03:00:00.000Z"
+        },
+        {
           "headline": "Walmart embraced Meta's Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products",
           "summary": "Instinct texts shoppers a link, and the purchase happens on Amazon. Its founder has said commercial partnerships could take fees of 20% to 30%.",
           "source_name": "Fortune",
@@ -45,13 +52,6 @@
           "source_name": "Business Insider",
           "source_url": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
           "published_at": "2027-01-01T05:00:01.000Z"
-        },
-        {
-          "headline": "FAA Inks Deal for Stake in AI Technology Contractor",
-          "summary": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
-          "source_name": "The Wall Street Journal",
-          "source_url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
-          "published_at": "2026-12-31T19:00:00.000Z"
         }
       ]
     }
@@ -60,7 +60,7 @@
     {
       "source": "U.S. Chamber of Commerce",
       "ok": true,
-      "kept": 6
+      "kept": 5
     },
     {
       "source": "SBA Office of Advocacy",
@@ -110,12 +110,12 @@
     {
       "source": "Fortune",
       "ok": true,
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "Entrepreneur",
       "ok": true,
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Fast Company",

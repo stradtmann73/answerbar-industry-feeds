@@ -1,7 +1,7 @@
 {
   "industry": "real-estate-mortgage",
   "title": "AI for Real Estate & Mortgage Firms",
-  "updated_at": "2026-12-31T23:31:57.338Z",
+  "updated_at": "2027-01-02T06:02:46.834Z",
   "columns": [
     {
       "key": "professional_bodies",
@@ -18,6 +18,13 @@
       "label": "News",
       "items": [
         {
+          "headline": "Every real estate brokerage merges into 1 (SATIRE)",
+          "summary": "Satire: In the last real estate brokerage merger ever, every firm on Earth becomes Alpha & Omega Realty, run by an AI CEO.",
+          "source_name": "Inman",
+          "source_url": "https://www.inman.com/2027/01/01/every-real-estate-brokerage-merges-into-1-company-satire/",
+          "published_at": "2027-01-01T10:00:24.000Z"
+        },
+        {
           "headline": "How Repeatable Is ChatGPT's List of the Best Local Businesses, and How Well Can a Script Stand in for It?",
           "summary": "Many tools that monitor AI answers, and a large amount of research on them, use a script to call the vendor's programming interface (the API) in an attempt to replicate answers that chat platforms like ChatGPT and...",
           "source_name": "RISMedia",
@@ -30,13 +37,6 @@
           "source_name": "Inman",
           "source_url": "https://www.inman.com/2026/12/31/google-spam-update-2026/",
           "published_at": "2026-12-31T09:30:29.000Z"
-        },
-        {
-          "headline": "5 predictions for winning leads when AI gets there first",
-          "summary": "AI is changing the listing appointment. Here's how to get leads in 2027 by leaning on referrals, in-person events and a detailed CMA.",
-          "source_name": "Inman",
-          "source_url": "https://www.inman.com/2026/12/31/how-to-get-leads-in-2027/",
-          "published_at": "2026-12-31T09:00:05.000Z"
         }
       ]
     }
@@ -45,7 +45,7 @@
     {
       "source": "Inman",
       "ok": true,
-      "kept": 4
+      "kept": 5
     },
     {
       "source": "HousingWire",
